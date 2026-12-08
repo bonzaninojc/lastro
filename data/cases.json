@@ -1,0 +1,186 @@
+[
+  {
+    "id": "compensacao",
+    "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+    "match": [
+      "confissao confessou confessar confessado admitiu admito",
+      "reincidencia multirreincidencia reincidente multirreincidente"
+    ],
+    "sources": [
+      "t585-integral",
+      "t585-parcial",
+      "cp67",
+      "resp2198-voto",
+      "resp1947-ementa"
+    ],
+    "claims": [
+      {
+        "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+        "citations": [
+          "t585-integral"
+        ]
+      },
+      {
+        "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+        "citations": [
+          "t585-parcial"
+        ]
+      },
+      {
+        "text": "O art. 67 do Código Penal inclui a reincidência entre as circunstâncias preponderantes.",
+        "citations": [
+          "cp67"
+        ]
+      },
+      {
+        "text": "No REsp 2.198.961/SP, a multirreincidência levou à compensação parcial. No REsp 1.947.845/SP, a Terceira Seção restabeleceu a compensação integral diante da reincidência específica.",
+        "citations": [
+          "resp2198-voto",
+          "resp1947-ementa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fracao",
+    "question": "A reincidência específica permite aumento acima de 1/6?",
+    "match": [
+      "fracao aumento sexto majorar",
+      "reincidencia reincidente"
+    ],
+    "sources": [
+      "t1172"
+    ],
+    "claims": [
+      {
+        "text": "Quando a reincidência específica é o único fundamento, aumento superior a um sexto exige caso excepcional e fundamentação detalhada em dados concretos do caso.",
+        "citations": [
+          "t1172"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dupla",
+    "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+    "match": [
+      "antecedentes idem",
+      "reincidencia reincidente"
+    ],
+    "sources": [
+      "s241"
+    ],
+    "claims": [
+      {
+        "text": "A Súmula 241 veda considerar a mesma reincidência como agravante e como circunstância judicial simultaneamente.",
+        "citations": [
+          "s241"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prazo",
+    "question": "Qual o prazo depurador da reincidência?",
+    "match": [
+      "prazo depurador quinquenio anos extincao cumprimento",
+      "reincidencia reincidente"
+    ],
+    "sources": [
+      "cp64"
+    ],
+    "claims": [
+      {
+        "text": "O marco é o cumprimento ou a extinção da pena anterior. A condenação deixa de prevalecer para reincidência após mais de cinco anos até a infração posterior, computado o período de prova da suspensão ou do livramento condicional se não houver revogação.",
+        "citations": [
+          "cp64"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transito",
+    "question": "A condenação precisa ter transitado em julgado antes do novo crime para gerar reincidência?",
+    "match": [
+      "transito transitado transitar definitiva",
+      "reincidencia reincidente"
+    ],
+    "sources": [
+      "cp63"
+    ],
+    "claims": [
+      {
+        "text": "O novo crime deve ocorrer depois do trânsito em julgado da condenação por crime anterior para configurar reincidência.",
+        "citations": [
+          "cp63"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fase",
+    "question": "Em qual fase da dosimetria se considera a reincidência?",
+    "match": [
+      "fase fases dosimetria",
+      "reincidencia reincidente"
+    ],
+    "sources": [
+      "cp61",
+      "cp68"
+    ],
+    "claims": [
+      {
+        "text": "A reincidência é agravante e integra a segunda fase da dosimetria.",
+        "citations": [
+          "cp61",
+          "cp68"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "furto-animal",
+    "question": "Se eu furtar uma ovelha, é crime?",
+    "match": [
+      "furto furtos furtar furta furtou furtei furtado furtada subtrair subtracao",
+      "ovelha ovelhas carneiro carneiros ovino ovinos animal animais gado semovente semoventes"
+    ],
+    "sources": [
+      "cp155-caput",
+      "cp155-animais"
+    ],
+    "claims": [
+      {
+        "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+        "citations": [
+          "cp155-caput"
+        ]
+      },
+      {
+        "text": "Na redação vigente, o art. 155, § 6º, I, prevê a forma qualificada para o furto de animal doméstico ou de criação destinado à produção, como uma ovelha de rebanho.",
+        "citations": [
+          "cp155-animais"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saldo-compensacao",
+    "question": "Saldo agravador após compensação proporcional com confissão",
+    "match": [
+      "saldo",
+      "compensacao confissao"
+    ],
+    "sources": [
+      "aresp3196"
+    ],
+    "claims": [
+      {
+        "text": "Segundo o julgado, a permanência de um saldo agravador, por si só, não indica que o julgador desconsiderou a confissão. O Tema 585 não impõe fórmula aritmética rígida para a compensação proporcional.",
+        "citations": [
+          "aresp3196"
+        ]
+      }
+    ]
+  }
+]

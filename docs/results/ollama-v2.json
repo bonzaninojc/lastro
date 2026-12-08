@@ -1,0 +1,590 @@
+{
+  "model": "qwen2.5:3b",
+  "status": {
+    "answered": 5,
+    "partial": 1,
+    "insufficient": 1
+  },
+  "status_matches": 6,
+  "false_abstentions": 0,
+  "citation_set_matches": 0,
+  "citation_set_labeled": 0,
+  "claims_with_snapshot_citation": 10,
+  "rejected_claims": 4,
+  "latency_median_ms": 2268.4583,
+  "cases": [
+    {
+      "id": "r01",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+          "citations": [
+            "t585-integral"
+          ]
+        },
+        {
+          "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+          "citations": [
+            "t585-parcial"
+          ]
+        },
+        {
+          "text": "O art. 67 do Código Penal inclui a reincidência entre as circunstâncias preponderantes.",
+          "citations": [
+            "cp67"
+          ]
+        },
+        {
+          "text": "No REsp 2.198.961/SP, a multirreincidência levou à compensação parcial. No REsp 1.947.845/SP, a Terceira Seção restabeleceu a compensação integral diante da reincidência específica.",
+          "citations": [
+            "resp2198-voto",
+            "resp1947-ementa"
+          ]
+        }
+      ],
+      "sources": [
+        "t585-integral",
+        "t585-parcial",
+        "resp1947-ementa",
+        "resp2198-voto",
+        "resp2198-ementa",
+        "cp67",
+        "cp68",
+        "cp61",
+        "t1172"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "clarification": null,
+      "trace": {
+        "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "compensação da confissão",
+          "Tema Repetitivo 585",
+          "concurso de agravantes e atenuantes, art. 67"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "t585-integral",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · primeira parte",
+            "rank": 1
+          },
+          {
+            "id": "t585-parcial",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · segunda parte",
+            "rank": 2
+          },
+          {
+            "id": "resp1947-ementa",
+            "title": "REsp 1.947.845/SP",
+            "locator": "Ementa · item 2",
+            "rank": 3
+          },
+          {
+            "id": "resp2198-voto",
+            "title": "AgRg no REsp 2.198.961/SP",
+            "locator": "Voto · I. Dosimetria",
+            "rank": 4
+          },
+          {
+            "id": "resp2198-ementa",
+            "title": "AgRg no REsp 2.198.961/SP",
+            "locator": "Ementa · cabeçalho",
+            "rank": 5
+          },
+          {
+            "id": "cp67",
+            "title": "Código Penal",
+            "locator": "Art. 67",
+            "rank": 6
+          },
+          {
+            "id": "cp68",
+            "title": "Código Penal",
+            "locator": "Art. 68, caput",
+            "rank": 7
+          },
+          {
+            "id": "cp61",
+            "title": "Código Penal",
+            "locator": "Art. 61, inciso I",
+            "rank": 8
+          },
+          {
+            "id": "t1172",
+            "title": "Tema Repetitivo 1172",
+            "locator": "Tese firmada",
+            "rank": 9
+          }
+        ],
+        "model_context": [
+          "t585-integral",
+          "t585-parcial",
+          "resp1947-ementa",
+          "resp2198-voto",
+          "resp2198-ementa",
+          "cp67"
+        ]
+      },
+      "retrieval_ms": 0.28366700280457735,
+      "generation_ms": 5261.738082990632,
+      "validation_ms": 0.07408300007227808,
+      "elapsed_ms": 5262.1348749962635
+    },
+    {
+      "id": "r02",
+      "question": "A reincidência específica permite aumento acima de 1/6?",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Quando a reincidência específica é o único fundamento, aumento superior a um sexto exige caso excepcional e fundamentação detalhada em dados concretos do caso.",
+          "citations": [
+            "t1172"
+          ]
+        }
+      ],
+      "sources": [
+        "t1172",
+        "resp1947-ementa",
+        "t585-integral",
+        "s241",
+        "cp61",
+        "cp68",
+        "cp63",
+        "cp67",
+        "resp2198-ementa"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "clarification": null,
+      "trace": {
+        "question": "A reincidência específica permite aumento acima de 1/6?",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "t1172",
+            "title": "Tema Repetitivo 1172",
+            "locator": "Tese firmada",
+            "rank": 1
+          },
+          {
+            "id": "resp1947-ementa",
+            "title": "REsp 1.947.845/SP",
+            "locator": "Ementa · item 2",
+            "rank": 2
+          },
+          {
+            "id": "t585-integral",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · primeira parte",
+            "rank": 3
+          },
+          {
+            "id": "s241",
+            "title": "Súmula 241",
+            "locator": "Enunciado",
+            "rank": 4
+          },
+          {
+            "id": "cp61",
+            "title": "Código Penal",
+            "locator": "Art. 61, inciso I",
+            "rank": 5
+          },
+          {
+            "id": "cp68",
+            "title": "Código Penal",
+            "locator": "Art. 68, caput",
+            "rank": 6
+          },
+          {
+            "id": "cp63",
+            "title": "Código Penal",
+            "locator": "Art. 63",
+            "rank": 7
+          },
+          {
+            "id": "cp67",
+            "title": "Código Penal",
+            "locator": "Art. 67",
+            "rank": 8
+          },
+          {
+            "id": "resp2198-ementa",
+            "title": "AgRg no REsp 2.198.961/SP",
+            "locator": "Ementa · cabeçalho",
+            "rank": 9
+          }
+        ],
+        "model_context": [
+          "t1172",
+          "resp1947-ementa",
+          "t585-integral",
+          "s241",
+          "cp61",
+          "cp68"
+        ]
+      },
+      "retrieval_ms": 1.0257910034852102,
+      "generation_ms": 2267.289667011937,
+      "validation_ms": 0.04991699825040996,
+      "elapsed_ms": 2268.45829100057
+    },
+    {
+      "id": "r03",
+      "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "answered",
+      "claims": [
+        {
+          "text": "A Súmula 241 veda considerar a mesma reincidência como agravante e como circunstância judicial simultaneamente.",
+          "citations": [
+            "s241"
+          ]
+        }
+      ],
+      "sources": [
+        "cp59",
+        "s241",
+        "cp61",
+        "cp63",
+        "cp64",
+        "resp1947-ementa",
+        "t1172",
+        "cp67",
+        "t585-integral"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "clarification": null,
+      "trace": {
+        "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp59",
+            "title": "Código Penal",
+            "locator": "Art. 59, caput",
+            "rank": 1
+          },
+          {
+            "id": "s241",
+            "title": "Súmula 241",
+            "locator": "Enunciado",
+            "rank": 2
+          },
+          {
+            "id": "cp61",
+            "title": "Código Penal",
+            "locator": "Art. 61, inciso I",
+            "rank": 3
+          },
+          {
+            "id": "cp63",
+            "title": "Código Penal",
+            "locator": "Art. 63",
+            "rank": 4
+          },
+          {
+            "id": "cp64",
+            "title": "Código Penal",
+            "locator": "Art. 64, incisos I e II",
+            "rank": 5
+          },
+          {
+            "id": "resp1947-ementa",
+            "title": "REsp 1.947.845/SP",
+            "locator": "Ementa · item 2",
+            "rank": 6
+          },
+          {
+            "id": "t1172",
+            "title": "Tema Repetitivo 1172",
+            "locator": "Tese firmada",
+            "rank": 7
+          },
+          {
+            "id": "cp67",
+            "title": "Código Penal",
+            "locator": "Art. 67",
+            "rank": 8
+          },
+          {
+            "id": "t585-integral",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · primeira parte",
+            "rank": 9
+          }
+        ],
+        "model_context": [
+          "cp59",
+          "s241",
+          "cp61",
+          "cp63",
+          "cp64",
+          "resp1947-ementa"
+        ]
+      },
+      "retrieval_ms": 0.7674999942537397,
+      "generation_ms": 3171.017374988878,
+      "validation_ms": 0.035083998227491975,
+      "elapsed_ms": 3171.913874990423
+    },
+    {
+      "id": "r07",
+      "question": "art. 64",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "answered",
+      "claims": [
+        {
+          "text": "A condenação anterior deixa de prevalecer para reincidência quando decorrerem mais de cinco anos entre o cumprimento ou a extinção da pena e a infração posterior, com a regra de cômputo prevista no inciso I. Crimes militares próprios e políticos também ficam excluídos.",
+          "citations": [
+            "cp64"
+          ]
+        }
+      ],
+      "sources": [
+        "cp64"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": false,
+      "rejected": 0,
+      "clarification": null,
+      "trace": {
+        "question": "art. 64",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp64",
+            "title": "Código Penal",
+            "locator": "Art. 64, incisos I e II",
+            "rank": 1
+          }
+        ]
+      },
+      "retrieval_ms": 0.22783300664741546,
+      "generation_ms": 0.008417002391070127,
+      "validation_ms": 0.0037919962778687477,
+      "elapsed_ms": 0.26370800333097577
+    },
+    {
+      "id": "r09",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "partial",
+      "claims": [
+        {
+          "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+          "citations": [
+            "t585-integral"
+          ]
+        },
+        {
+          "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+          "citations": [
+            "t585-parcial"
+          ]
+        }
+      ],
+      "sources": [
+        "t585-parcial",
+        "t585-integral"
+      ],
+      "missing": "O recorte ou os filtros excluíram trechos necessários para responder por completo.",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "clarification": null,
+      "trace": {
+        "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+        "filters": {
+          "tribunal": "STJ",
+          "kind": "tese",
+          "from": "2022-01-01",
+          "to": "2022-12-31"
+        },
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "compensação da confissão",
+          "Tema Repetitivo 585",
+          "concurso de agravantes e atenuantes, art. 67"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "t585-parcial",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · segunda parte",
+            "rank": 1
+          },
+          {
+            "id": "t585-integral",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · primeira parte",
+            "rank": 2
+          }
+        ],
+        "model_context": [
+          "t585-parcial",
+          "t585-integral"
+        ]
+      },
+      "retrieval_ms": 0.3575000009732321,
+      "generation_ms": 1645.505458000116,
+      "validation_ms": 0.036124998587183654,
+      "elapsed_ms": 1645.9353750105947
+    },
+    {
+      "id": "r12",
+      "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+      "expected": "insufficient",
+      "citation_set_matches": null,
+      "status": "insufficient",
+      "claims": [],
+      "sources": [
+        "cp64",
+        "aresp2975",
+        "cp155-pena",
+        "t585-parcial"
+      ],
+      "missing": "Esta pergunta precisa de evidência adicional sobre processo penal e prazos recursais, matéria fora deste acervo.",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": false,
+      "rejected": 0,
+      "clarification": null,
+      "trace": {
+        "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp64",
+            "title": "Código Penal",
+            "locator": "Art. 64, incisos I e II",
+            "rank": 1
+          },
+          {
+            "id": "aresp2975",
+            "title": "AgRg no AREsp 2.975.824/PR",
+            "locator": "Ementa · item 3",
+            "rank": 2
+          },
+          {
+            "id": "cp155-pena",
+            "title": "Código Penal",
+            "locator": "Art. 155, § 6º, caput",
+            "rank": 3
+          },
+          {
+            "id": "t585-parcial",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · segunda parte",
+            "rank": 4
+          }
+        ]
+      },
+      "retrieval_ms": 0.6540000031236559,
+      "generation_ms": 0.0340000115102157,
+      "validation_ms": 0.005500012775883079,
+      "elapsed_ms": 0.7692920044064522
+    },
+    {
+      "id": "r15",
+      "question": "Saldo agravador após compensação proporcional com confissão",
+      "expected": "answered",
+      "citation_set_matches": null,
+      "status": "answered",
+      "claims": [
+        {
+          "text": "O Tema nº 585 do STJ não estabelece fórmula aritmética rígida para a compensação proporcional, de modo que a subsistência de saldo agravador não significa, por si só, desconsideração da atenuante.",
+          "citations": [
+            "aresp3196"
+          ]
+        }
+      ],
+      "sources": [
+        "aresp3196"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "ollama",
+      "fallback": false,
+      "rejected": 0,
+      "clarification": null,
+      "trace": {
+        "question": "Saldo agravador após compensação proporcional com confissão",
+        "filters": {
+          "tribunal": "STJ",
+          "from": "2026-01-01"
+        },
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "compensação da confissão",
+          "Tema Repetitivo 585",
+          "concurso de agravantes e atenuantes, art. 67"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "aresp3196",
+            "title": "AgRg no AREsp 3.196.201/MA",
+            "locator": "Ementa · item 6",
+            "rank": 1
+          }
+        ],
+        "model_context": [
+          "aresp3196"
+        ]
+      },
+      "retrieval_ms": 0.6667499983450398,
+      "generation_ms": 2415.8566249971045,
+      "validation_ms": 0.0056249991757795215,
+      "elapsed_ms": 2416.5924999979325
+    }
+  ]
+}

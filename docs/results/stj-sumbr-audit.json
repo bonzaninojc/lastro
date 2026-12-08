@@ -1,0 +1,28 @@
+{
+  "dataset": "walmeidadf/STJ-SumBR",
+  "config": "full",
+  "split": "test",
+  "sample_size": 10,
+  "criminal": 1,
+  "candidates": 0,
+  "method": "Sobreposição lexical entre ementa externa e seção EMENTA do inteiro teor; revisão oficial posterior.",
+  "rows": [
+    {
+      "process": "EDcl no AgRg nos EDcl no REsp 1534302",
+      "registration": "201501267872",
+      "document_sequence": "329681217",
+      "source_trial_date": "2022-12-19",
+      "source_publication_date": "2025-08-15",
+      "sections": [
+        "ACÓRDÃO",
+        "EMENTA",
+        "RELATÓRIO",
+        "EMENTA",
+        "VOTO"
+      ],
+      "ementa_overlap": 0.2179,
+      "already_indexed": false,
+      "candidate_for_official_review": false
+    }
+  ]
+}

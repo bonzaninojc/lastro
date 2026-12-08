@@ -1,0 +1,81 @@
+.docs-main { padding-block: 54px 38px; }
+.docs-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 350px); gap: 52px; align-items: end; }
+.docs-intro h1 { font-size: clamp(46px, 6.1vw, 84px); line-height: .95; }
+.docs-intro h1 em { display: inline; }
+.docs-intro .subhead { max-width: 560px; }
+.upload-card, .doc-workspace, .doc-answer, .doc-source, .doc-notes {
+  background: var(--white); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--surface);
+}
+.upload-card { padding: 23px; }
+.upload-icon { display: grid; place-items: center; width: 44px; height: 44px; color: var(--accent-strong); background: var(--accent-soft); border-radius: 13px; }
+.upload-card h2 { margin: 13px 0 4px; font-size: 18px; }
+.upload-card p, .muted { color: var(--muted); }
+.upload-card p { margin: 0 0 15px; font-size: 13px; }
+.docs-status { min-height: 1.35em; margin: 16px 0 10px; color: var(--muted); font-size: 14px; }
+.docs-status[data-error] { color: #8f293c; }
+.demo-files { display: flex; flex-wrap: wrap; gap: 3px 6px; }
+.demo-files .quiet { color: var(--accent-strong); padding-inline: 8px; }
+.upload-card .demo-files { margin: 7px -8px -8px; }
+.doc-workspace { padding: 23px; background: #fcfbfe; }
+.doc-session { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.doc-session h2 { font: 400 29px/1.12 Georgia, serif; margin: 6px 0; overflow-wrap: anywhere; }
+.doc-session p { margin: 4px 0; font-size: 12px; line-height: 1.5; }
+.doc-session button { flex: none; }
+.doc-tools { display: flex; flex-wrap: wrap; gap: 5px; margin: 16px 0 12px; }
+.doc-tools [aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-strong); }
+.doc-layout { display: grid; grid-template-columns: minmax(0, 1.26fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.doc-answer, .doc-source { min-width: 0; padding: 17px; border-radius: 14px; }
+.doc-source { position: sticky; top: 12px; }
+.doc-source h3, .sheet-doc-head h3 { font-size: 15px; margin: 0 0 12px; }
+.doc-search { display: flex; gap: 8px; align-items: center; }
+.doc-search input { flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 9px; height: 43px; padding: 0 10px; }
+.doc-search:focus-within input { border-color: var(--accent); }
+.doc-search button { flex: none; }
+.doc-results { margin-top: 13px; }
+.doc-results h3 { margin: 0 0 10px; font: 400 25px/1.15 Georgia, serif; overflow-wrap: anywhere; }
+.doc-result-card, .comparison-doc { padding: 13px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.doc-result-card h4, .comparison-doc h4 { margin: 0 0 6px; font-size: 14px; }
+.doc-result-card p, .comparison-doc p, .doc-notes p, #compare-tools p { margin: 5px 0 9px; font-size: 14px; line-height: 1.55; }
+.doc-cite { min-height: 31px; display: inline-flex; align-items: center; color: var(--accent-strong); font-weight: 700;
+  background: var(--accent-soft); border: 1px solid #e8dcfb; border-radius: 8px; font-size: 12px; padding: 3px 8px; margin: 2px 5px 2px 0; text-align: start; }
+.doc-cite[aria-pressed="true"] { color: white; background: var(--accent); }
+.doc-warning, .doc-gap { padding: 10px 11px; background: #f8f2e6; color: #645026; border-radius: 8px; font-size: 13px; line-height: 1.5; }
+.doc-citation-meta { color: var(--accent-strong); font-size: 12px; margin: 0 0 8px; overflow-wrap: anywhere; }
+.source-content blockquote { margin: 0 0 10px; padding: 10px; border-inline-start: 3px solid #bba8e8; background: #f5f1fd;
+  border-radius: 0 8px 8px 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.source-content .muted { font-size: 13px; line-height: 1.5; }
+.doc-pdf-scroll { max-height: min(54vh, 490px); overflow: auto; overscroll-behavior: contain; border: 1px solid var(--line); border-radius: 8px; background: #f2eef5; }
+.doc-page { position: relative; }
+.doc-page img { display: block; width: 100%; height: auto; }
+.doc-mark { position: absolute; background: #a16cf655; border: 1.5px solid #7541c8; border-radius: 2px; pointer-events: none; }
+.doc-version-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.doc-version-pair section { border-radius: 8px; background: #f8f5fc; padding: 9px; }
+.doc-version-pair h5 { margin: 0 0 4px; color: var(--accent-strong); font-size: 13px; }
+.doc-notes { margin-top: 13px; border-radius: 12px; }
+.doc-notes summary { cursor: pointer; padding: 12px 14px; font-size: 14px; color: var(--accent-strong); font-weight: 650; }
+.doc-notes-body { padding: 0 14px 12px; }
+.doc-note { border-top: 1px solid var(--line); padding: 10px 0; }
+.doc-note textarea { display: block; width: 100%; min-height: 65px; border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 15px; padding: 8px; resize: vertical; }
+.docs-footer { font-size: 12px; color: var(--muted); margin-top: 16px; line-height: 1.45; }
+#doc-source-sheet { padding: 0 16px max(env(safe-area-inset-bottom),16px); width: min(600px, 100%); max-height: 86dvh; }
+.sheet-doc-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 1; background: #fff; }
+.sheet-doc-head h3 { margin: 0; }
+@media (hover:hover) and (pointer:fine) {
+  .doc-cite:hover, .doc-tools .quiet:hover { border-color: #cdb8f2; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .doc-page, .doc-results > article { animation: docs-in 180ms var(--ease-out) both; }
+  @keyframes docs-in { from { opacity: .6; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+}
+@media (max-width: 760px) {
+  .docs-main { padding-block-start: 32px; }
+  .docs-intro, .doc-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .docs-intro h1 { font-size: clamp(39px,10vw,60px); }
+  .doc-workspace { padding: 11px; }
+  .doc-session h2 { font-size: 21px; }
+  .doc-cite { min-height: 44px; }
+  .doc-search input, .doc-note textarea { font-size: 16px; }
+  .doc-version-pair { grid-template-columns: minmax(0,1fr); }
+  #desktop-doc-source { display: none; }
+  #doc-source-sheet { border: 1px solid var(--line); margin: auto auto 0; border-radius: 17px 17px 0 0; }
+}

@@ -1,0 +1,163 @@
+{
+  "release": "0.4.0",
+  "checked_on": "2026-11-29",
+  "sources": [
+    {
+      "id": "planalto",
+      "origin": "Presidência da República, Código Penal compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "version": "Consulta de 27/11/2026. Redações identificadas por trecho no catálogo.",
+      "declared_license": null,
+      "use": "Trechos dos arts. 59, 61, 63, 64, 65, 67, 68 e 155. O § 6º, I, do art. 155 segue a Lei 15.397/2026, vigente desde a publicação em 04/05/2026. O histórico do § 6º inclui a Lei 13.330/2016, vigente a partir de 03/08/2016."
+    },
+    {
+      "id": "stj",
+      "origin": "Superior Tribunal de Justiça",
+      "url": "https://scon.stj.jus.br/SCON/",
+      "version": "URLs, processo, órgão e data por documento em sources.json; consulta 2026-11-27",
+      "declared_license": null,
+      "use": "Teses, enunciado, ementas e trechos de voto de publicações oficiais. O recorte evita qualificação de partes."
+    },
+    {
+      "id": "repojus",
+      "origin": "André Badini, RepoJus",
+      "url": "https://huggingface.co/datasets/andrebadini/repojus",
+      "version": "843022d01aec410de32f06e96d19a9141b7cb0dc",
+      "declared_license": "CC BY 4.0",
+      "use": "Seleção de acórdão criminal; shard data/v3/p_tribunal=STJ/p_ano=2025/part-00003.parquet. Preserva hash, doc_id, processo de origem e URL. O item 3 da ementa é usado como negativo difícil. Alteração: extração de um item e normalização de espaços.",
+      "shard_sha256": "ff1579deb1cd94b7631836ea50b5d8bf51ceb979c7a0a9a6e082ba33a5239486"
+    },
+    {
+      "id": "legal-br-sft",
+      "origin": "celsowm, Legal BR SFT",
+      "url": "https://huggingface.co/datasets/celsowm/legal_br_sft",
+      "version": "d29092874619fed72c2561ff875189d33624d88b",
+      "declared_license": "Apache-2.0",
+      "use": "Usado na v0.3 para treino supervisionado do buscador. Pares pergunta–artigo extraídos apenas quando há texto-base com trecho confirmado na Câmara. As respostas sintéticas do dataset não são usadas como texto de referência nem como alvos de geração. Nenhuma linha entrou nos experimentos LoRA anteriores."
+    },
+    {
+      "id": "legalbench-br",
+      "origin": "celsowm, LegalBench.BR",
+      "url": "https://huggingface.co/datasets/celsowm/legalbench.br",
+      "version": "709e3e853ca4e444e02806941f9ce62885552e43",
+      "declared_license": "CC BY-SA 4.0",
+      "use": "Itens pertinentes reservados por ID; questões de classificação e regime identificadas separadamente. Sobreposição examinada no relatório."
+    },
+    {
+      "id": "cpp",
+      "origin": "Presidência da República, CPP compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "version": null,
+      "declared_license": null,
+      "use": "Fora do recorte inicial de direito penal material."
+    },
+    {
+      "id": "camara-cp",
+      "origin": "Câmara dos Deputados, Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "version": "HTML com metadado de última alteração em 23/09/2026. Captura em 28/11/2026.",
+      "declared_license": null,
+      "use": "392 artigos adicionais para recuperação. Separação por dispositivo, normalização de espaços e descarte de texto tachado. Os textos dos dispositivos curados já presentes permanecem nas fontes do Planalto.",
+      "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4"
+    },
+    {
+      "id": "planalto-8137",
+      "origin": "Presidência da República, Lei 8.137/1990",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm",
+      "version": "Leitura do texto compilado em 28/11/2026.",
+      "declared_license": null,
+      "use": "Recortes dos arts. 1º, 2º e 8º para definição, penas em abstrato e dias-multa. O acervo contém também um precedente oficial sobre o art. 1º, I."
+    },
+    {
+      "id": "camara-ctn",
+      "origin": "Câmara dos Deputados, Código Tributário Nacional",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html",
+      "version": "Captura em 29/11/2026.",
+      "declared_license": null,
+      "use": "Trechos selecionados dos arts. 113, 142. Normalização de espaços e retirada de notas editoriais em passagens selecionadas.",
+      "sha256": "dc32f69ddba5b4c0cdd7952091c74d755c1e0e699a444aa3566819b94422b650"
+    },
+    {
+      "id": "camara-lep",
+      "origin": "Câmara dos Deputados, Lei de Execução Penal",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+      "version": "Captura em 29/11/2026.",
+      "declared_license": null,
+      "use": "Trechos selecionados dos arts. 66, 112, 126, 127, 128, 131, 132, 197. Normalização de espaços e retirada de notas editoriais em passagens selecionadas.",
+      "sha256": "980c833062f81f00251cc0d0f12a4fcde36a04c2658b3826b08d571f7a4f85ea"
+    },
+    {
+      "id": "camara-cpp",
+      "origin": "Câmara dos Deputados, Código de Processo Penal",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+      "version": "Captura em 29/11/2026.",
+      "declared_license": null,
+      "use": "Trechos selecionados dos arts. 155, 157, 282, 312, 315, 316, 593. Normalização de espaços e retirada de notas editoriais em passagens selecionadas.",
+      "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f"
+    },
+    {
+      "id": "stj-sumbr",
+      "origin": "walmeidadf/STJ-SumBR",
+      "url": "https://huggingface.co/datasets/walmeidadf/STJ-SumBR",
+      "version": "7f75421e690c096763555cd29a676378edd91f6b",
+      "declared_license": "cc-by-4.0",
+      "use": "Amostra de auditoria em full/test via Dataset Viewer. Nenhum registro incluído no índice ou no treino."
+    },
+    {
+      "id": "jurisprudencias-br",
+      "origin": "celsowm/jurisprudencias_br",
+      "url": "https://huggingface.co/datasets/celsowm/jurisprudencias_br",
+      "version": "f54b9659c282084ab226bff38d46c88fdafd0a4d",
+      "declared_license": "cc-by-4.0",
+      "use": "Candidato para expansão e deduplicação. Metadados verificados; corpus fora desta rodada."
+    },
+    {
+      "id": "lastro-bench",
+      "origin": "Lastro, geração parametrizada a partir de trechos do índice",
+      "url": null,
+      "version": "scripts/build_bench.py, seed 20261129, primeira rodada",
+      "declared_license": null,
+      "use": "20 mil itens sintéticos. Os alvos positivos exigem uma evidência presente e literal. Treino, validação e teste por dispositivo/documento/processo."
+    },
+    {
+      "id": "bge-m3",
+      "origin": "BAAI, BGE-M3 via Ollama",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "version": "sha256:daec91ffb5dd0c27411bd71f29932917c49cf529a641d0168496c3a501e3062c",
+      "declared_license": "MIT",
+      "use": "Experimento de recuperação densa em perguntas de avaliação; sem ajuste dos pesos."
+    },
+    {
+      "id": "rag-eval-ptbr",
+      "origin": "rafaelsouza-tech/rag-eval-ptbr",
+      "url": "https://huggingface.co/datasets/rafaelsouza-tech/rag-eval-ptbr",
+      "version": "d0ed3809c9838e772d503681b0fa6f261acd5a4e",
+      "declared_license": "cc-by-4.0",
+      "use": "35 itens de tributario-golden/test para explorar cobertura e corrigir o roteamento tributário. Sem uso no treino."
+    },
+    {
+      "id": "planalto-cc",
+      "origin": "Presidência da República, Código Civil",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "version": "Texto compilado consultado em 30/11/2026",
+      "declared_license": null,
+      "use": "Trechos dos arts. 849, 1.659 e 1.660 para pesquisa sobre acordos e bens em partilha."
+    },
+    {
+      "id": "planalto-cpc",
+      "origin": "Presidência da República, Código de Processo Civil",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+      "version": "Texto compilado consultado em 30/11/2026",
+      "declared_license": null,
+      "use": "Art. 966, § 4º, para pesquisa sobre atos de disposição homologados."
+    },
+    {
+      "id": "stj-partilha",
+      "origin": "Superior Tribunal de Justiça",
+      "url": "https://scon.stj.jus.br/SCON/",
+      "version": "AgInt no REsp 1.662.716/MG e AgInt no AREsp 3.111.495/SC verificados em 30/11/2026",
+      "declared_license": null,
+      "use": "Trechos de voto e ementa para distinguir sobrepartilha e anulação de acordo homologado."
+    }
+  ]
+}

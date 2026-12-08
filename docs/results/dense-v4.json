@@ -1,0 +1,1889 @@
+{
+  "model": "bge-m3",
+  "rankings": {
+    "lexical": {
+      "recall_at_5": 0.5577,
+      "ndcg_at_5": 0.4142,
+      "latency_median_ms": 0.97
+    },
+    "hybrid": {
+      "recall_at_5": 0.5962,
+      "ndcg_at_5": 0.4748,
+      "latency_median_ms": 0.95
+    },
+    "reranked": {
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9009,
+      "latency_median_ms": 4.47
+    },
+    "bge": {
+      "recall_at_5": 0.7949,
+      "ndcg_at_5": 0.6766,
+      "latency_median_ms": 30.72
+    },
+    "bge+lexical": {
+      "recall_at_5": 0.6923,
+      "ndcg_at_5": 0.5272,
+      "latency_median_ms": 31.75
+    },
+    "bge+reranked": {
+      "recall_at_5": 0.9615,
+      "ndcg_at_5": 0.8897,
+      "latency_median_ms": 35.41
+    }
+  },
+  "cases": [
+    {
+      "question": "presas podem passar pro semiaberto?",
+      "expected_sources": [
+        "lep-112-0",
+        "lep-66-5"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "lep-112-0",
+        "lep-112-17",
+        "lep-66-5"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-89-1",
+          "lep-126-0",
+          "lep-126-8",
+          "cp-art-116-1"
+        ],
+        "hybrid": [
+          "cp-art-89-1",
+          "lep-126-0",
+          "lep-126-8",
+          "cp-art-116-1"
+        ],
+        "reranked": [
+          "lep-66-5",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-126-0",
+          "lep-126-8"
+        ],
+        "bge": [
+          "cp-art-33-1",
+          "lep-126-8",
+          "lep-126-0",
+          "lep-112-0",
+          "cp-art-35-1"
+        ],
+        "bge+lexical": [
+          "lep-126-0",
+          "lep-126-8",
+          "cp-art-33-1",
+          "cp-art-89-1",
+          "cp-art-116-1"
+        ],
+        "bge+reranked": [
+          "lep-112-0",
+          "lep-126-8",
+          "lep-126-0",
+          "lep-112-16",
+          "lep-112-17"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9620829951018095,
+        "hybrid": 0.91683299979195,
+        "reranked": 5.144291004398838,
+        "bge": 55.38654199335724,
+        "bge+lexical": 56.36533396318555,
+        "bge+reranked": 60.54433298413642
+      }
+    },
+    {
+      "question": "Como pedir progressão de regime?",
+      "expected_sources": [
+        "lep-112-0",
+        "lep-112-17",
+        "lep-66-5"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "lep-112-0",
+        "lep-112-17",
+        "lep-66-5"
+      ],
+      "rankings": {
+        "lexical": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "cp-art-33-2",
+          "lep-66-5"
+        ],
+        "hybrid": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "cp-art-33-2",
+          "lep-66-5"
+        ],
+        "reranked": [
+          "lep-66-5",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-112-16",
+          "lep-126-0"
+        ],
+        "bge": [
+          "lep-112-16",
+          "lep-112-17",
+          "lep-112-0",
+          "cp-art-33-2",
+          "cp-art-337-c-1"
+        ],
+        "bge+lexical": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "cp-art-33-2",
+          "lep-66-5"
+        ],
+        "bge+reranked": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-66-5",
+          "lep-126-8"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9709999721962959,
+        "hybrid": 0.9497500141151249,
+        "reranked": 5.048749997513369,
+        "bge": 31.657999992603436,
+        "bge+lexical": 32.6443329686299,
+        "bge+reranked": 36.71858296729624
+      }
+    },
+    {
+      "question": "estudar na cadeia reduz minha pena?",
+      "expected_sources": [
+        "lep-126-0",
+        "lep-126-2"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "lep-126-0",
+        "lep-126-2",
+        "lep-126-3"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-312-1"
+        ],
+        "hybrid": [
+          "cp-art-312-1"
+        ],
+        "reranked": [
+          "lep-126-0",
+          "lep-126-2",
+          "lep-126-3",
+          "lep-126-1",
+          "lep-126-10"
+        ],
+        "bge": [
+          "lep-126-8",
+          "lep-126-0",
+          "cp-art-33-1",
+          "lep-126-7",
+          "lep-126-2"
+        ],
+        "bge+lexical": [
+          "cp-art-312-1",
+          "lep-126-8",
+          "lep-126-0",
+          "cp-art-33-1",
+          "lep-126-7"
+        ],
+        "bge+reranked": [
+          "lep-126-0",
+          "lep-126-2",
+          "lep-126-8",
+          "lep-126-3",
+          "lep-126-7"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9490829834248871,
+        "hybrid": 0.9456250118091702,
+        "reranked": 5.761417007306591,
+        "bge": 31.518250005319715,
+        "bge+lexical": 32.481790985912085,
+        "bge+reranked": 37.28979200241156
+      }
+    },
+    {
+      "question": "trabalhar na cadeia desconta tempo da pena?",
+      "expected_sources": [
+        "lep-126-0",
+        "lep-126-3"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "lep-126-0",
+        "lep-126-2",
+        "lep-126-3"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-88-1",
+          "cp-art-36-1",
+          "lep-128-0",
+          "lep-127-0",
+          "lep-126-1"
+        ],
+        "hybrid": [
+          "cp-art-88-1",
+          "cp-art-36-1",
+          "lep-128-0",
+          "lep-127-0",
+          "lep-126-1"
+        ],
+        "reranked": [
+          "lep-126-0",
+          "lep-126-2",
+          "lep-126-3",
+          "lep-126-1",
+          "lep-126-7"
+        ],
+        "bge": [
+          "cp-art-149-1",
+          "cp-art-316-1",
+          "lep-126-0",
+          "cp-art-148-1",
+          "lep-126-3"
+        ],
+        "bge+lexical": [
+          "lep-126-0",
+          "lep-128-0",
+          "lep-126-1",
+          "cp-art-42-1",
+          "lep-126-8"
+        ],
+        "bge+reranked": [
+          "lep-126-0",
+          "lep-126-3",
+          "lep-126-2",
+          "lep-126-1",
+          "lep-126-8"
+        ]
+      },
+      "ms": {
+        "lexical": 1.063125004293397,
+        "hybrid": 1.0419579921290278,
+        "reranked": 5.997083004331216,
+        "bge": 31.67187501094304,
+        "bge+lexical": 32.756000029621646,
+        "bge+reranked": 37.6801670063287
+      }
+    },
+    {
+      "question": "quanto pode perder de tempo remido por falta grave?",
+      "expected_sources": [
+        "lep-127-0"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "lep-127-0"
+      ],
+      "rankings": {
+        "lexical": [
+          "lep-127-0",
+          "lep-128-0",
+          "cp-art-285-1",
+          "cpp-155-1",
+          "cp-art-108-1"
+        ],
+        "hybrid": [
+          "lep-127-0",
+          "lep-128-0",
+          "cp-art-285-1",
+          "cpp-155-1",
+          "cp-art-108-1"
+        ],
+        "reranked": [
+          "lep-127-0",
+          "lep-128-0",
+          "lep-126-1",
+          "lep-126-0",
+          "lep-126-7"
+        ],
+        "bge": [
+          "lep-127-0",
+          "cp-art-157-1",
+          "lep-128-0",
+          "cp-art-316-1",
+          "cp155-animais-2016"
+        ],
+        "bge+lexical": [
+          "lep-127-0",
+          "lep-128-0",
+          "cp-art-157-1",
+          "cp-art-285-1",
+          "cp-art-316-1"
+        ],
+        "bge+reranked": [
+          "lep-127-0",
+          "lep-128-0",
+          "lep-126-7",
+          "cp-art-157-1",
+          "lep-126-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9788330062292516,
+        "hybrid": 0.9483750036451966,
+        "reranked": 4.462124983547255,
+        "bge": 30.50374999293126,
+        "bge+lexical": 31.50341598666273,
+        "bge+reranked": 34.97837498434819
+      }
+    },
+    {
+      "question": "Como funciona o livramento condicional?",
+      "expected_sources": [
+        "lep-131-0",
+        "lep-132-0"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "lep-131-0",
+        "lep-132-0"
+      ],
+      "rankings": {
+        "lexical": [
+          "lep-66-8",
+          "lep-131-0",
+          "lep-132-0",
+          "cp-art-112-1",
+          "cp-art-113-1"
+        ],
+        "hybrid": [
+          "lep-66-8",
+          "lep-131-0",
+          "lep-132-0",
+          "cp-art-112-1",
+          "cp-art-113-1"
+        ],
+        "reranked": [
+          "lep-131-0",
+          "lep-132-0",
+          "lep-66-8",
+          "lep-112-17",
+          "lep-66-7"
+        ],
+        "bge": [
+          "lep-131-0",
+          "cp-art-83-1",
+          "lep-132-0",
+          "cp-art-113-1",
+          "cp-art-87-1"
+        ],
+        "bge+lexical": [
+          "lep-131-0",
+          "lep-132-0",
+          "lep-66-8",
+          "cp-art-83-1",
+          "cp-art-113-1"
+        ],
+        "bge+reranked": [
+          "lep-131-0",
+          "lep-132-0",
+          "cp-art-83-1",
+          "lep-66-8",
+          "lep-112-17"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9977909794542938,
+        "hybrid": 0.9833340009208769,
+        "reranked": 5.034333007642999,
+        "bge": 30.960000003688037,
+        "bge+lexical": 31.976915983250365,
+        "bge+reranked": 36.004833033075556
+      }
+    },
+    {
+      "question": "quando cabe prisão preventiva?",
+      "expected_sources": [
+        "cpp-312-0",
+        "cpp-312-2"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "cpp-312-0",
+        "cpp-312-2",
+        "cpp-315-0"
+      ],
+      "rankings": {
+        "lexical": [
+          "cpp-315-0",
+          "cpp-312-1",
+          "cpp-312-2",
+          "cpp-316-1",
+          "cpp-315-1"
+        ],
+        "hybrid": [
+          "cpp-315-0",
+          "cpp-312-1",
+          "cpp-312-2",
+          "cpp-316-1",
+          "cpp-315-1"
+        ],
+        "reranked": [
+          "cpp-312-0",
+          "cpp-312-2",
+          "cpp-315-0",
+          "cpp-315-1",
+          "cpp-312-1"
+        ],
+        "bge": [
+          "cpp-312-0",
+          "cpp-312-1",
+          "cpp-312-2",
+          "cpp-315-1",
+          "cpp-316-1"
+        ],
+        "bge+lexical": [
+          "cpp-312-1",
+          "cpp-312-2",
+          "cpp-312-0",
+          "cpp-315-0",
+          "cpp-315-1"
+        ],
+        "bge+reranked": [
+          "cpp-312-0",
+          "cpp-312-2",
+          "cpp-312-1",
+          "cpp-315-1",
+          "cpp-315-0"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0983329848386347,
+        "hybrid": 1.0865410149563104,
+        "reranked": 5.110041995067149,
+        "bge": 30.638208001619205,
+        "bge+lexical": 31.751081987749785,
+        "bge+reranked": 35.75695797917433
+      }
+    },
+    {
+      "question": "a decisão de prisão preventiva precisa explicar os motivos?",
+      "expected_sources": [
+        "cpp-315-0",
+        "cpp-315-1"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cpp-315-0",
+        "cpp-315-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cpp-316-1",
+          "cpp-315-0",
+          "cpp-312-2",
+          "cpp-312-1",
+          "cpp-315-1"
+        ],
+        "hybrid": [
+          "cpp-316-1",
+          "cpp-315-0",
+          "cpp-312-2",
+          "cpp-312-1",
+          "cpp-315-1"
+        ],
+        "reranked": [
+          "cpp-315-0",
+          "cpp-315-1",
+          "cpp-316-1",
+          "cpp-312-2",
+          "cpp-312-1"
+        ],
+        "bge": [
+          "cpp-315-1",
+          "cpp-312-2",
+          "cpp-315-0",
+          "cpp-312-0",
+          "cpp-312-1"
+        ],
+        "bge+lexical": [
+          "cpp-312-2",
+          "cpp-315-0",
+          "cpp-315-1",
+          "cpp-316-1",
+          "cpp-312-1"
+        ],
+        "bge+reranked": [
+          "cpp-315-1",
+          "cpp-315-0",
+          "cpp-312-2",
+          "cpp-316-1",
+          "cpp-312-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9262080129701644,
+        "hybrid": 0.904499989701435,
+        "reranked": 5.50929200835526,
+        "bge": 31.001541996374726,
+        "bge+lexical": 31.947624986059964,
+        "bge+reranked": 36.52216799673624
+      }
+    },
+    {
+      "question": "o juiz pode revogar a preventiva?",
+      "expected_sources": [
+        "cpp-316-0"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cpp-316-0"
+      ],
+      "rankings": {
+        "lexical": [
+          "cpp-316-0",
+          "cpp-315-1",
+          "cp-art-87-1",
+          "lep-127-0",
+          "cpp-315-0"
+        ],
+        "hybrid": [
+          "cpp-316-0",
+          "cpp-315-1",
+          "cp-art-87-1",
+          "lep-127-0",
+          "cpp-315-0"
+        ],
+        "reranked": [
+          "cpp-316-0",
+          "cpp-316-1",
+          "cpp-315-1",
+          "cpp-315-0",
+          "cpp-312-1"
+        ],
+        "bge": [
+          "cpp-316-0",
+          "cpp-316-1",
+          "cp-art-87-1",
+          "cpp-312-0",
+          "cp-art-81-1"
+        ],
+        "bge+lexical": [
+          "cpp-316-0",
+          "cp-art-87-1",
+          "cpp-315-1",
+          "cpp-316-1",
+          "cpp-312-1"
+        ],
+        "bge+reranked": [
+          "cpp-316-0",
+          "cpp-316-1",
+          "cp-art-87-1",
+          "cpp-315-1",
+          "cpp-312-0"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0173750051762909,
+        "hybrid": 0.9883329912554473,
+        "reranked": 4.642417014110833,
+        "bge": 30.67349997581914,
+        "bge+lexical": 31.70962497824803,
+        "bge+reranked": 35.326583980349824
+      }
+    },
+    {
+      "question": "podem usar prova ilegal no processo?",
+      "expected_sources": [
+        "cpp-157-0",
+        "cpp-157-1"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cpp-157-0",
+        "cpp-157-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cpp-155-0",
+          "cp-art-344-1",
+          "cpp-155-1",
+          "cpp-157-3",
+          "cpp-316-1"
+        ],
+        "hybrid": [
+          "cpp-155-0",
+          "cp-art-344-1",
+          "cpp-155-1",
+          "cpp-157-3",
+          "cpp-316-1"
+        ],
+        "reranked": [
+          "cpp-157-0",
+          "cpp-157-1",
+          "cpp-155-0",
+          "cpp-157-3",
+          "cpp-157-2"
+        ],
+        "bge": [
+          "cpp-157-0",
+          "cpp-157-1",
+          "cp-art-356-1",
+          "cp-art-342-1",
+          "cpp-157-3"
+        ],
+        "bge+lexical": [
+          "cp-art-344-1",
+          "cpp-157-3",
+          "cpp-155-0",
+          "cpp-157-0",
+          "cp-art-342-1"
+        ],
+        "bge+reranked": [
+          "cpp-157-0",
+          "cpp-157-1",
+          "cpp-157-3",
+          "cp-art-344-1",
+          "cpp-155-0"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9581249905750155,
+        "hybrid": 0.9357499948237091,
+        "reranked": 4.4317920110188425,
+        "bge": 29.827541002305225,
+        "bge+lexical": 30.803290981566533,
+        "bge+reranked": 34.27008300786838
+      }
+    },
+    {
+      "question": "art. 155 do Código de Processo Penal",
+      "expected_sources": [
+        "cpp-155-0"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cpp-155-0",
+        "cpp-155-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cpp-155-0",
+          "cpp-155-1",
+          "cpp-157-0",
+          "cpp-316-0",
+          "cpp-593-3"
+        ],
+        "hybrid": [
+          "cpp-155-0",
+          "cpp-155-1",
+          "cpp-157-0",
+          "cpp-316-0",
+          "cpp-593-3"
+        ],
+        "reranked": [
+          "cpp-155-0",
+          "cpp-155-1",
+          "cpp-157-0",
+          "cpp-316-0",
+          "cpp-593-3"
+        ],
+        "bge": [
+          "cpp-157-0",
+          "cpp-155-0",
+          "cpp-155-1",
+          "cpp-593-1",
+          "cpp-593-0"
+        ],
+        "bge+lexical": [
+          "cpp-155-0",
+          "cpp-157-0",
+          "cpp-155-1",
+          "cpp-593-1",
+          "cpp-593-0"
+        ],
+        "bge+reranked": [
+          "cpp-155-0",
+          "cpp-157-0",
+          "cpp-155-1",
+          "cpp-593-1",
+          "cpp-593-0"
+        ]
+      },
+      "ms": {
+        "lexical": 0.12608402175828815,
+        "hybrid": 0.11841702507808805,
+        "reranked": 0.12733298353850842,
+        "bge": 19.271375000244007,
+        "bge+lexical": 19.41079302923754,
+        "bge+reranked": 19.406915991567075
+      }
+    },
+    {
+      "question": "art. 155 do Código Penal",
+      "expected_sources": [
+        "cp155-caput"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp155-animais",
+        "cp155-caput",
+        "cp155-pena"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp155-caput",
+          "cp155-pena",
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp-art-175-1"
+        ],
+        "hybrid": [
+          "cp155-caput",
+          "cp155-pena",
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp-art-175-1"
+        ],
+        "reranked": [
+          "cp155-caput",
+          "cp155-pena",
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp-art-175-1"
+        ],
+        "bge": [
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp-art-145-1",
+          "cp-art-58-1",
+          "cp-art-295-1"
+        ],
+        "bge+lexical": [
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp155-caput",
+          "cp-art-175-1",
+          "cp155-pena"
+        ],
+        "bge+reranked": [
+          "cp155-animais",
+          "cp-art-170-1",
+          "cp155-caput",
+          "cp-art-175-1",
+          "cp155-pena"
+        ]
+      },
+      "ms": {
+        "lexical": 1.3021250197198242,
+        "hybrid": 1.26862499746494,
+        "reranked": 3.8179580005817115,
+        "bge": 18.09141700505279,
+        "bge+lexical": 19.40720804850571,
+        "bge+reranked": 21.917957987170666
+      }
+    },
+    {
+      "question": "qual a diferença entre obrigação tributária principal e acessória?",
+      "expected_sources": [
+        "ctn-113-1",
+        "ctn-113-2"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "ctn-113-1",
+        "ctn-113-2",
+        "ctn-113-3"
+      ],
+      "rankings": {
+        "lexical": [
+          "ctn-113-0",
+          "ctn-113-3",
+          "ctn-113-2",
+          "ctn-113-1",
+          "cp-art-91-a-1"
+        ],
+        "hybrid": [
+          "ctn-113-0",
+          "ctn-113-3",
+          "ctn-113-2",
+          "ctn-113-1",
+          "cp-art-91-a-1"
+        ],
+        "reranked": [
+          "ctn-113-1",
+          "ctn-113-2",
+          "ctn-113-3",
+          "ctn-113-0",
+          "ctn-142-0"
+        ],
+        "bge": [
+          "ctn-113-0",
+          "ctn-113-3",
+          "ctn-113-2",
+          "ctn-113-1",
+          "ctn-142-0"
+        ],
+        "bge+lexical": [
+          "ctn-113-0",
+          "ctn-113-3",
+          "ctn-113-2",
+          "ctn-113-1",
+          "fiscal-1"
+        ],
+        "bge+reranked": [
+          "ctn-113-0",
+          "ctn-113-1",
+          "ctn-113-2",
+          "ctn-113-3",
+          "ctn-142-0"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9549999958835542,
+        "hybrid": 0.9348750172648579,
+        "reranked": 6.970415997784585,
+        "bge": 31.170957983704284,
+        "bge+lexical": 32.1448749746196,
+        "bge+reranked": 38.15287398174405
+      }
+    },
+    {
+      "question": "qual órgão constitui o crédito tributário?",
+      "expected_sources": [
+        "ctn-142-0"
+      ],
+      "expected_status": null,
+      "status": "partial",
+      "cited": [
+        "ctn-142-0"
+      ],
+      "rankings": {
+        "lexical": [
+          "ctn-142-0",
+          "ctn-113-1",
+          "cp-art-293-1",
+          "cp-art-359-a-1",
+          "ctn-113-0"
+        ],
+        "hybrid": [
+          "ctn-142-0",
+          "ctn-113-1",
+          "cp-art-293-1",
+          "cp-art-359-a-1",
+          "ctn-113-0"
+        ],
+        "reranked": [
+          "ctn-142-0",
+          "ctn-113-1",
+          "ctn-113-0",
+          "ctn-113-3",
+          "ctn-113-2"
+        ],
+        "bge": [
+          "ctn-142-0",
+          "ctn-113-0",
+          "ctn-113-1",
+          "ctn-113-2",
+          "fiscal-1"
+        ],
+        "bge+lexical": [
+          "ctn-142-0",
+          "ctn-113-1",
+          "ctn-113-0",
+          "ctn-113-2",
+          "cp-art-293-1"
+        ],
+        "bge+reranked": [
+          "ctn-142-0",
+          "ctn-113-0",
+          "ctn-113-1",
+          "ctn-113-2",
+          "ctn-113-3"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0917499894276261,
+        "hybrid": 1.0437079763505608,
+        "reranked": 4.395042022224516,
+        "bge": 30.090165993897244,
+        "bge+lexical": 31.199540972011164,
+        "bge+reranked": 34.496208012569696
+      }
+    },
+    {
+      "question": "penas por fraude fiscal",
+      "expected_sources": [
+        "fiscal-1-pena",
+        "fiscal-2-pena"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "fiscal-1",
+        "fiscal-1-pena",
+        "fiscal-2",
+        "fiscal-2-pena"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-347-1",
+          "cp-art-289-1",
+          "cp-art-358-1",
+          "cp-art-215-1",
+          "cp-art-177-1"
+        ],
+        "hybrid": [
+          "cp-art-347-1",
+          "cp-art-289-1",
+          "cp-art-358-1",
+          "cp-art-215-1",
+          "cp-art-177-1"
+        ],
+        "reranked": [
+          "fiscal-2",
+          "fiscal-1",
+          "fiscal-1-pena",
+          "fiscal-2-pena",
+          "fiscal-8"
+        ],
+        "bge": [
+          "fiscal-2-pena",
+          "cp-art-179-1",
+          "cp-art-171-2",
+          "cp-art-177-1",
+          "cp-art-289-1"
+        ],
+        "bge+lexical": [
+          "cp-art-289-1",
+          "cp-art-177-1",
+          "cp-art-179-1",
+          "cp-art-215-1",
+          "cp-art-171-2"
+        ],
+        "bge+reranked": [
+          "fiscal-2-pena",
+          "fiscal-1-pena",
+          "cp-art-289-1",
+          "cp-art-177-1",
+          "cp-art-179-1"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0342919849790633,
+        "hybrid": 1.0089580027852207,
+        "reranked": 4.844584007514641,
+        "bge": 30.1874169963412,
+        "bge+lexical": 31.240791984600946,
+        "bge+reranked": 35.04745999816805
+      }
+    },
+    {
+      "question": "quanto de cadeia dá sonegar imposto?",
+      "expected_sources": [
+        "fiscal-1-pena",
+        "fiscal-2-pena"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "fiscal-1",
+        "fiscal-1-pena",
+        "fiscal-2",
+        "fiscal-2-pena"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-152-1",
+          "cp-art-285-1",
+          "cpp-155-1",
+          "cp-art-108-1",
+          "cp-art-20-1"
+        ],
+        "hybrid": [
+          "cp-art-152-1",
+          "cp-art-285-1",
+          "cpp-155-1",
+          "cp-art-108-1",
+          "cp-art-20-1"
+        ],
+        "reranked": [
+          "fiscal-1",
+          "fiscal-1-pena",
+          "fiscal-2",
+          "fiscal-2-pena",
+          "fiscal-8"
+        ],
+        "bge": [
+          "cp-art-316-1",
+          "cp-art-148-1",
+          "cp-art-334-1",
+          "cp-art-159-1",
+          "cp-art-314-1"
+        ],
+        "bge+lexical": [
+          "cp-art-334-1",
+          "cp-art-152-1",
+          "cp-art-316-1",
+          "cp-art-148-1",
+          "cp-art-285-1"
+        ],
+        "bge+reranked": [
+          "fiscal-1-pena",
+          "cp-art-334-1",
+          "fiscal-2-pena",
+          "cp-art-316-1",
+          "fiscal-1"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0970000002998859,
+        "hybrid": 1.0562090028543025,
+        "reranked": 5.465249996632338,
+        "bge": 30.723333009518683,
+        "bge+lexical": 31.838083028560504,
+        "bge+reranked": 36.20054098428227
+      }
+    },
+    {
+      "question": "penas por fraudi fisca",
+      "expected_sources": [
+        "fiscal-1-pena",
+        "fiscal-2-pena"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "fiscal-1",
+        "fiscal-1-pena",
+        "fiscal-2",
+        "fiscal-2-pena"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-53-1",
+          "cp-art-84-1",
+          "lep-66-4",
+          "cp-art-69-1",
+          "cp-art-118-1"
+        ],
+        "hybrid": [
+          "cp-art-53-1",
+          "cp-art-84-1",
+          "lep-66-4",
+          "cp-art-69-1",
+          "cp-art-118-1"
+        ],
+        "reranked": [
+          "fiscal-1",
+          "fiscal-1-pena",
+          "fiscal-2",
+          "fiscal-2-pena",
+          "fiscal-8"
+        ],
+        "bge": [
+          "cp-art-171-2",
+          "fiscal-2-pena",
+          "cp-art-313-a-1",
+          "cp-art-177-1",
+          "cp-art-171-1"
+        ],
+        "bge+lexical": [
+          "cp-art-171-2",
+          "cp-art-53-1",
+          "cp-art-84-1",
+          "fiscal-2-pena",
+          "cp-art-313-a-1"
+        ],
+        "bge+reranked": [
+          "fiscal-2-pena",
+          "cp-art-171-2",
+          "fiscal-1",
+          "fiscal-1-pena",
+          "cp-art-313-a-1"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0483340010978281,
+        "hybrid": 0.9942500037141144,
+        "reranked": 4.940540995448828,
+        "bge": 30.643416015664116,
+        "bge+lexical": 31.712208001408726,
+        "bge+reranked": 35.59624802437611
+      }
+    },
+    {
+      "question": "Se eu furtar uma ovelha, é crime?",
+      "expected_sources": [
+        "cp155-animais",
+        "cp155-caput"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp155-animais",
+        "cp155-caput"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp63",
+          "cp59",
+          "cp65",
+          "cp61",
+          "cpp-282-2"
+        ],
+        "hybrid": [
+          "cp155-animais",
+          "cp63",
+          "cp155-pena",
+          "cp59",
+          "cp155-caput"
+        ],
+        "reranked": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp155-caput",
+          "cp63",
+          "cp59"
+        ],
+        "bge": [
+          "cp-art-180-a-1",
+          "cp155-animais-2016",
+          "cp-art-180-1",
+          "cp155-pena",
+          "cp155-animais"
+        ],
+        "bge+lexical": [
+          "cp-art-180-a-1",
+          "cp63",
+          "cp155-animais-2016",
+          "cp59",
+          "cp-art-180-1"
+        ],
+        "bge+reranked": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp-art-180-a-1",
+          "cp155-animais-2016",
+          "cp-art-180-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.18291600281372666,
+        "hybrid": 0.17845898400992155,
+        "reranked": 0.19637501100078225,
+        "bge": 30.729874997632578,
+        "bge+lexical": 30.92787499190308,
+        "bge+reranked": 30.93612499651499
+      }
+    },
+    {
+      "question": "qual a punição por golpe financeiro?",
+      "expected_sources": [
+        "cp-art-171-1"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp-art-171-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-121-b-1",
+          "cp-art-359-h-1",
+          "cp-art-359-c-1",
+          "cp-art-20-1",
+          "cp-art-359-m-1"
+        ],
+        "hybrid": [
+          "cp-art-121-b-1",
+          "cp-art-359-h-1",
+          "cp-art-359-c-1",
+          "cp-art-20-1",
+          "cp-art-359-m-1"
+        ],
+        "reranked": [
+          "cp-art-171-1",
+          "cp-art-171-2",
+          "cp-art-121-b-1",
+          "cp-art-359-h-1",
+          "cp-art-359-c-1"
+        ],
+        "bge": [
+          "cp-art-359-m-1",
+          "cp-art-359-g-1",
+          "cp-art-359-i-1",
+          "cp-art-158-1",
+          "cp-art-359-a-1"
+        ],
+        "bge+lexical": [
+          "cp-art-359-m-1",
+          "cp-art-121-b-1",
+          "cp-art-359-g-1",
+          "cp-art-359-h-1",
+          "cp-art-359-c-1"
+        ],
+        "bge+reranked": [
+          "cp-art-359-m-1",
+          "cp-art-171-1",
+          "cp-art-171-2",
+          "cp-art-359-g-1",
+          "cp-art-121-b-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9955000132322311,
+        "hybrid": 0.9685840050224215,
+        "reranked": 3.973874991061166,
+        "bge": 31.432333023985848,
+        "bge+lexical": 32.439583039376885,
+        "bge+reranked": 35.4137500107754
+      }
+    },
+    {
+      "question": "uma pessoa me ameaçou, isso é crime?",
+      "expected_sources": [
+        "cp-art-147-1"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp-art-147-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-183-1",
+          "cp-art-351-1",
+          "cp-art-73-1",
+          "cp-art-20-1",
+          "cp-art-239-1"
+        ],
+        "hybrid": [
+          "cp-art-183-1",
+          "cp-art-351-1",
+          "cp-art-73-1",
+          "cp-art-20-1",
+          "cp-art-239-1"
+        ],
+        "reranked": [
+          "cp-art-147-1",
+          "cp-art-183-1",
+          "cp-art-351-1",
+          "cp-art-73-1",
+          "cp-art-20-1"
+        ],
+        "bge": [
+          "cp-art-147-1",
+          "cp-art-147-c-1",
+          "cp-art-146-a-1",
+          "cp-art-147-a-1",
+          "cp-art-198-1"
+        ],
+        "bge+lexical": [
+          "cp-art-351-1",
+          "cp-art-352-1",
+          "cp-art-136-1",
+          "cp-art-344-1",
+          "cp-art-147-1"
+        ],
+        "bge+reranked": [
+          "cp-art-147-1",
+          "cp-art-351-1",
+          "cp-art-352-1",
+          "cp-art-136-1",
+          "cp-art-344-1"
+        ]
+      },
+      "ms": {
+        "lexical": 1.0665419977158308,
+        "hybrid": 1.0275410022586584,
+        "reranked": 4.024833993753418,
+        "bge": 32.22616697894409,
+        "bge+lexical": 33.31499997875653,
+        "bge+reranked": 36.26525096478872
+      }
+    },
+    {
+      "question": "qual a pena por homicídio?",
+      "expected_sources": [
+        "cp-art-121-1"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp-art-121-1"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-121-4",
+          "cp-art-121-3",
+          "cp-art-121-2",
+          "cp-art-258-1",
+          "cp-art-121-1"
+        ],
+        "hybrid": [
+          "cp-art-121-4",
+          "cp-art-121-3",
+          "cp-art-121-2",
+          "cp-art-258-1",
+          "cp-art-121-1"
+        ],
+        "reranked": [
+          "cp-art-121-1",
+          "cp-art-121-4",
+          "cp-art-121-3",
+          "cp-art-121-2",
+          "cp-art-258-1"
+        ],
+        "bge": [
+          "cp-art-121-1",
+          "cp-art-121-3",
+          "cp-art-121-4",
+          "cp-art-121-2",
+          "cp-art-121-b-1"
+        ],
+        "bge+lexical": [
+          "cp-art-121-4",
+          "cp-art-121-3",
+          "cp-art-121-1",
+          "cp-art-121-2",
+          "cp-art-258-1"
+        ],
+        "bge+reranked": [
+          "cp-art-121-1",
+          "cp-art-121-3",
+          "cp-art-121-4",
+          "cp-art-121-2",
+          "cp-art-258-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9009159984998405,
+        "hybrid": 0.878458988154307,
+        "reranked": 3.8421250064857304,
+        "bge": 30.50424999673851,
+        "bge+lexical": 31.41933199367486,
+        "bge+reranked": 34.354166011326015
+      }
+    },
+    {
+      "question": "confessar pode anular a agravante de reincidência?",
+      "expected_sources": [
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp67",
+        "resp1947-ementa",
+        "resp2198-voto",
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "rankings": {
+        "lexical": [
+          "s241",
+          "resp1947-ementa",
+          "t585-integral",
+          "cp63",
+          "t585-parcial"
+        ],
+        "hybrid": [
+          "resp1947-ementa",
+          "s241",
+          "t585-integral",
+          "t585-parcial",
+          "resp2198-ementa"
+        ],
+        "reranked": [
+          "resp1947-ementa",
+          "t585-parcial",
+          "t585-integral",
+          "resp2198-ementa",
+          "cp67"
+        ],
+        "bge": [
+          "t585-parcial",
+          "t585-integral",
+          "resp1947-ementa",
+          "s241",
+          "cp-art-95-1"
+        ],
+        "bge+lexical": [
+          "s241",
+          "resp1947-ementa",
+          "t585-integral",
+          "t585-parcial",
+          "cp64"
+        ],
+        "bge+reranked": [
+          "t585-parcial",
+          "resp1947-ementa",
+          "t585-integral",
+          "t1172",
+          "resp2198-ementa"
+        ]
+      },
+      "ms": {
+        "lexical": 0.18724999972619116,
+        "hybrid": 0.18004101002588868,
+        "reranked": 0.21983298938721418,
+        "bge": 30.077333009103313,
+        "bge+lexical": 30.277123994892463,
+        "bge+reranked": 30.30583300278522
+      }
+    },
+    {
+      "question": "a reincidência específica permite aumentar a pena acima de um sexto?",
+      "expected_sources": [
+        "t1172"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "t1172"
+      ],
+      "rankings": {
+        "lexical": [
+          "resp1947-ementa",
+          "t585-integral",
+          "t1172",
+          "cp63",
+          "s241"
+        ],
+        "hybrid": [
+          "t1172",
+          "resp1947-ementa",
+          "s241",
+          "t585-integral",
+          "lep-112-0"
+        ],
+        "reranked": [
+          "t1172",
+          "resp1947-ementa",
+          "s241",
+          "t585-integral",
+          "lep-112-0"
+        ],
+        "bge": [
+          "t1172",
+          "cp-art-226-1",
+          "cp-art-60-1",
+          "cp-art-71-1",
+          "cp61"
+        ],
+        "bge+lexical": [
+          "t1172",
+          "cp63",
+          "cp61",
+          "t585-integral",
+          "cp64"
+        ],
+        "bge+reranked": [
+          "t1172",
+          "cp61",
+          "cp63",
+          "t585-integral",
+          "cp64"
+        ]
+      },
+      "ms": {
+        "lexical": 0.18108400399796665,
+        "hybrid": 0.17508398741483688,
+        "reranked": 0.21212498540990055,
+        "bge": 33.53037501801737,
+        "bge+lexical": 33.72666804352775,
+        "bge+reranked": 33.7510000099428
+      }
+    },
+    {
+      "question": "dá para usar a mesma condenação duas vezes como maus antecedentes e reincidência?",
+      "expected_sources": [
+        "s241"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "s241"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp64",
+          "cp59",
+          "cp63",
+          "s241",
+          "cp61"
+        ],
+        "hybrid": [
+          "cp59",
+          "s241",
+          "cp61",
+          "cp64",
+          "cp63"
+        ],
+        "reranked": [
+          "cp59",
+          "s241",
+          "cp61",
+          "cp64",
+          "cp63"
+        ],
+        "bge": [
+          "s241",
+          "cp64",
+          "cp63",
+          "cp-art-71-1",
+          "t1172"
+        ],
+        "bge+lexical": [
+          "cp64",
+          "s241",
+          "cp63",
+          "cp61",
+          "cp59"
+        ],
+        "bge+reranked": [
+          "s241",
+          "cp64",
+          "cp63",
+          "cp61",
+          "t1172"
+        ]
+      },
+      "ms": {
+        "lexical": 0.1932079903781414,
+        "hybrid": 0.17595800454728305,
+        "reranked": 0.20908302394673228,
+        "bge": 31.701707979664207,
+        "bge+lexical": 31.907707976642996,
+        "bge+reranked": 31.919083005050197
+      }
+    },
+    {
+      "question": "como se calcula o prazo depurador de reincidência?",
+      "expected_sources": [
+        "cp64"
+      ],
+      "expected_status": null,
+      "status": "answered",
+      "cited": [
+        "cp64"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp64",
+          "cp63",
+          "s241",
+          "cp61",
+          "cpp-593-0"
+        ],
+        "hybrid": [
+          "cp64",
+          "cpp-593-0",
+          "s241",
+          "cp61",
+          "cp63"
+        ],
+        "reranked": [
+          "cp64",
+          "cpp-593-0",
+          "s241",
+          "cp61",
+          "cp63"
+        ],
+        "bge": [
+          "cp64",
+          "cp63",
+          "cp-art-94-1",
+          "cp-art-168-a-1",
+          "cp-art-316-1"
+        ],
+        "bge+lexical": [
+          "cp64",
+          "cp63",
+          "cp-art-94-1",
+          "s241",
+          "cp-art-168-a-1"
+        ],
+        "bge+reranked": [
+          "cp64",
+          "cp63",
+          "cpp-593-0",
+          "cp-art-94-1",
+          "s241"
+        ]
+      },
+      "ms": {
+        "lexical": 0.17925002612173557,
+        "hybrid": 0.17362501239404082,
+        "reranked": 0.20504198619164526,
+        "bge": 29.91058400948532,
+        "bge+lexical": 30.104042059974745,
+        "bge+reranked": 30.125166988000274
+      }
+    },
+    {
+      "question": "qual a previsão do tempo?",
+      "expected_sources": [],
+      "expected_status": "insufficient",
+      "status": "insufficient",
+      "cited": [],
+      "rankings": {
+        "lexical": [
+          "lep-128-0",
+          "lep-127-0",
+          "lep-126-1",
+          "cp-art-113-1",
+          "cp-art-4-1"
+        ],
+        "hybrid": [
+          "lep-128-0",
+          "lep-127-0",
+          "lep-126-1",
+          "cp-art-113-1",
+          "cp-art-4-1"
+        ],
+        "reranked": [
+          "lep-128-0",
+          "lep-127-0",
+          "lep-126-1",
+          "cp-art-113-1",
+          "cp-art-4-1"
+        ],
+        "bge": [
+          "cp-art-254-1",
+          "cp-art-332-1",
+          "cp-art-255-1",
+          "cpp-312-0",
+          "cp-art-319-1"
+        ],
+        "bge+lexical": [
+          "lep-128-0",
+          "cp-art-254-1",
+          "cp-art-112-1",
+          "cp-art-332-1",
+          "lep-127-0"
+        ],
+        "bge+reranked": [
+          "lep-128-0",
+          "cp-art-254-1",
+          "cp-art-112-1",
+          "cp-art-332-1",
+          "lep-127-0"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9771670156624168,
+        "hybrid": 0.9433750237803906,
+        "reranked": 3.52758402004838,
+        "bge": 29.382290987996385,
+        "bge+lexical": 30.383790988707915,
+        "bge+reranked": 32.92229099315591
+      }
+    },
+    {
+      "question": "Qual o prazo de prescrição para a infração disciplinar no presídio?",
+      "expected_sources": [],
+      "expected_status": "insufficient",
+      "status": "insufficient",
+      "cited": [],
+      "rankings": {
+        "lexical": [
+          "lep-127-0",
+          "cp-art-339-1",
+          "cp-art-114-1",
+          "cp-art-117-1",
+          "cp64"
+        ],
+        "hybrid": [
+          "cp-art-114-1",
+          "cp-art-10-1",
+          "cp-art-103-1",
+          "cp-art-115-1",
+          "cp-art-100-1"
+        ],
+        "reranked": [
+          "cp-art-114-1",
+          "cp-art-10-1",
+          "cp-art-103-1",
+          "cp-art-115-1",
+          "cp-art-100-1"
+        ],
+        "bge": [
+          "cp-art-109-1",
+          "cp-art-112-1",
+          "cp-art-111-1",
+          "cp-art-338-a-1",
+          "cp-art-117-1"
+        ],
+        "bge+lexical": [
+          "cp-art-112-1",
+          "cp-art-117-1",
+          "cp-art-114-1",
+          "cp-art-109-1",
+          "cp-art-113-1"
+        ],
+        "bge+reranked": [
+          "cp-art-114-1",
+          "cp-art-112-1",
+          "cp-art-117-1",
+          "cp-art-115-1",
+          "cp-art-116-1"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9742499969433993,
+        "hybrid": 1.0387080255895853,
+        "reranked": 4.470792016945779,
+        "bge": 34.66608398593962,
+        "bge+lexical": 35.659458982991055,
+        "bge+reranked": 39.14895898196846
+      }
+    },
+    {
+      "question": "e a multa?",
+      "expected_sources": [
+        "fiscal-8"
+      ],
+      "expected_status": "answered",
+      "status": "answered",
+      "cited": [
+        "fiscal-8"
+      ],
+      "rankings": {
+        "lexical": [
+          "cp-art-347-1",
+          "cp-art-289-1",
+          "cp-art-358-1",
+          "cp-art-215-1",
+          "cp-art-204-1"
+        ],
+        "hybrid": [
+          "cp-art-347-1",
+          "cp-art-289-1",
+          "cp-art-358-1",
+          "cp-art-215-1",
+          "cp-art-204-1"
+        ],
+        "reranked": [
+          "fiscal-2",
+          "fiscal-1-pena",
+          "fiscal-2-pena",
+          "fiscal-1",
+          "fiscal-8"
+        ],
+        "bge": [
+          "fiscal-2-pena",
+          "cp-art-50-1",
+          "cp-art-72-1",
+          "fiscal-8",
+          "cp-art-176-1"
+        ],
+        "bge+lexical": [
+          "cp-art-289-1",
+          "cp-art-72-1",
+          "cp-art-179-1",
+          "cp-art-347-1",
+          "fiscal-2-pena"
+        ],
+        "bge+reranked": [
+          "fiscal-2-pena",
+          "fiscal-8",
+          "fiscal-1-pena",
+          "cp-art-72-1",
+          "cp-art-289-1"
+        ]
+      },
+      "ms": {
+        "lexical": 1.1010830057784915,
+        "hybrid": 1.1362079821992666,
+        "reranked": 5.418708024080843,
+        "bge": 31.160500016994774,
+        "bge+lexical": 32.27795800194144,
+        "bge+reranked": 36.590416013496
+      }
+    },
+    {
+      "question": "qual era a regra de progressão em 20/04/2019?",
+      "expected_sources": [],
+      "expected_status": "insufficient",
+      "status": "insufficient",
+      "cited": [],
+      "rankings": {
+        "lexical": [
+          "cp-art-73-1",
+          "lep-112-16",
+          "lep-66-5",
+          "lep-112-17",
+          "lep-112-0"
+        ],
+        "hybrid": [
+          "cp-art-73-1",
+          "lep-112-16",
+          "lep-66-5",
+          "lep-112-17",
+          "lep-112-0"
+        ],
+        "reranked": [
+          "lep-66-5",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-112-16",
+          "lep-66-0"
+        ],
+        "bge": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "cp-art-226-1",
+          "lep-66-5"
+        ],
+        "bge+lexical": [
+          "lep-112-16",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-66-5",
+          "cp-art-33-2"
+        ],
+        "bge+reranked": [
+          "lep-112-0",
+          "lep-112-16",
+          "lep-66-5",
+          "lep-112-17",
+          "lep-126-7"
+        ]
+      },
+      "ms": {
+        "lexical": 0.9344579884782434,
+        "hybrid": 0.9140830079559237,
+        "reranked": 5.422874994110316,
+        "bge": 30.11066699400544,
+        "bge+lexical": 31.065374991158023,
+        "bge+reranked": 35.54574996815063
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 20261129,
+  "synthetic": true,
+  "total": 20000,
+  "splits": {
+    "train": {
+      "rows": 16000,
+      "context_documents": 340,
+      "target_documents": 333,
+      "unique_positive_answers": 333,
+      "labels": {
+        "answered": 9905,
+        "insufficient": 6095
+      },
+      "families": {
+        "artigo": 6834,
+        "fonte_parecida": 2291,
+        "fato_ausente": 3804,
+        "tema": 3071
+      }
+    },
+    "valid": {
+      "rows": 2000,
+      "context_documents": 43,
+      "target_documents": 43,
+      "unique_positive_answers": 43,
+      "labels": {
+        "answered": 1208,
+        "insufficient": 792
+      },
+      "families": {
+        "artigo": 847,
+        "fato_ausente": 482,
+        "fonte_parecida": 310,
+        "tema": 361
+      }
+    },
+    "test": {
+      "rows": 2000,
+      "context_documents": 42,
+      "target_documents": 42,
+      "unique_positive_answers": 42,
+      "labels": {
+        "insufficient": 792,
+        "answered": 1208
+      },
+      "families": {
+        "fonte_parecida": 291,
+        "artigo": 846,
+        "fato_ausente": 501,
+        "tema": 362
+      }
+    }
+  },
+  "index_sha256": "d3bb3f32d74d6befd93c9cb18c79dd152ddf9eae1de582dfa08cc4afa9de10f7"
+}

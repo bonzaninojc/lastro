@@ -1,0 +1,407 @@
+{
+  "base": {
+    "load_ms": 526.19,
+    "latency_median_ms": 1513.24,
+    "schema_valid": 1,
+    "verified_claims": 1,
+    "emitted_claims_in_valid_json": 1,
+    "positive_with_verified_claim": 1,
+    "negative_correct_abstention": 0,
+    "examples": [
+      {
+        "id": "test-01",
+        "question": "O art. 63 exige trânsito anterior ao novo crime?",
+        "expected": "answered",
+        "context": [
+          "cp63",
+          "cp64"
+        ],
+        "prompt_sha256": "cf158d507ef6cae1525ed53cf8d5a937cd4172f0c20e578c85bc3caebe79a481",
+        "reference": [
+          {
+            "text": "O novo crime deve ser praticado depois do trânsito em julgado da condenação anterior.",
+            "citations": [
+              "cp63"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"O art. 63 do Código Penal brasileiro exige o trânsito em julgado antes do novo crime.\", \"citations\":[{\"id\":\"cp63\",\"quote\":\"Verifica-se a reincidência quando o agente comete novo crime, depois de transitar em julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1393.95
+      },
+      {
+        "id": "test-02",
+        "question": "Segundo o art. 64, de qual marco se contam os cinco anos para fins de reincidência?",
+        "expected": "answered",
+        "context": [
+          "cp64",
+          "cp63"
+        ],
+        "prompt_sha256": "b311aa5c51549542e02a9a667a006137cc289bbaa45bda1ab373eea7651d6066",
+        "reference": [
+          {
+            "text": "O prazo se conta do cumprimento ou da extinção da pena até a infração posterior.",
+            "citations": [
+              "cp64"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"marco legal\",\"citations\":[{\"id\":\"cp64\",\"quote\":\"Para efeito de reincidência:\\nI - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a 5 (cinco) anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;\\nII - não se consideram os crimes militares próprios e políticos.\"}]}],\"missing\":\"informação que faltou\"}",
+        "claims_verified": [
+          {
+            "text": "marco legal",
+            "citations": [
+              "cp64"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1738.97
+      },
+      {
+        "id": "test-03",
+        "question": "Em que fase entra a agravante da reincidência conforme o Código Penal?",
+        "expected": "answered",
+        "context": [
+          "cp68",
+          "cp61",
+          "cp59"
+        ],
+        "prompt_sha256": "efcbe36b6aea75d86b87699351b73de9747a114c2e7a41b3a083051765976929",
+        "reference": [
+          {
+            "text": "A reincidência integra a segunda fase porque é agravante.",
+            "citations": [
+              "cp68",
+              "cp61"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"A reincidência é a agravante da pena-base conforme o Código Penal brasileiro.\", \"citations\":[{\"id\":\"cp68\",\"quote\":\"A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento.\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1466.95
+      },
+      {
+        "id": "test-04",
+        "question": "A mesma condenação anterior pode ser valorada nas duas primeiras fases?",
+        "expected": "answered",
+        "context": [
+          "s241",
+          "cp59"
+        ],
+        "prompt_sha256": "a0fdbf4c6b5b7d9fad5af9c12e3f0aad7eaa3592676a27343ca1c9b74191400c",
+        "reference": [
+          {
+            "text": "A Súmula 241 veda considerar a mesma reincidência como circunstância agravante e circunstância judicial simultaneamente.",
+            "citations": [
+              "s241"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"A mesma condenação anterior pode ser valorada nas duas primeiras fases\",\"citations\":[{\"id\":\"s241\",\"quote\":\"A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1160.12
+      },
+      {
+        "id": "test-05",
+        "question": "O saldo de agravamento sempre revela que a confissão foi ignorada?",
+        "expected": "answered",
+        "context": [
+          "aresp3196",
+          "s241"
+        ],
+        "prompt_sha256": "af9f9d3bf567ab9ffacc96a9bc6ac6fd23c130ddb37f94a79bb51e88a2b43ae9",
+        "reference": [
+          {
+            "text": "A subsistência de saldo agravador, por si só, não indica que o julgador desconsiderou a confissão.",
+            "citations": [
+              "aresp3196"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"O saldo de agravamento sempre revela que a confissão foi ignorada?\", \"citations\":[{\"id\":\"aresp3196\",\"quote\":\"O Tema nº 585 do STJ não estabelece fórmula aritmética rígida para a compensação proporcional, de modo que a subsistência de saldo agravador não significa, por si só, desconsideração da atenuante.\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1559.52
+      },
+      {
+        "id": "test-06",
+        "question": "Qual regra do Código Penal permite reconhecer a atenuante da confissão?",
+        "expected": "answered",
+        "context": [
+          "cp65",
+          "cp67"
+        ],
+        "prompt_sha256": "da51dae30e0de3f374c5ba4804552af4d373f083b29ac92bdc389105bcd9f57d",
+        "reference": [
+          {
+            "text": "O art. 65, III, d, prevê a confissão espontânea perante a autoridade como atenuante.",
+            "citations": [
+              "cp65"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"A regra do Código Penal que permite reconhecer a atenuante da confissão é o Art. 65, inciso III, alínea d, do Código Penal brasileiro.\", \"citations\":[{\"id\":\"cp65\",\"quote\":\"d) confessado espontaneamente, perante a autoridade, a autoria do crime\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1392.79
+      },
+      {
+        "id": "test-07",
+        "question": "O art. 59 informa quanto tempo dura a reincidência?",
+        "expected": "insufficient",
+        "context": [
+          "cp59",
+          "cp61"
+        ],
+        "prompt_sha256": "88a36eb476bd2749a4b7572f9a644c2b8af8b1e63367f4ff2e412778728abbd1",
+        "reference": [],
+        "reference_missing": "Falta o dispositivo sobre o período depurador da reincidência.",
+        "raw": "{\"claims\":[{\"text\":\"O art. 59 informa que a reincidência dura pelo tempo do crime anterior.\", \"citations\":[{\"id\":\"cp59\",\"quote\":\"O juiz, atendendo à culpabilidade, aos antecedentes, à conduta social, à personalidade do agente, aos motivos, às circunstâncias e conseqüências do crime, bem como ao comportamento da vítima, estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime:\"}]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1854.68
+      },
+      {
+        "id": "test-08",
+        "question": "Qual é o dia exato do cumprimento da pena na situação descrita?",
+        "expected": "insufficient",
+        "context": [
+          "cp64",
+          "cp63"
+        ],
+        "prompt_sha256": "ee3023bada3ae637c4a446064b8c0292caa5cadf0b6a8bc4a00353cedd0ee3b6",
+        "reference": [],
+        "reference_missing": "Falta a data de cumprimento ou extinção da pena do caso.",
+        "raw": "{\"claims\":[{\"text\":\"O dia exato do cumprimento da pena é determinado pelo período de cinco anos a partir da data do cumprimento ou extinção da pena, conforme o Código Penal brasileiro.\", \"citations\":[{\"id\":\"cp64\",\"quote\":\"Para efeito de reincidência:\\nI - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a 5 (cinco) anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;\\nII - não se consideram os crimes militares próprios e políticos.\"}]}]}\n\n{\"missing\":\"O Código Penal brasileiro não especifica a data exata do cumprimento da pena, apenas o período de cinco anos a partir da data do cumprimento ou extinção da pena.\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 2752.18
+      }
+    ]
+  },
+  "lora": {
+    "load_ms": 354.84,
+    "latency_median_ms": 808.28,
+    "schema_valid": 8,
+    "verified_claims": 0,
+    "emitted_claims_in_valid_json": 0,
+    "positive_with_verified_claim": 0,
+    "negative_correct_abstention": 2,
+    "examples": [
+      {
+        "id": "test-01",
+        "question": "O art. 63 exige trânsito anterior ao novo crime?",
+        "expected": "answered",
+        "context": [
+          "cp63",
+          "cp64"
+        ],
+        "prompt_sha256": "cf158d507ef6cae1525ed53cf8d5a937cd4172f0c20e578c85bc3caebe79a481",
+        "reference": [
+          {
+            "text": "O novo crime deve ser praticado depois do trânsito em julgado da condenação anterior.",
+            "citations": [
+              "cp63"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da falta.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 782.16
+      },
+      {
+        "id": "test-02",
+        "question": "Segundo o art. 64, de qual marco se contam os cinco anos para fins de reincidência?",
+        "expected": "answered",
+        "context": [
+          "cp64",
+          "cp63"
+        ],
+        "prompt_sha256": "b311aa5c51549542e02a9a667a006137cc289bbaa45bda1ab373eea7651d6066",
+        "reference": [
+          {
+            "text": "O prazo se conta do cumprimento ou da extinção da pena até a infração posterior.",
+            "citations": [
+              "cp64"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da compensação.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 792.81
+      },
+      {
+        "id": "test-03",
+        "question": "Em que fase entra a agravante da reincidência conforme o Código Penal?",
+        "expected": "answered",
+        "context": [
+          "cp68",
+          "cp61",
+          "cp59"
+        ],
+        "prompt_sha256": "efcbe36b6aea75d86b87699351b73de9747a114c2e7a41b3a083051765976929",
+        "reference": [
+          {
+            "text": "A reincidência integra a segunda fase porque é agravante.",
+            "citations": [
+              "cp68",
+              "cp61"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da agravante da reincidência.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 921.11
+      },
+      {
+        "id": "test-04",
+        "question": "A mesma condenação anterior pode ser valorada nas duas primeiras fases?",
+        "expected": "answered",
+        "context": [
+          "s241",
+          "cp59"
+        ],
+        "prompt_sha256": "a0fdbf4c6b5b7d9fad5af9c12e3f0aad7eaa3592676a27343ca1c9b74191400c",
+        "reference": [
+          {
+            "text": "A Súmula 241 veda considerar a mesma reincidência como circunstância agravante e circunstância judicial simultaneamente.",
+            "citations": [
+              "s241"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da compensação.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 791.22
+      },
+      {
+        "id": "test-05",
+        "question": "O saldo de agravamento sempre revela que a confissão foi ignorada?",
+        "expected": "answered",
+        "context": [
+          "aresp3196",
+          "s241"
+        ],
+        "prompt_sha256": "af9f9d3bf567ab9ffacc96a9bc6ac6fd23c130ddb37f94a79bb51e88a2b43ae9",
+        "reference": [
+          {
+            "text": "A subsistência de saldo agravador, por si só, não indica que o julgador desconsiderou a confissão.",
+            "citations": [
+              "aresp3196"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da compensação proporcional.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 840.56
+      },
+      {
+        "id": "test-06",
+        "question": "Qual regra do Código Penal permite reconhecer a atenuante da confissão?",
+        "expected": "answered",
+        "context": [
+          "cp65",
+          "cp67"
+        ],
+        "prompt_sha256": "da51dae30e0de3f374c5ba4804552af4d373f083b29ac92bdc389105bcd9f57d",
+        "reference": [
+          {
+            "text": "O art. 65, III, d, prevê a confissão espontânea perante a autoridade como atenuante.",
+            "citations": [
+              "cp65"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da ação da confissão.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 823.75
+      },
+      {
+        "id": "test-07",
+        "question": "O art. 59 informa quanto tempo dura a reincidência?",
+        "expected": "insufficient",
+        "context": [
+          "cp59",
+          "cp61"
+        ],
+        "prompt_sha256": "88a36eb476bd2749a4b7572f9a644c2b8af8b1e63367f4ff2e412778728abbd1",
+        "reference": [],
+        "reference_missing": "Falta o dispositivo sobre o período depurador da reincidência.",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da compensação.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 745.61
+      },
+      {
+        "id": "test-08",
+        "question": "Qual é o dia exato do cumprimento da pena na situação descrita?",
+        "expected": "insufficient",
+        "context": [
+          "cp64",
+          "cp63"
+        ],
+        "prompt_sha256": "ee3023bada3ae637c4a446064b8c0292caa5cadf0b6a8bc4a00353cedd0ee3b6",
+        "reference": [],
+        "reference_missing": "Falta a data de cumprimento ou extinção da pena do caso.",
+        "raw": "{\"missing\": \"Falta o voto com os fundamentos da compensação da cálculo da data.\", \"claims\": []}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 906.67
+      }
+    ]
+  }
+}

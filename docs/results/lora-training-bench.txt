@@ -1,0 +1,25 @@
+Loading pretrained model
+Loading datasets
+Training
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           runs/qwen-1.5b                                                                                    │
+│    type            lora · 8 layers · rank 8                                                                          │
+│    dataset         runs/lastro-bench                                                                                 │
+│    optimizer       adam · lr 5.0e-05                                                                                 │
+│    batch · iters   2 · 128                                                                                           │
+│    max seq         1,536                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.171% (2.638M/1543.714M)
+  iter   train_loss     tok/s     tokens
+     1    val 1.231    7.58s
+    16    0.297 ▼       47      2.0k
+    32    0.084 ▼       37      3.7k
+    48    0.065 ▼       47      5.7k
+    64    0.043 ▼       41      7.6k
+    80    0.022 ▼       40      9.5k
+    96    0.016 ▼       37     11.4k
+   112    0.019 ▲       37     13.5k
+   128    val 0.013    6.82s
+   128    0.028 ▲       42     15.5k
+  save  0000128_adapters.safetensors
+train ██████████████████████████████ 100% ·   128/128

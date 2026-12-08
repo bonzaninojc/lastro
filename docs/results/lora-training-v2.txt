@@ -1,0 +1,23 @@
+{'groups': {'train': ['resp1931145-sp', 'resp1947845-sp', 'resp2003716-rs', 'resp2198961-sp'], 'valid': ['aresp2975824-pr'], 'test': ['aresp3196201-ma', 'decreto-lei-2848', 'sumula241']}, 'cross_split_question_jaccard_ge_0_75': [], 'exact_cross_split_quotes': 0, 'balance': {'train': {'answered': 13, 'insufficient': 13}, 'valid': {'answered': 1, 'insufficient': 1}, 'test': {'answered': 6, 'insufficient': 2}}}
+Loading pretrained model
+Loading datasets
+Training
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           runs/qwen-1.5b                                                                                    │
+│    type            lora · 8 layers · rank 8                                                                          │
+│    dataset         runs/training-v2                                                                                  │
+│    optimizer       adam · lr 5.0e-05                                                                                 │
+│    batch · iters   1 · 52                                                                                            │
+│    max seq         1,536                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.171% (2.638M/1543.714M)
+  iter   train_loss     tok/s     tokens
+     1    val 1.929    0.75s
+    13    1.113 ▼       67      0.6k
+    26    val 1.053    0.70s
+    26    1.024 ▼       56      1.0k
+    39    0.414 ▼       62      1.5k
+    52    val 0.743    0.69s
+    52    0.408 ▼       63      2.0k
+  save  0000052_adapters.safetensors
+train ██████████████████████████████ 100% ·    52/52

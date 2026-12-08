@@ -1,0 +1,1801 @@
+{
+  "mode": "extractive",
+  "passed": 20,
+  "total": 20,
+  "cases": [
+    {
+      "id": "fiscal-plain",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "fiscal-1",
+        "fiscal-1-pena",
+        "fiscal-2",
+        "fiscal-2-pena"
+      ],
+      "question": "penas por fraude fiscal",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "O art. 1º da Lei 8.137/1990 prevê reclusão de 2 a 5 anos e multa para as hipóteses previstas nesse dispositivo, entre elas a supressão ou redução de tributo por omissão de informação ou declaração falsa.",
+          "citations": [
+            "fiscal-1",
+            "fiscal-1-pena"
+          ]
+        },
+        {
+          "text": "O art. 2º da Lei 8.137/1990 prevê detenção de 6 meses a 2 anos e multa. O inciso I inclui declaração falsa, omissão de declaração ou outra fraude para se eximir de pagar tributo.",
+          "citations": [
+            "fiscal-2",
+            "fiscal-2-pena"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "penas por fraude fiscal",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "crimes contra a ordem tributária",
+          "sonegação fiscal",
+          "Lei 8.137/1990"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "fiscal-2",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º, caput, I",
+            "rank": 1
+          },
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 2
+          },
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 3
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 4
+          },
+          {
+            "id": "fiscal-8",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 8º, caput",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-stj-omissao",
+            "title": "REsp 1.637.117/SP",
+            "locator": "Voto · art. 1º, I",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-347-1",
+            "title": "Código Penal",
+            "locator": "Art. 347",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-289-1",
+            "title": "Código Penal",
+            "locator": "Art. 289",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-358-1",
+            "title": "Código Penal",
+            "locator": "Art. 358",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 9.885332983685657,
+      "fallback": false
+    },
+    {
+      "id": "fiscal-variant",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "fiscal-1",
+        "fiscal-2"
+      ],
+      "question": "quanto de cadeia dá sonegar imposto?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "O art. 1º da Lei 8.137/1990 prevê reclusão de 2 a 5 anos e multa para as hipóteses previstas nesse dispositivo, entre elas a supressão ou redução de tributo por omissão de informação ou declaração falsa.",
+          "citations": [
+            "fiscal-1",
+            "fiscal-1-pena"
+          ]
+        },
+        {
+          "text": "O art. 2º da Lei 8.137/1990 prevê detenção de 6 meses a 2 anos e multa. O inciso I inclui declaração falsa, omissão de declaração ou outra fraude para se eximir de pagar tributo.",
+          "citations": [
+            "fiscal-2",
+            "fiscal-2-pena"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "quanto de cadeia dá sonegar imposto?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "crimes contra a ordem tributária",
+          "sonegação fiscal",
+          "Lei 8.137/1990"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 1
+          },
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 2
+          },
+          {
+            "id": "fiscal-2",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º, caput, I",
+            "rank": 3
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 4
+          },
+          {
+            "id": "fiscal-8",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 8º, caput",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-stj-omissao",
+            "title": "REsp 1.637.117/SP",
+            "locator": "Voto · art. 1º, I",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-152-1",
+            "title": "Código Penal",
+            "locator": "Art. 152",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-285-1",
+            "title": "Código Penal",
+            "locator": "Art. 285",
+            "rank": 8
+          },
+          {
+            "id": "cpp-155-1",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 155 · Parágrafo único",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 5.732040997827426,
+      "fallback": false
+    },
+    {
+      "id": "fiscal-typo",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "fiscal-1",
+        "fiscal-2"
+      ],
+      "question": "penas por fraudi fisca",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "O art. 1º da Lei 8.137/1990 prevê reclusão de 2 a 5 anos e multa para as hipóteses previstas nesse dispositivo, entre elas a supressão ou redução de tributo por omissão de informação ou declaração falsa.",
+          "citations": [
+            "fiscal-1",
+            "fiscal-1-pena"
+          ]
+        },
+        {
+          "text": "O art. 2º da Lei 8.137/1990 prevê detenção de 6 meses a 2 anos e multa. O inciso I inclui declaração falsa, omissão de declaração ou outra fraude para se eximir de pagar tributo.",
+          "citations": [
+            "fiscal-2",
+            "fiscal-2-pena"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "penas por fraudi fisca",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "crimes contra a ordem tributária",
+          "sonegação fiscal",
+          "Lei 8.137/1990"
+        ],
+        "corrections": {
+          "fisca": "fiscal"
+        },
+        "ranked": [
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 1
+          },
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 2
+          },
+          {
+            "id": "fiscal-2",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º, caput, I",
+            "rank": 3
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 4
+          },
+          {
+            "id": "fiscal-8",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 8º, caput",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-stj-omissao",
+            "title": "REsp 1.637.117/SP",
+            "locator": "Voto · art. 1º, I",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-53-1",
+            "title": "Código Penal",
+            "locator": "Art. 53",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-84-1",
+            "title": "Código Penal",
+            "locator": "Art. 84",
+            "rank": 8
+          },
+          {
+            "id": "lep-66-4",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · a) soma ou unificação de penas;",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 5.087625002488494,
+      "fallback": false
+    },
+    {
+      "id": "followup",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "fiscal-8"
+      ],
+      "question": "e a multa?",
+      "previous_used": true,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "O art. 8º da Lei 8.137/1990 fixa a faixa de 10 a 360 dias-multa para os crimes dos arts. 1º a 3º.",
+          "citations": [
+            "fiscal-8"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "e a multa?",
+        "contextual_query": "penas por fraude fiscal\nComplemento: e a multa?",
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "crimes contra a ordem tributária",
+          "sonegação fiscal",
+          "Lei 8.137/1990"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "fiscal-2",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º, caput, I",
+            "rank": 1
+          },
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 2
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 3
+          },
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 4
+          },
+          {
+            "id": "fiscal-8",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 8º, caput",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-stj-omissao",
+            "title": "REsp 1.637.117/SP",
+            "locator": "Voto · art. 1º, I",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-347-1",
+            "title": "Código Penal",
+            "locator": "Art. 347",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-289-1",
+            "title": "Código Penal",
+            "locator": "Art. 289",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-358-1",
+            "title": "Código Penal",
+            "locator": "Art. 358",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 7.847583998227492,
+      "fallback": false
+    },
+    {
+      "id": "new-topic",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-171-1"
+      ],
+      "question": "e se foi golpe online?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Estelionato.\n\nArt. 171. Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+          "citations": [
+            "cp-art-171-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "e se foi golpe online?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "estelionato"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-171-1",
+            "title": "Código Penal",
+            "locator": "Art. 171 · trecho 1",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-171-2",
+            "title": "Código Penal",
+            "locator": "Art. 171 · trecho 2",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-7-2",
+            "title": "Código Penal",
+            "locator": "Art. 7 · trecho 2",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-338-1",
+            "title": "Código Penal",
+            "locator": "Art. 338",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-138-1",
+            "title": "Código Penal",
+            "locator": "Art. 138",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-359-1",
+            "title": "Código Penal",
+            "locator": "Art. 359",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-324-1",
+            "title": "Código Penal",
+            "locator": "Art. 324",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-359-m-1",
+            "title": "Código Penal",
+            "locator": "Art. 359-M",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-81-1",
+            "title": "Código Penal",
+            "locator": "Art. 81",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 6.102957995608449,
+      "fallback": false
+    },
+    {
+      "id": "new-topic-rubric",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-129-1"
+      ],
+      "question": "qual a pena por lesão corporal?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Lesão corporal.\n\nArt. 129. Ofender a integridade corporal ou a saúde de outrem:\nPena - detenção, de três meses a um ano.",
+          "citations": [
+            "cp-art-129-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena por lesão corporal?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-129-1",
+            "title": "Código Penal",
+            "locator": "Art. 129 · trecho 1",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-129-2",
+            "title": "Código Penal",
+            "locator": "Art. 129 · trecho 2",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-129-3",
+            "title": "Código Penal",
+            "locator": "Art. 129 · trecho 3",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-129-4",
+            "title": "Código Penal",
+            "locator": "Art. 129 · trecho 4",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-263-1",
+            "title": "Código Penal",
+            "locator": "Art. 263",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-264-1",
+            "title": "Código Penal",
+            "locator": "Art. 264",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-258-1",
+            "title": "Código Penal",
+            "locator": "Art. 258",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-127-1",
+            "title": "Código Penal",
+            "locator": "Art. 127",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-137-1",
+            "title": "Código Penal",
+            "locator": "Art. 137",
+            "rank": 9
+          }
+        ],
+        "learned_articles": [
+          {
+            "article": "263",
+            "score": 0.373
+          },
+          {
+            "article": "264",
+            "score": 0.245
+          }
+        ]
+      },
+      "elapsed_ms": 4.586750001180917,
+      "fallback": false
+    },
+    {
+      "id": "threat",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-147-1"
+      ],
+      "question": "uma pessoa me ameaçou, isso é crime?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Ameaça.\n\nArt. 147. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave:\nPena - detenção, de um a seis meses, ou multa.",
+          "citations": [
+            "cp-art-147-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "uma pessoa me ameaçou, isso é crime?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "ameaça"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-147-1",
+            "title": "Código Penal",
+            "locator": "Art. 147",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-183-1",
+            "title": "Código Penal",
+            "locator": "Art. 183",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-351-1",
+            "title": "Código Penal",
+            "locator": "Art. 351",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-73-1",
+            "title": "Código Penal",
+            "locator": "Art. 73",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-20-1",
+            "title": "Código Penal",
+            "locator": "Art. 20",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-239-1",
+            "title": "Código Penal",
+            "locator": "Art. 239",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-121-b-1",
+            "title": "Código Penal",
+            "locator": "Art. 121-B",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-136-1",
+            "title": "Código Penal",
+            "locator": "Art. 136",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-352-1",
+            "title": "Código Penal",
+            "locator": "Art. 352",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 4.332208976848051,
+      "fallback": false
+    },
+    {
+      "id": "fraud",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-171-1"
+      ],
+      "question": "qual a pena para quem comete golpe financeiro?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Estelionato.\n\nArt. 171. Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:\nPena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.",
+          "citations": [
+            "cp-art-171-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena para quem comete golpe financeiro?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "estelionato"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-171-1",
+            "title": "Código Penal",
+            "locator": "Art. 171 · trecho 1",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-171-2",
+            "title": "Código Penal",
+            "locator": "Art. 171 · trecho 2",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-181-1",
+            "title": "Código Penal",
+            "locator": "Art. 181",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-359-h-1",
+            "title": "Código Penal",
+            "locator": "Art. 359-H",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-151-1",
+            "title": "Código Penal",
+            "locator": "Art. 151",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-359-c-1",
+            "title": "Código Penal",
+            "locator": "Art. 359-C",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-295-1",
+            "title": "Código Penal",
+            "locator": "Art. 295",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-296-1",
+            "title": "Código Penal",
+            "locator": "Art. 296",
+            "rank": 8
+          },
+          {
+            "id": "cp63",
+            "title": "Código Penal",
+            "locator": "Art. 63",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 4.461709002498537,
+      "fallback": false
+    },
+    {
+      "id": "association",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-288-1"
+      ],
+      "question": "qual a pena por associação criminosa?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Associação Criminosa.\n\nArt. 288. Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes:\nPena - reclusão, de 1 (um) a 3 (três) anos.",
+          "citations": [
+            "cp-art-288-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena por associação criminosa?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-288-1",
+            "title": "Código Penal",
+            "locator": "Art. 288",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-199-1",
+            "title": "Código Penal",
+            "locator": "Art. 199",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-320-1",
+            "title": "Código Penal",
+            "locator": "Art. 320",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-157-4",
+            "title": "Código Penal",
+            "locator": "Art. 157 · trecho 4",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-111-1",
+            "title": "Código Penal",
+            "locator": "Art. 111",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-121-3",
+            "title": "Código Penal",
+            "locator": "Art. 121 · trecho 3",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-180-2",
+            "title": "Código Penal",
+            "locator": "Art. 180 · trecho 2",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-158-1",
+            "title": "Código Penal",
+            "locator": "Art. 158",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-148-1",
+            "title": "Código Penal",
+            "locator": "Art. 148",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 4.207666992442682,
+      "fallback": false
+    },
+    {
+      "id": "robbery",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-157-1"
+      ],
+      "question": "qual a pena por roubo?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Roubo.\n\nArt. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência:\nPena - reclusão, de 6 (seis) a 10 (dez) anos, e multa.",
+          "citations": [
+            "cp-art-157-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena por roubo?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-157-1",
+            "title": "Código Penal",
+            "locator": "Art. 157 · trecho 1",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-157-4",
+            "title": "Código Penal",
+            "locator": "Art. 157 · trecho 4",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-157-2",
+            "title": "Código Penal",
+            "locator": "Art. 157 · trecho 2",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-157-3",
+            "title": "Código Penal",
+            "locator": "Art. 157 · trecho 3",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-183-1",
+            "title": "Código Penal",
+            "locator": "Art. 183",
+            "rank": 5
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 3.507624991470948,
+      "fallback": false
+    },
+    {
+      "id": "defamation",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-139-1"
+      ],
+      "question": "qual a pena por difamação?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Difamação.\n\nArt. 139. Difamar alguém, imputando-lhe fato ofensivo à sua reputação:\nPena - detenção, de três meses a um ano, e multa.",
+          "citations": [
+            "cp-art-139-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena por difamação?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-139-1",
+            "title": "Código Penal",
+            "locator": "Art. 139",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-143-1",
+            "title": "Código Penal",
+            "locator": "Art. 143",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-142-1",
+            "title": "Código Penal",
+            "locator": "Art. 142",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-144-1",
+            "title": "Código Penal",
+            "locator": "Art. 144",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-141-1",
+            "title": "Código Penal",
+            "locator": "Art. 141",
+            "rank": 5
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 3.7143749941606075,
+      "fallback": false
+    },
+    {
+      "id": "homicide",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cp-art-121-1"
+      ],
+      "question": "qual a pena por homicídio?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Homicídio simples.\n\nArt. 121. Matar alguém:\nPena - reclusão, de seis a vinte anos.",
+          "citations": [
+            "cp-art-121-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "qual a pena por homicídio?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "homicídio simples"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-121-1",
+            "title": "Código Penal",
+            "locator": "Art. 121 · trecho 1",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-121-4",
+            "title": "Código Penal",
+            "locator": "Art. 121 · trecho 4",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-121-3",
+            "title": "Código Penal",
+            "locator": "Art. 121 · trecho 3",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-121-2",
+            "title": "Código Penal",
+            "locator": "Art. 121 · trecho 2",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-258-1",
+            "title": "Código Penal",
+            "locator": "Art. 258",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-122-2",
+            "title": "Código Penal",
+            "locator": "Art. 122 · trecho 2",
+            "rank": 6
+          },
+          {
+            "id": "cp-art-282-1",
+            "title": "Código Penal",
+            "locator": "Art. 282",
+            "rank": 7
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 4.186665988527238,
+      "fallback": false
+    },
+    {
+      "id": "law-reference",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "fiscal-1",
+        "fiscal-1-pena"
+      ],
+      "question": "art. 1º da Lei 8.137/1990",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.",
+          "citations": [
+            "fiscal-1-pena"
+          ]
+        },
+        {
+          "text": "O art. 1º, I, abrange suprimir ou reduzir tributo por omissão de informação ou declaração falsa às autoridades fazendárias.",
+          "citations": [
+            "fiscal-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "art. 1º da Lei 8.137/1990",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 1
+          },
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 2
+          },
+          {
+            "id": "fiscal-8",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 8º, caput",
+            "rank": 3
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 4
+          },
+          {
+            "id": "fiscal-2",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º, caput, I",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-stj-omissao",
+            "title": "REsp 1.637.117/SP",
+            "locator": "Voto · art. 1º, I",
+            "rank": 6
+          },
+          {
+            "id": "resp1947-ementa",
+            "title": "REsp 1.947.845/SP",
+            "locator": "Ementa · item 2",
+            "rank": 7
+          },
+          {
+            "id": "t1172",
+            "title": "Tema Repetitivo 1172",
+            "locator": "Tese firmada",
+            "rank": 8
+          },
+          {
+            "id": "t585-parcial",
+            "title": "Tema Repetitivo 585",
+            "locator": "Tese firmada · segunda parte",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 0.26058300863951445,
+      "fallback": false
+    },
+    {
+      "id": "uncovered",
+      "status": "insufficient",
+      "expected": "insufficient",
+      "expected_citations": [],
+      "question": "qual a previsão do tempo?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [],
+      "missing": "Esta pergunta precisa de evidência adicional. Os trechos encontrados não sustentam uma resposta para a matéria solicitada.",
+      "trace": {
+        "question": "qual a previsão do tempo?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "lep-128-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 128, caput",
+            "rank": 1
+          },
+          {
+            "id": "lep-127-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 127, caput",
+            "rank": 2
+          },
+          {
+            "id": "lep-126-1",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 1º",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-113-1",
+            "title": "Código Penal",
+            "locator": "Art. 113",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-4-1",
+            "title": "Código Penal",
+            "locator": "Art. 4",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-42-1",
+            "title": "Código Penal",
+            "locator": "Art. 42",
+            "rank": 6
+          },
+          {
+            "id": "lep-126-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126, caput",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-88-1",
+            "title": "Código Penal",
+            "locator": "Art. 88",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-28-1",
+            "title": "Código Penal",
+            "locator": "Art. 28",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 3.7597919872496277,
+      "fallback": false
+    },
+    {
+      "id": "execution",
+      "status": "partial",
+      "expected": "partial",
+      "expected_citations": [
+        "lep-112-0",
+        "lep-112-17",
+        "lep-66-5"
+      ],
+      "question": "Como pedir progressão de regime?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "O juízo da execução decide sobre a passagem para um regime menos rigoroso.",
+          "citations": [
+            "lep-66-5",
+            "lep-112-0"
+          ]
+        },
+        {
+          "text": "A decisão de progressão deve ser motivada e precedida de manifestação do Ministério Público e da defesa.",
+          "citations": [
+            "lep-112-17"
+          ]
+        }
+      ],
+      "missing": "Para avaliar os requisitos e o lapso aplicáveis, faltam a data do fato, a natureza da condenação, a situação de reincidência e o cálculo da execução.",
+      "trace": {
+        "question": "Como pedir progressão de regime?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "Competência do juízo da execução Progressão de regime Progressão de regime"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "lep-66-5",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · b) progressão ou regressão nos regimes;",
+            "rank": 1
+          },
+          {
+            "id": "lep-112-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112, caput",
+            "rank": 2
+          },
+          {
+            "id": "lep-112-17",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112 · § 2º",
+            "rank": 3
+          },
+          {
+            "id": "lep-112-16",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112 · § 1º",
+            "rank": 4
+          },
+          {
+            "id": "lep-126-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126, caput",
+            "rank": 5
+          },
+          {
+            "id": "lep-126-8",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 6º",
+            "rank": 6
+          },
+          {
+            "id": "lep-66-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66, caput",
+            "rank": 7
+          },
+          {
+            "id": "lep-66-1",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · I",
+            "rank": 8
+          },
+          {
+            "id": "lep-66-10",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · IV",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 5.327541992301121,
+      "fallback": false
+    },
+    {
+      "id": "remission",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "lep-126-0",
+        "lep-126-2",
+        "lep-126-3"
+      ],
+      "question": "trabalhar na cadeia reduz a pena?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "No regime fechado ou semiaberto, trabalho ou estudo podem abater parte do tempo de execução da pena.",
+          "citations": [
+            "lep-126-0"
+          ]
+        },
+        {
+          "text": "A regra é um dia de pena a cada três dias de trabalho ou a cada doze horas de estudo, distribuídas em pelo menos três dias.",
+          "citations": [
+            "lep-126-2",
+            "lep-126-3"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "trabalhar na cadeia reduz a pena?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "Remição por estudo ou trabalho Remição por estudo ou trabalho Remição por estudo ou trabalho"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "lep-126-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126, caput",
+            "rank": 1
+          },
+          {
+            "id": "lep-126-2",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · I",
+            "rank": 2
+          },
+          {
+            "id": "lep-126-3",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · II",
+            "rank": 3
+          },
+          {
+            "id": "lep-126-1",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 1º",
+            "rank": 4
+          },
+          {
+            "id": "lep-126-10",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 8º",
+            "rank": 5
+          },
+          {
+            "id": "lep-126-4",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 2º",
+            "rank": 6
+          },
+          {
+            "id": "lep-126-5",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 3º",
+            "rank": 7
+          },
+          {
+            "id": "lep-126-6",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 4º",
+            "rank": 8
+          },
+          {
+            "id": "lep-126-7",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 126 · § 5º",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 5.909750005230308,
+      "fallback": false
+    },
+    {
+      "id": "procedure",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "cpp-155-0"
+      ],
+      "question": "art. 155 do CPP",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+          "citations": [
+            "cpp-155-0"
+          ]
+        },
+        {
+          "text": "Parágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil.",
+          "citations": [
+            "cpp-155-1"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "art. 155 do CPP",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cpp-155-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 155, caput",
+            "rank": 1
+          },
+          {
+            "id": "cpp-155-1",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 155 · Parágrafo único",
+            "rank": 2
+          },
+          {
+            "id": "cpp-593-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 593, caput",
+            "rank": 3
+          },
+          {
+            "id": "cpp-282-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 282, caput",
+            "rank": 4
+          },
+          {
+            "id": "cpp-315-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 315, caput",
+            "rank": 5
+          },
+          {
+            "id": "cpp-157-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 157, caput",
+            "rank": 6
+          },
+          {
+            "id": "cpp-312-1",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 312 · § 1º",
+            "rank": 7
+          },
+          {
+            "id": "cpp-316-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 316, caput",
+            "rank": 8
+          },
+          {
+            "id": "cpp-312-0",
+            "title": "Código de Processo Penal",
+            "locator": "Art. 312, caput",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 0.24416600354015827,
+      "fallback": false
+    },
+    {
+      "id": "tax-administration",
+      "status": "answered",
+      "expected": "answered",
+      "expected_citations": [
+        "ctn-113-2",
+        "ctn-113-3"
+      ],
+      "question": "o que é obrigação tributária acessória?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [
+        {
+          "text": "A obrigação principal tem por objeto o pagamento de tributo ou penalidade pecuniária.",
+          "citations": [
+            "ctn-113-1"
+          ]
+        },
+        {
+          "text": "A obrigação acessória corresponde a prestações positivas ou negativas previstas em lei para arrecadação ou fiscalização. A inobservância gera obrigação principal em relação à penalidade pecuniária.",
+          "citations": [
+            "ctn-113-2",
+            "ctn-113-3"
+          ]
+        }
+      ],
+      "missing": "",
+      "trace": {
+        "question": "o que é obrigação tributária acessória?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [
+          "Obrigação tributária principal e acessória Obrigação tributária principal e acessória Obrigação tributária principal e acessória"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "ctn-113-1",
+            "title": "Código Tributário Nacional",
+            "locator": "Art. 113 · § 1º",
+            "rank": 1
+          },
+          {
+            "id": "ctn-113-2",
+            "title": "Código Tributário Nacional",
+            "locator": "Art. 113 · § 2º",
+            "rank": 2
+          },
+          {
+            "id": "ctn-113-3",
+            "title": "Código Tributário Nacional",
+            "locator": "Art. 113 · § 3º",
+            "rank": 3
+          },
+          {
+            "id": "ctn-113-0",
+            "title": "Código Tributário Nacional",
+            "locator": "Art. 113, caput",
+            "rank": 4
+          },
+          {
+            "id": "ctn-142-0",
+            "title": "Código Tributário Nacional",
+            "locator": "Art. 142, caput",
+            "rank": 5
+          },
+          {
+            "id": "fiscal-1",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º, caput, I",
+            "rank": 6
+          },
+          {
+            "id": "fiscal-1-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 1º · pena",
+            "rank": 7
+          },
+          {
+            "id": "fiscal-2-pena",
+            "title": "Lei 8.137/1990",
+            "locator": "Art. 2º · pena",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-359-c-1",
+            "title": "Código Penal",
+            "locator": "Art. 359-C",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 6.677750003291294,
+      "fallback": false
+    },
+    {
+      "id": "execution-historical",
+      "status": "insufficient",
+      "expected": "insufficient",
+      "expected_citations": [],
+      "question": "qual era a regra de progressão em 20/04/2019?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [],
+      "missing": "O módulo contém a redação consultada em 29/11/2026. Falta a redação aplicável à data informada.",
+      "trace": {
+        "question": "qual era a regra de progressão em 20/04/2019?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": "2019-04-20",
+        "alternatives": [
+          "Competência do juízo da execução Progressão de regime Progressão de regime"
+        ],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "lep-66-5",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · b) progressão ou regressão nos regimes;",
+            "rank": 1
+          },
+          {
+            "id": "lep-112-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112, caput",
+            "rank": 2
+          },
+          {
+            "id": "lep-112-17",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112 · § 2º",
+            "rank": 3
+          },
+          {
+            "id": "lep-112-16",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 112 · § 1º",
+            "rank": 4
+          },
+          {
+            "id": "lep-66-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66, caput",
+            "rank": 5
+          },
+          {
+            "id": "lep-66-1",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · I",
+            "rank": 6
+          },
+          {
+            "id": "lep-66-10",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · IV",
+            "rank": 7
+          },
+          {
+            "id": "lep-66-2",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · II",
+            "rank": 8
+          },
+          {
+            "id": "lep-66-3",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 66 · III",
+            "rank": 9
+          }
+        ]
+      },
+      "elapsed_ms": 5.5003339948598295,
+      "fallback": false
+    },
+    {
+      "id": "uncovered-exec",
+      "status": "insufficient",
+      "expected": "insufficient",
+      "expected_citations": [],
+      "question": "Qual o prazo de prescrição para a infração disciplinar no presídio?",
+      "previous_used": false,
+      "passed": true,
+      "generation": "extractive",
+      "claims": [],
+      "missing": "Esta pergunta precisa de evidência adicional. Os trechos encontrados não sustentam uma resposta para a matéria solicitada.",
+      "trace": {
+        "question": "Qual o prazo de prescrição para a infração disciplinar no presídio?",
+        "contextual_query": null,
+        "filters": {},
+        "method": "reranked",
+        "fact_date": null,
+        "alternatives": [],
+        "corrections": {},
+        "ranked": [
+          {
+            "id": "cp-art-114-1",
+            "title": "Código Penal",
+            "locator": "Art. 114",
+            "rank": 1
+          },
+          {
+            "id": "cp-art-10-1",
+            "title": "Código Penal",
+            "locator": "Art. 10",
+            "rank": 2
+          },
+          {
+            "id": "cp-art-103-1",
+            "title": "Código Penal",
+            "locator": "Art. 103",
+            "rank": 3
+          },
+          {
+            "id": "cp-art-115-1",
+            "title": "Código Penal",
+            "locator": "Art. 115",
+            "rank": 4
+          },
+          {
+            "id": "cp-art-100-1",
+            "title": "Código Penal",
+            "locator": "Art. 100",
+            "rank": 5
+          },
+          {
+            "id": "cp-art-107-1",
+            "title": "Código Penal",
+            "locator": "Art. 107",
+            "rank": 6
+          },
+          {
+            "id": "lep-127-0",
+            "title": "Lei de Execução Penal",
+            "locator": "Art. 127, caput",
+            "rank": 7
+          },
+          {
+            "id": "cp-art-339-1",
+            "title": "Código Penal",
+            "locator": "Art. 339",
+            "rank": 8
+          },
+          {
+            "id": "cp-art-117-1",
+            "title": "Código Penal",
+            "locator": "Art. 117",
+            "rank": 9
+          }
+        ],
+        "learned_articles": []
+      },
+      "elapsed_ms": 4.846875002840534,
+      "fallback": false
+    }
+  ]
+}

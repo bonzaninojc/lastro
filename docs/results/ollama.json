@@ -1,0 +1,226 @@
+{
+  "model": "qwen2.5:3b",
+  "status": {
+    "partial": 1,
+    "answered": 5,
+    "insufficient": 1
+  },
+  "status_matches": 6,
+  "claims_with_snapshot_citation": 10,
+  "rejected_claims": 2,
+  "latency_median_ms": 1841.9054,
+  "cases": [
+    {
+      "id": "r01",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "answered",
+      "status": "partial",
+      "claims": [
+        {
+          "text": "É possível na segunda fase da dosimetria da pena compensar integralmente a atenuante da confissão espontânea com a agravante da reincidência, específica ou não.",
+          "citations": [
+            "t585-integral"
+          ]
+        },
+        {
+          "text": "Na hipótese dos autos, comprovada a reincidência específica da recorrente, deve a referida agravante ser compensada integralmente com a atenuante da confissão.",
+          "citations": [
+            "resp1947-ementa"
+          ]
+        },
+        {
+          "text": "Nos casos de multirreincidência, deve ser reconhecida a preponderância da agravante prevista no art. 61, I, do Código Penal, sendo admissível a sua compensação proporcional com a atenuante da confissão espontânea.",
+          "citations": [
+            "t585-parcial"
+          ]
+        },
+        {
+          "text": "A atenuante de confissão deve ser parcialmente compensada com a multirreincidência do sentenciado.",
+          "citations": [
+            "resp2198-voto"
+          ]
+        }
+      ],
+      "sources": [
+        "t585-integral",
+        "resp1947-ementa",
+        "t585-parcial",
+        "resp2198-voto",
+        "resp2198-ementa",
+        "cp61",
+        "aresp2975",
+        "cp68",
+        "cp67"
+      ],
+      "missing": "Não há evidências sobre o caso específico dos autos e não se pode afirmar que a atenuante da confissão seja sempre compensada integral ou parcialmente, dependendo das circunstâncias específicas.",
+      "mode": "ollama",
+      "generation": "ollama",
+      "fallback": false,
+      "rejected": 0,
+      "retrieval_ms": 0.08358398918062449,
+      "elapsed_ms": 7308.250374990166
+    },
+    {
+      "id": "r02",
+      "question": "A reincidência específica permite aumento acima de 1/6?",
+      "expected": "answered",
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Quando a reincidência específica é o único fundamento, aumento superior a um sexto exige caso excepcional e fundamentação detalhada em dados concretos do caso.",
+          "citations": [
+            "t1172"
+          ]
+        }
+      ],
+      "sources": [
+        "t1172",
+        "resp1947-ementa",
+        "s241",
+        "t585-integral",
+        "cp61",
+        "cp68",
+        "cp63",
+        "cp67",
+        "resp2198-ementa"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "retrieval_ms": 0.4953749885316938,
+      "elapsed_ms": 1147.0996249991003
+    },
+    {
+      "id": "r03",
+      "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+      "expected": "answered",
+      "status": "answered",
+      "claims": [
+        {
+          "text": "A Súmula 241 veda considerar a mesma reincidência como agravante e como circunstância judicial simultaneamente.",
+          "citations": [
+            "s241"
+          ]
+        }
+      ],
+      "sources": [
+        "cp59",
+        "s241",
+        "cp61",
+        "cp63",
+        "cp64",
+        "resp1947-ementa",
+        "t1172",
+        "cp67",
+        "t585-integral"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": true,
+      "rejected": 1,
+      "retrieval_ms": 0.18279199139215052,
+      "elapsed_ms": 1841.9054169935407
+    },
+    {
+      "id": "r07",
+      "question": "art. 64",
+      "expected": "answered",
+      "status": "answered",
+      "claims": [
+        {
+          "text": "A condenação anterior deixa de prevalecer para reincidência quando decorrerem mais de cinco anos entre o cumprimento ou a extinção da pena e a infração posterior, com a regra de cômputo prevista no inciso I. Crimes militares próprios e políticos também ficam excluídos.",
+          "citations": [
+            "cp64"
+          ]
+        }
+      ],
+      "sources": [
+        "cp64"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": false,
+      "rejected": 0,
+      "retrieval_ms": 0.13020899496041238,
+      "elapsed_ms": 0.15524998889304698
+    },
+    {
+      "id": "r09",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "answered",
+      "status": "answered",
+      "claims": [
+        {
+          "text": "É possível na segunda fase da dosimetria da pena a compensação integral da atenuante da confissão espontânea com a agravante da reincidência, seja ela específica ou não.",
+          "citations": [
+            "t585-integral"
+          ]
+        },
+        {
+          "text": "Nos casos de multirreincidência, deve ser reconhecida a preponderância da agravante prevista no art. 61, I, do Código Penal, sendo admissível a sua compensação proporcional com a atenuante da confissão espontânea, em estrito atendimento aos princípios da individualização da pena e da proporcionalidade.",
+          "citations": [
+            "t585-parcial"
+          ]
+        }
+      ],
+      "sources": [
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "ollama",
+      "fallback": false,
+      "rejected": 0,
+      "retrieval_ms": 0.06837499677203596,
+      "elapsed_ms": 4126.6107090050355
+    },
+    {
+      "id": "r12",
+      "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+      "expected": "insufficient",
+      "status": "insufficient",
+      "claims": [],
+      "sources": [
+        "cp64",
+        "aresp2975",
+        "t585-parcial"
+      ],
+      "missing": "O recorte cobre reincidência na dosimetria. Esta pergunta precisa de evidência adicional ou de uma formulação mais específica.",
+      "mode": "ollama",
+      "generation": "extractive",
+      "fallback": false,
+      "rejected": 0,
+      "retrieval_ms": 0.15483300376217812,
+      "elapsed_ms": 0.21058300626464188
+    },
+    {
+      "id": "r15",
+      "question": "Saldo agravador após compensação proporcional com confissão",
+      "expected": "answered",
+      "status": "answered",
+      "claims": [
+        {
+          "text": "O Tema nº 585 do STJ não estabelece fórmula aritmética rígida para a compensação proporcional, de modo que a subsistência de saldo agravador não significa, por si só, desconsideração da atenuante.",
+          "citations": [
+            "aresp3196"
+          ]
+        }
+      ],
+      "sources": [
+        "aresp3196"
+      ],
+      "missing": "",
+      "mode": "ollama",
+      "generation": "ollama",
+      "fallback": false,
+      "rejected": 0,
+      "retrieval_ms": 0.059250000049360096,
+      "elapsed_ms": 2177.2453330049757
+    }
+  ]
+}

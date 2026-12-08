@@ -1,0 +1,416 @@
+{
+  "source": "rafaelsouza-tech/rag-eval-ptbr/tributario-golden/test",
+  "rows_scored": 35,
+  "all_articles_indexed": 2,
+  "any_article_indexed": 2,
+  "response_status": {
+    "insufficient": 33,
+    "answered": 2
+  },
+  "note": "Cobertura por dispositivo e comportamento da rota. A avaliação não atribui correção jurídica.",
+  "cases": [
+    {
+      "id": "trib-0001",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-100"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0002",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-104"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0003",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-106"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0004",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-108"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0005",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-113"
+      ],
+      "articles_in_lastro": [
+        "ctn:art-113"
+      ],
+      "all_articles_indexed": true,
+      "status": "answered",
+      "cited": [
+        "ctn-113-1",
+        "ctn-113-2",
+        "ctn-113-3"
+      ]
+    },
+    {
+      "id": "trib-0006",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-113"
+      ],
+      "articles_in_lastro": [
+        "ctn:art-113"
+      ],
+      "all_articles_indexed": true,
+      "status": "answered",
+      "cited": [
+        "ctn-113-1",
+        "ctn-113-2",
+        "ctn-113-3"
+      ]
+    },
+    {
+      "id": "trib-0007",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-116"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0008",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-116",
+        "ctn:art-117"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0009",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-130"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0010",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-133"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0011",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-134",
+        "ctn:art-135"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0012",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-138"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0013",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-145",
+        "ctn:art-149"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0014",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-147"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0015",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-148"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0016",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-150",
+        "ctn:art-173"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0017",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-152"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0018",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-155"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0019",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-173"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0020",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-174"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0021",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-174"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0022",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-170a"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0023",
+      "upstream_answerable": true,
+      "required_articles": [
+        "ctn:art-175",
+        "ctn:art-176",
+        "ctn:art-180"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0024",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-3"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0025",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-12",
+        "lc123:art-3",
+        "lc123:art-3-p9",
+        "lc123:art-3-p9a"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0026",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-16",
+        "lc123:art-16-p2"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0027",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-17"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0028",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-13"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0029",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-13-p1"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0030",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-30",
+        "lc123:art-30-p1",
+        "lc123:art-31"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0031",
+      "upstream_answerable": true,
+      "required_articles": [
+        "lc123:art-29",
+        "lc123:art-29-p1",
+        "lc123:art-29-p2"
+      ],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0032",
+      "upstream_answerable": false,
+      "required_articles": [],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0033",
+      "upstream_answerable": false,
+      "required_articles": [],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0034",
+      "upstream_answerable": false,
+      "required_articles": [],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    },
+    {
+      "id": "trib-0035",
+      "upstream_answerable": false,
+      "required_articles": [],
+      "articles_in_lastro": [],
+      "all_articles_indexed": false,
+      "status": "insufficient",
+      "cited": []
+    }
+  ]
+}

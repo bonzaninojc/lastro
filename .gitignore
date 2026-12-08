@@ -1,0 +1,24 @@
+__pycache__/
+.venv/
+.venv-*/
+runs/
+.DS_Store
+
+# Ambientes, caches e segredos
+.env
+.env.*
+!.env.example
+.pytest_cache/
+node_modules/
+
+# Pesos de modelo e artefatos grandes (o adaptador LoRA em docs/results fica versionado)
+*.gguf
+*.bin
+/runs/
+
+# Versões antigas dos vídeos de apresentação (mantida a v4, a capa e o teaser)
+docs/media/lastro-apresentacao.mp4
+docs/media/lastro-apresentacao-sem-audio.mp4
+docs/media/lastro-apresentacao-v3-horizontal.mp4
+docs/media/lastro-apresentacao-v3-pt-br.srt
+docs/media/lastro-apresentacao-pt-br.srt

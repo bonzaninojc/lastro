@@ -1,0 +1,455 @@
+{
+  "train": [
+    {
+      "id": "train-01",
+      "question": "A confissão espontânea pode compensar reincidência específica na segunda fase?",
+      "sources": [
+        "t585-integral"
+      ],
+      "claims": [
+        {
+          "text": "A compensação integral é possível na segunda fase também para a reincidência específica.",
+          "citations": [
+            "t585-integral"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-02",
+      "question": "O que muda na compensação da confissão se houver multirreincidência?",
+      "sources": [
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "claims": [
+        {
+          "text": "Na multirreincidência, a agravante prepondera e admite-se compensação proporcional com a confissão.",
+          "citations": [
+            "t585-parcial"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-03",
+      "question": "Compare a compensação da confissão no REsp 1.947.845/SP e no AgRg no REsp 2.198.961/SP.",
+      "sources": [
+        "resp2198-voto",
+        "resp1947-ementa",
+        "t585-parcial"
+      ],
+      "claims": [
+        {
+          "text": "No REsp 1.947.845/SP, a reincidência específica foi compensada integralmente com a confissão.",
+          "citations": [
+            "resp1947-ementa"
+          ]
+        },
+        {
+          "text": "No outro julgado, a multirreincidência levou à compensação parcial.",
+          "citations": [
+            "resp2198-voto"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-04",
+      "question": "A natureza específica da condenação anterior impede por si só a compensação integral com confissão?",
+      "sources": [
+        "t585-integral",
+        "t1172"
+      ],
+      "claims": [
+        {
+          "text": "O Tema 585 admite a compensação integral inclusive para a reincidência específica.",
+          "citations": [
+            "t585-integral"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-05",
+      "question": "A ementa do AgRg no REsp 2.198.961/SP aponta compensação integral ou parcial?",
+      "sources": [
+        "resp2198-ementa",
+        "t1172"
+      ],
+      "claims": [
+        {
+          "text": "A ementa registra compensação parcial no caso de multirreincidência.",
+          "citations": [
+            "resp2198-ementa"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-06",
+      "question": "Segundo o voto, qual foi a solução para a confissão diante da multirreincidência?",
+      "sources": [
+        "resp2198-voto"
+      ],
+      "claims": [
+        {
+          "text": "A atenuante da confissão foi parcialmente compensada.",
+          "citations": [
+            "resp2198-voto"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-07",
+      "question": "Quando cabe superar 1/6 usando apenas a reincidência específica?",
+      "sources": [
+        "t1172",
+        "t585-parcial"
+      ],
+      "claims": [
+        {
+          "text": "São exigidos caso excepcional e fundamentação detalhada baseada em dados concretos.",
+          "citations": [
+            "t1172"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-08",
+      "question": "O Tema 1172 trata do aumento na dosimetria ou de uma fração para progressão?",
+      "sources": [
+        "t1172"
+      ],
+      "claims": [
+        {
+          "text": "O trecho trata da fração de agravamento da pena pela reincidência específica.",
+          "citations": [
+            "t1172"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-09",
+      "question": "Posso concluir que houve multirreincidência em um caso só porque a tese menciona reincidência específica?",
+      "sources": [
+        "t1172"
+      ],
+      "claims": [],
+      "missing": "Faltam as condenações anteriores do caso e o fundamento do julgamento.",
+      "expected": "insufficient"
+    },
+    {
+      "id": "train-10",
+      "question": "Qual foi a fração matemática da compensação no voto exibido?",
+      "sources": [
+        "resp2198-voto",
+        "resp2198-ementa"
+      ],
+      "claims": [],
+      "missing": "Os trechos indicam compensação parcial, mas falta a fração aplicada no cálculo.",
+      "expected": "insufficient"
+    },
+    {
+      "id": "train-11",
+      "question": "O trecho do Tema 1172 informa a data do trânsito em julgado da condenação anterior?",
+      "sources": [
+        "t1172"
+      ],
+      "claims": [],
+      "missing": "Falta a data do trânsito em julgado da condenação anterior.",
+      "expected": "insufficient"
+    },
+    {
+      "id": "train-12",
+      "question": "A compensação integral é obrigatória em toda hipótese de confissão?",
+      "sources": [
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "claims": [
+        {
+          "text": "A tese admite a compensação integral e prevê preponderância da agravante em caso de multirreincidência.",
+          "citations": [
+            "t585-integral",
+            "t585-parcial"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-13",
+      "question": "Qual efeito a confissão produziu no caso concreto de multirreincidência da Sexta Turma?",
+      "sources": [
+        "resp2198-voto",
+        "t585-integral"
+      ],
+      "claims": [
+        {
+          "text": "A confissão atenuou a agravante da multirreincidência por compensação parcial.",
+          "citations": [
+            "resp2198-voto"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-14",
+      "question": "Em qual momento da dosimetria ocorre a compensação entre confissão e reincidência?",
+      "sources": [
+        "t585-integral"
+      ],
+      "claims": [
+        {
+          "text": "A compensação pode ocorrer na segunda fase da dosimetria.",
+          "citations": [
+            "t585-integral"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-15",
+      "question": "A tese sobre a fração de agravamento estabelece quanto deve ser abatido pela confissão?",
+      "sources": [
+        "t1172"
+      ],
+      "claims": [],
+      "missing": "Falta uma fonte sobre compensação da confissão e sobre a fração aplicada.",
+      "expected": "insufficient"
+    },
+    {
+      "id": "train-16",
+      "question": "O mero rótulo reincidente específico basta para elevar a pena em um quarto?",
+      "sources": [
+        "t1172",
+        "t585-integral"
+      ],
+      "claims": [
+        {
+          "text": "Acima de um sexto, quando a reincidência específica é o único fundamento, o Tema 1172 exige excepcionalidade e motivação concreta detalhada.",
+          "citations": [
+            "t1172"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-17",
+      "question": "Qual conclusão sobre a preponderância de agravante consta no trecho sobre múltiplas condenações?",
+      "sources": [
+        "t585-parcial"
+      ],
+      "claims": [
+        {
+          "text": "Em caso de multirreincidência, prepondera a agravante de reincidência.",
+          "citations": [
+            "t585-parcial"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "train-18",
+      "question": "A ementa exibida reproduz a íntegra dos fundamentos para adoção de compensação parcial?",
+      "sources": [
+        "resp2198-ementa"
+      ],
+      "claims": [],
+      "missing": "Falta o voto com os fundamentos da compensação parcial.",
+      "expected": "insufficient"
+    }
+  ],
+  "valid": [
+    {
+      "id": "valid-01",
+      "question": "A ementa informa se o STJ pode aprofundar a análise dos fatos em recurso especial?",
+      "sources": [
+        "aresp2975"
+      ],
+      "claims": [
+        {
+          "text": "O trecho indica que o reexame aprofundado de fatos e provas é vedado em recurso especial.",
+          "citations": [
+            "aresp2975"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "valid-02",
+      "question": "A ementa selecionada determina a proporção entre confissão e reincidência?",
+      "sources": [
+        "aresp2975"
+      ],
+      "claims": [],
+      "missing": "Falta trecho que trate da compensação entre confissão e reincidência.",
+      "expected": "insufficient"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "question": "O art. 63 exige trânsito anterior ao novo crime?",
+      "sources": [
+        "cp63",
+        "cp64"
+      ],
+      "claims": [
+        {
+          "text": "O novo crime deve ser praticado depois do trânsito em julgado da condenação anterior.",
+          "citations": [
+            "cp63"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-02",
+      "question": "Segundo o art. 64, de qual marco se contam os cinco anos para fins de reincidência?",
+      "sources": [
+        "cp64",
+        "cp63"
+      ],
+      "claims": [
+        {
+          "text": "O prazo se conta do cumprimento ou da extinção da pena até a infração posterior.",
+          "citations": [
+            "cp64"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-03",
+      "question": "Em que fase entra a agravante da reincidência conforme o Código Penal?",
+      "sources": [
+        "cp68",
+        "cp61",
+        "cp59"
+      ],
+      "claims": [
+        {
+          "text": "A reincidência integra a segunda fase porque é agravante.",
+          "citations": [
+            "cp68",
+            "cp61"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-04",
+      "question": "A mesma condenação anterior pode ser valorada nas duas primeiras fases?",
+      "sources": [
+        "s241",
+        "cp59"
+      ],
+      "claims": [
+        {
+          "text": "A Súmula 241 veda considerar a mesma reincidência como circunstância agravante e circunstância judicial simultaneamente.",
+          "citations": [
+            "s241"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-05",
+      "question": "O saldo de agravamento sempre revela que a confissão foi ignorada?",
+      "sources": [
+        "aresp3196",
+        "s241"
+      ],
+      "claims": [
+        {
+          "text": "A subsistência de saldo agravador, por si só, não indica que o julgador desconsiderou a confissão.",
+          "citations": [
+            "aresp3196"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-06",
+      "question": "Qual regra do Código Penal permite reconhecer a atenuante da confissão?",
+      "sources": [
+        "cp65",
+        "cp67"
+      ],
+      "claims": [
+        {
+          "text": "O art. 65, III, d, prevê a confissão espontânea perante a autoridade como atenuante.",
+          "citations": [
+            "cp65"
+          ]
+        }
+      ],
+      "missing": "",
+      "expected": "answered"
+    },
+    {
+      "id": "test-07",
+      "question": "O art. 59 informa quanto tempo dura a reincidência?",
+      "sources": [
+        "cp59",
+        "cp61"
+      ],
+      "claims": [],
+      "missing": "Falta o dispositivo sobre o período depurador da reincidência.",
+      "expected": "insufficient"
+    },
+    {
+      "id": "test-08",
+      "question": "Qual é o dia exato do cumprimento da pena na situação descrita?",
+      "sources": [
+        "cp64",
+        "cp63"
+      ],
+      "claims": [],
+      "missing": "Falta a data de cumprimento ou extinção da pena do caso.",
+      "expected": "insufficient"
+    }
+  ]
+}

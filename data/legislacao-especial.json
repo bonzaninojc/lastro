@@ -1,0 +1,117 @@
+[
+  {
+    "group": "lei-8137-1990",
+    "law": "8137",
+    "title": "Lei 8.137/1990",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "topic": "ordem-tributaria",
+    "date": "1990-12-27",
+    "date_label": "Data da norma",
+    "provenance": "planalto-8137",
+    "doc_id": "l8137-1",
+    "subtitle": "Crimes contra a ordem tributária · supressão ou redução de tributo",
+    "articles": [
+      "1"
+    ],
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm#art1",
+    "segments": [
+      {
+        "id": "fiscal-1",
+        "locator": "Art. 1º, caput, I",
+        "quote": "Art. 1° Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas:\nI - omitir informação, ou prestar declaração falsa às autoridades fazendárias;",
+        "summary": "O art. 1º, I, abrange suprimir ou reduzir tributo por omissão de informação ou declaração falsa às autoridades fazendárias.",
+        "overview": "O art. 1º da Lei 8.137/1990 prevê reclusão de 2 a 5 anos e multa para as hipóteses previstas nesse dispositivo, entre elas a supressão ou redução de tributo por omissão de informação ou declaração falsa."
+      },
+      {
+        "id": "fiscal-1-pena",
+        "locator": "Art. 1º · pena",
+        "quote": "Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa."
+      }
+    ]
+  },
+  {
+    "group": "lei-8137-1990",
+    "law": "8137",
+    "title": "Lei 8.137/1990",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "topic": "ordem-tributaria",
+    "date": "1990-12-27",
+    "date_label": "Data da norma",
+    "provenance": "planalto-8137",
+    "doc_id": "l8137-2",
+    "subtitle": "Crimes contra a ordem tributária · declaração falsa para evitar pagamento",
+    "articles": [
+      "2"
+    ],
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm#art2",
+    "segments": [
+      {
+        "id": "fiscal-2",
+        "locator": "Art. 2º, caput, I",
+        "quote": "Art. 2° Constitui crime da mesma natureza:\nI - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;",
+        "summary": "O art. 2º, I, inclui declaração falsa, omissão de declaração ou outra fraude para se eximir do pagamento de tributo.",
+        "overview": "O art. 2º da Lei 8.137/1990 prevê detenção de 6 meses a 2 anos e multa. O inciso I inclui declaração falsa, omissão de declaração ou outra fraude para se eximir de pagar tributo."
+      },
+      {
+        "id": "fiscal-2-pena",
+        "locator": "Art. 2º · pena",
+        "quote": "Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa."
+      }
+    ]
+  },
+  {
+    "group": "lei-8137-1990",
+    "law": "8137",
+    "title": "Lei 8.137/1990",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "topic": "ordem-tributaria",
+    "date": "1990-12-27",
+    "date_label": "Data da norma",
+    "provenance": "planalto-8137",
+    "doc_id": "l8137-8",
+    "subtitle": "Dias-multa por crimes tributários",
+    "articles": [
+      "8"
+    ],
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm#art8",
+    "segments": [
+      {
+        "id": "fiscal-8",
+        "locator": "Art. 8º, caput",
+        "quote": "Art. 8° Nos crimes definidos nos arts. 1° a 3° desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime.",
+        "summary": "O art. 8º da Lei 8.137/1990 fixa a faixa de 10 a 360 dias-multa para os crimes dos arts. 1º a 3º."
+      }
+    ]
+  },
+  {
+    "doc_id": "stj-fiscal-resp1637117",
+    "group": "resp1637117-sp",
+    "law": "8137",
+    "title": "REsp 1.637.117/SP",
+    "subtitle": "Omissão perante o Fisco e supressão de tributo",
+    "process": "REsp 1.637.117/SP",
+    "tribunal": "STJ",
+    "body": "Sexta Turma",
+    "kind": "inteiro_teor",
+    "topic": "ordem-tributaria",
+    "date": "2017-03-07",
+    "date_label": "Julgamento",
+    "provenance": "stj",
+    "articles": [],
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=13%2F03%2F2017&num_registro=201602934820",
+    "segments": [
+      {
+        "id": "fiscal-stj-omissao",
+        "locator": "Voto · art. 1º, I",
+        "quote": "a simples omissão, apta a acarretar a supressão ou redução de tributo, revela-se suficiente, em tese, para a prática do crime",
+        "summary": "O STJ distinguiu a omissão que acarreta redução ou supressão do tributo no art. 1º, I."
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "doc_id": "cc-1660-i",
+    "group": "lei-10406-2002",
+    "law": "cc",
+    "title": "Código Civil",
+    "subtitle": "Bens adquiridos durante o casamento",
+    "topic": "partilha-divorcio",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "2026-11-30",
+    "date_label": "Consulta à fonte",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1660",
+    "articles": [
+      "1660"
+    ],
+    "provenance": "planalto-cc",
+    "segments": [
+      {
+        "id": "cc-1660-i",
+        "locator": "Art. 1.660, I",
+        "quote": "I - os bens adquiridos na constância do casamento por título oneroso, ainda que só em nome de um dos cônjuges;"
+      }
+    ]
+  },
+  {
+    "doc_id": "cc-1659-ii",
+    "group": "lei-10406-2002",
+    "law": "cc",
+    "title": "Código Civil",
+    "subtitle": "Sub-rogação de bens particulares",
+    "topic": "partilha-divorcio",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "2026-11-30",
+    "date_label": "Consulta à fonte",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art1659",
+    "articles": [
+      "1659"
+    ],
+    "provenance": "planalto-cc",
+    "segments": [
+      {
+        "id": "cc-1659-ii",
+        "locator": "Art. 1.659, II",
+        "quote": "II - os bens adquiridos com valores exclusivamente pertencentes a um dos cônjuges em sub-rogação dos bens particulares;"
+      }
+    ]
+  },
+  {
+    "doc_id": "cc-849",
+    "group": "lei-10406-2002",
+    "law": "cc",
+    "title": "Código Civil",
+    "subtitle": "Anulação da transação por erro essencial",
+    "topic": "partilha-divorcio",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "2026-11-30",
+    "date_label": "Consulta à fonte",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm#art849",
+    "articles": [
+      "849"
+    ],
+    "provenance": "planalto-cc",
+    "segments": [
+      {
+        "id": "cc-849",
+        "locator": "Art. 849, caput",
+        "quote": "Art. 849. A transação só se anula por dolo, coação, ou erro essencial quanto à pessoa ou coisa controversa."
+      }
+    ]
+  },
+  {
+    "doc_id": "cpc-966-4",
+    "group": "lei-13105-2015",
+    "law": "cpc",
+    "title": "Código de Processo Civil",
+    "subtitle": "Anulação de acordo homologado",
+    "topic": "partilha-divorcio",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "2026-11-30",
+    "date_label": "Consulta à fonte",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm#art966",
+    "articles": [
+      "966"
+    ],
+    "provenance": "planalto-cpc",
+    "segments": [
+      {
+        "id": "cpc-966-4",
+        "locator": "Art. 966, § 4º",
+        "quote": "§ 4º Os atos de disposição de direitos, praticados pelas partes ou por outros participantes do processo e homologados pelo juízo, bem como os atos homologatórios praticados no curso da execução, estão sujeitos à anulação, nos termos da lei."
+      }
+    ]
+  },
+  {
+    "doc_id": "stj-partilha-1662716",
+    "group": "stj-partilha-1662716",
+    "title": "AgInt no REsp 1.662.716/MG",
+    "subtitle": "Sobrepartilha de bem omitido",
+    "topic": "partilha-divorcio",
+    "tribunal": "STJ",
+    "process": "AgInt no REsp 1.662.716/MG",
+    "body": "Quarta Turma",
+    "date": "2022-08-22",
+    "kind": "inteiro_teor",
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=26%2F08%2F2022&num_registro=201700644680",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "stj-partilha-1662716",
+        "locator": "Voto · distinção entre sobrepartilha e anulação",
+        "quote": "pedido de sobrepartilha de um bem omitido na divisão de bens efetivada por ocasião da separação judicial consensual das partes."
+      }
+    ]
+  },
+  {
+    "doc_id": "stj-partilha-3111495",
+    "group": "stj-partilha-3111495",
+    "title": "AgInt no AREsp 3.111.495/SC",
+    "subtitle": "Prazo para anulação de partilha homologada",
+    "topic": "partilha-divorcio",
+    "tribunal": "STJ",
+    "process": "AgInt no AREsp 3.111.495/SC",
+    "body": "Terceira Turma",
+    "date": "2026-05-25",
+    "kind": "ementa",
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=28%2F05%2F2026&num_registro=202504568095",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "stj-partilha-3111495",
+        "locator": "Ementa · item 1",
+        "quote": "é o previsto no artigo 178 do Código Civil, de 4 (quatro) anos."
+      }
+    ]
+  }
+]

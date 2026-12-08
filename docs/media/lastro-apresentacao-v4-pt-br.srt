@@ -1,0 +1,167 @@
+1
+00:00:00,330 --> 00:00:02,526
+De onde saiu essa resposta jurídica?
+
+2
+00:00:02,780 --> 00:00:05,292
+Essa é a pergunta que deu origem ao Lastro.
+
+3
+00:00:05,532 --> 00:00:08,500
+Você escreve como fala, recebe uma resposta e
+
+4
+00:00:08,500 --> 00:00:10,430
+consegue abrir a fonte ali mesmo.
+
+5
+00:00:11,330 --> 00:00:13,855
+Por exemplo: penas por fraude fiscal.
+
+6
+00:00:14,108 --> 00:00:16,102
+Eu digito do jeito que falaria.
+
+7
+00:00:16,343 --> 00:00:19,298
+A resposta mostra os artigos aplicáveis e apresenta
+
+8
+00:00:19,298 --> 00:00:21,456
+cada hipótese separadamente.
+
+9
+00:00:22,330 --> 00:00:24,564
+Repare no número ao lado da resposta.
+
+10
+00:00:24,805 --> 00:00:28,139
+Um clique destaca o trecho exato, com a data e o link
+
+11
+00:00:28,139 --> 00:00:31,597
+da publicação oficial. Se eu perguntar “e a multa?”,
+
+12
+00:00:31,838 --> 00:00:34,198
+a conversa continua no mesmo assunto.
+
+13
+00:00:35,097 --> 00:00:38,190
+Na jurisprudência, dá pra abrir dois julgados lado a
+
+14
+00:00:38,190 --> 00:00:41,044
+lado e comparar os fatos que levaram a resultados
+
+15
+00:00:41,044 --> 00:00:44,705
+diferentes. No celular, a fonte abre num painel
+
+16
+00:00:44,705 --> 00:00:47,597
+próprio. Dá pra conferir o trecho e voltar à
+
+17
+00:00:47,597 --> 00:00:48,379
+resposta.
+
+18
+00:00:49,264 --> 00:00:52,054
+A legislação vem do Planalto e da Câmara dos
+
+19
+00:00:52,054 --> 00:00:55,842
+Deputados. O recorte de jurisprudência usa decisões
+
+20
+00:00:55,842 --> 00:00:58,228
+do Superior Tribunal de Justiça.
+
+21
+00:00:58,228 --> 00:01:01,322
+O RepoJus também reúne decisões do Supremo e de
+
+22
+00:01:01,322 --> 00:01:04,124
+outros tribunais, que podem ampliar a cobertura.
+
+23
+00:01:04,997 --> 00:01:07,686
+A busca combina palavras-chave e relevância
+
+24
+00:01:07,686 --> 00:01:10,994
+semântica. Quando o modelo local é usado, ele recebe
+
+25
+00:01:10,994 --> 00:01:13,861
+os trechos recuperados, e o sistema confere se as
+
+26
+00:01:13,861 --> 00:01:15,842
+citações existem no acervo.
+
+27
+00:01:16,730 --> 00:01:20,215
+O projeto usa datasets do Hugging Face para treinar a
+
+28
+00:01:20,215 --> 00:01:21,377
+busca e testar a cobertura.
+
+29
+00:01:21,377 --> 00:01:25,468
+Também criei o Lastro Bench, com vinte mil exemplos
+
+30
+00:01:25,468 --> 00:01:27,664
+sintéticos divididos por documento.
+
+31
+00:01:28,564 --> 00:01:31,391
+E se eu perguntar como pedir progressão de regime?
+
+32
+00:01:31,632 --> 00:01:34,549
+O Lastro mostra o que a lei permite afirmar e aponta
+
+33
+00:01:34,549 --> 00:01:37,895
+os dispositivos. Para analisar o caso concreto, ainda
+
+34
+00:01:37,895 --> 00:01:41,051
+faltam dados, como a data do fato e o cálculo da
+
+35
+00:01:41,051 --> 00:01:41,808
+execução.
+
+36
+00:01:42,710 --> 00:01:45,412
+Posso salvar esse trecho no caderno e anotar o que
+
+37
+00:01:45,412 --> 00:01:48,682
+ainda preciso conferir. Depois, exporto uma ficha em
+
+38
+00:01:48,682 --> 00:01:51,573
+Markdown com a passagem, minha anotação e o link
+
+39
+00:01:51,573 --> 00:01:54,880
+oficial. A pesquisa fica pronta para revisão.
+
+40
+00:01:55,764 --> 00:01:56,798
+Esse é o Lastro.
+
+41
+00:01:57,039 --> 00:02:00,208
+Explore a demonstração e siga uma resposta até a
+
+42
+00:02:00,208 --> 00:02:00,826
+fonte.

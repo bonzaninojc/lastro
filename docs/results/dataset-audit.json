@@ -1,0 +1,138 @@
+{
+  "legal_br_sft": {
+    "counts": {
+      "total": 164973,
+      "criminal": 13206,
+      "candidates": 17,
+      "group_CP": 17
+    },
+    "accepted": 0,
+    "sample_of_manual_reviews": [
+      {
+        "line": 70367,
+        "article": "Art. 63º",
+        "source": "Código Penal Brasileiro (Decreto-Lei 2.848/1940)",
+        "review": "O art. 63 sustenta a exigência de trânsito em julgado antes do novo crime.",
+        "eligible": false
+      },
+      {
+        "line": 70383,
+        "article": "Art. 64º",
+        "source": "Código Penal Brasileiro (Decreto-Lei 2.848/1940)",
+        "review": "A resposta usa 'inferior a cinco anos'. O inciso exclui a condenação quando o período for superior a cinco anos.",
+        "eligible": false
+      },
+      {
+        "line": 70390,
+        "article": "Art. 64º",
+        "source": "Código Penal Brasileiro (Decreto-Lei 2.848/1940)",
+        "review": "O inciso trata do efeito reincidencial. As conclusões sobre primariedade e benefícios exigem outras fontes.",
+        "eligible": false
+      }
+    ],
+    "exclusion": "O diploma Decreto-Lei 2.848/1940 está integralmente reservado ao teste."
+  },
+  "legalbench_br": [
+    {
+      "id": "202",
+      "type": "multiple_choice_qa",
+      "reference": "b",
+      "note": "A alternativa b é a melhor entre as disponíveis. O art. 64, I, também prevê o cumprimento como marco e especifica o cômputo do período de prova.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0952,
+      "process_overlap": [],
+      "document_overlap_scored_item": false,
+      "relevant": [
+        "cp63",
+        "cp64"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "203",
+      "type": "multiple_choice_qa",
+      "reference": "c",
+      "note": "Substituição da pena. O recorte não contém o art. 44 completo.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0556,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    },
+    {
+      "id": "212",
+      "type": "multiple_choice_qa",
+      "reference": "a",
+      "note": "A reincidência é agravante conforme o art. 61, I.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.04,
+      "process_overlap": [],
+      "document_overlap_scored_item": false,
+      "relevant": [
+        "cp61"
+      ],
+      "recall_at_5": 1.0
+    },
+    {
+      "id": "504",
+      "type": "text_classification",
+      "reference": "f",
+      "note": "Classificação temática de um acórdão sobre dupla valoração. Tarefa distinta da resposta com citação.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0222,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    },
+    {
+      "id": "538",
+      "type": "text_classification",
+      "reference": "f",
+      "note": "Classificação temática de um acórdão sobre compensação parcial. Tarefa distinta da resposta com citação.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0331,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    },
+    {
+      "id": "541",
+      "type": "text_classification",
+      "reference": "f",
+      "note": "Classificação ligada a regime inicial, fora do tema de dosimetria em segunda fase.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0312,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    },
+    {
+      "id": "724",
+      "type": "binary_entailment",
+      "reference": "falsa",
+      "note": "O gabarito rejeita a reincidência ao fim de exatamente cinco anos. O art. 64, I, exige período superior a cinco anos e o enunciado também não esclarece as datas com precisão suficiente.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0444,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    },
+    {
+      "id": "897",
+      "type": "closed_book_qa",
+      "reference": "120",
+      "note": "Identificação do art. 120, sobre perdão judicial, fora do recorte.",
+      "exact_question_overlap": false,
+      "max_token_jaccard_to_train": 0.0323,
+      "process_overlap": [],
+      "document_overlap_scored_item": null,
+      "relevant": [],
+      "recall_at_5": null
+    }
+  ]
+}

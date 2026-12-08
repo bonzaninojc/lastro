@@ -1,0 +1,243 @@
+[
+  {
+    "id": "partilha-divorcio",
+    "topic": "partilha-divorcio",
+    "match": [
+      "\\bsobrepartilh\\w*\\b",
+      "\\b(?:divorci\\w*|separacao|ex[- ](?:marido|esposa)|uniao estavel)\\b.*\\b(?:partilh\\w*|carro|veiculo|renava[mn]|meacao|bem omitido|ocult\\w* bens|patrimonio|acordo.*assin\\w*)\\b",
+      "\\b(?:partilh\\w*|carro|veiculo|renava[mn]|meacao|bem omitido|patrimonio)\\b.*\\b(?:divorci\\w*|separacao|ex[- ](?:marido|esposa)|uniao estavel)\\b",
+      "\\b(?:anul\\w*|revis\\w*|refaz\\w*|corrig\\w*)\\b.*\\bpartilha\\b"
+    ],
+    "claims": [
+      {
+        "text": "Se o veículo substituto era partilhável e ficou fora da divisão, a sobrepartilha é uma via a investigar. O STJ distingue esse pedido da anulação do acordo.",
+        "citations": [
+          "stj-partilha-1662716"
+        ]
+      },
+      {
+        "text": "Se o erro sobre o veículo ou seu valor foi essencial para você aceitar a divisão, pode caber discutir a anulação do acordo. Quando o juiz apenas homologou o ajuste, o CPC prevê que o ato das partes está sujeito à anulação nos termos da lei.",
+        "citations": [
+          "cc-849",
+          "cpc-966-4"
+        ]
+      },
+      {
+        "text": "Na comunhão parcial, entram em regra os bens adquiridos de forma onerosa durante o casamento, mesmo que estejam em nome de um só cônjuge. Há exceção para bens adquiridos com recursos exclusivamente particulares em substituição a outro bem particular.",
+        "citations": [
+          "cc-1660-i",
+          "cc-1659-ii"
+        ]
+      },
+      {
+        "text": "Para anulação de partilha homologada em divórcio, o STJ aplica o prazo de quatro anos do art. 178 do Código Civil. É preciso conferir as datas e o tipo de pedido antes de calcular o prazo do seu caso.",
+        "citations": [
+          "stj-partilha-3111495"
+        ]
+      }
+    ],
+    "missing": "O acordo foi homologado pelo juiz ou só assinado? Qual era o regime de bens e quando ocorreram a separação de fato, a troca do veículo e a assinatura? Compare o termo da partilha com o histórico de transferência e os comprovantes de aquisição para conferir se o veículo substituto ou o valor da troca já entrou na divisão."
+  },
+  {
+    "id": "perda-remicao",
+    "topic": "execucao-penal",
+    "match": [
+      "\\bfalta grave\\b.{0,65}\\b(?:remicao|remido)\\b|\\b(?:remicao|remido)\\b.{0,65}\\bfalta grave\\b"
+    ],
+    "claims": [
+      {
+        "text": "Em caso de falta grave, o juiz pode revogar até um terço do tempo remido. A contagem recomeça a partir da data da infração disciplinar, observado o art. 57 da Lei de Execução Penal.",
+        "citations": [
+          "lep-127-0"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "revogacao",
+    "topic": "processo-penal",
+    "match": [
+      "\\b(?:revog\\w*|revis\\w*)\\b.{0,45}\\bpreventiva\\b|\\bpreventiva\\b.{0,45}\\b(?:revog\\w*|revis\\w*)\\b"
+    ],
+    "claims": [
+      {
+        "text": "O juiz pode revogar a preventiva se verificar que os motivos deixaram de existir, e pode decretá-la novamente se sobrevierem razões que a justifiquem.",
+        "citations": [
+          "cpp-316-0"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "fundamentacao-preventiva",
+    "topic": "processo-penal",
+    "match": [
+      "\\bpreventiva\\b.{0,50}\\b(?:motiv\\w*|explic\\w*|fundament\\w*)\\b|\\b(?:motiv\\w*|fundament\\w*)\\b.{0,50}\\bpreventiva\\b"
+    ],
+    "claims": [
+      {
+        "text": "A decisão que decreta, substitui ou nega a prisão preventiva deve ser motivada e fundamentada. Ao decretá-la, o juiz deve indicar concretamente os fatos novos ou contemporâneos que justificam a medida.",
+        "citations": [
+          "cpp-315-0",
+          "cpp-315-1"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "progressao",
+    "topic": "execucao-penal",
+    "match": [
+      "\\bprogress(?:ao|ao de regime)\\b|\\b(?:mudar|passar|ir|progredir)\\b.{0,40}\\b(?:regime|semiaberto|aberto)\\b"
+    ],
+    "claims": [
+      {
+        "text": "O juízo da execução decide sobre a passagem para um regime menos rigoroso.",
+        "citations": [
+          "lep-66-5",
+          "lep-112-0"
+        ]
+      },
+      {
+        "text": "A decisão de progressão deve ser motivada e precedida de manifestação do Ministério Público e da defesa.",
+        "citations": [
+          "lep-112-17"
+        ]
+      }
+    ],
+    "missing": "Para avaliar os requisitos e o lapso aplicáveis, faltam a data do fato, a natureza da condenação, a situação de reincidência e o cálculo da execução."
+  },
+  {
+    "id": "remicao",
+    "topic": "execucao-penal",
+    "match": [
+      "\\bremi(?:cao|cao de pena|r|do)\\b|\\b(?:estud\\w*|trabalh\\w*)\\b.{0,42}\\b(?:cadeia|prisao|preso|pena)\\b|\\b(?:preso|pena)\\b.{0,42}\\b(?:estud\\w*|trabalh\\w*)\\b"
+    ],
+    "claims": [
+      {
+        "text": "No regime fechado ou semiaberto, trabalho ou estudo podem abater parte do tempo de execução da pena.",
+        "citations": [
+          "lep-126-0"
+        ]
+      },
+      {
+        "text": "A regra é um dia de pena a cada três dias de trabalho ou a cada doze horas de estudo, distribuídas em pelo menos três dias.",
+        "citations": [
+          "lep-126-2",
+          "lep-126-3"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "livramento",
+    "topic": "execucao-penal",
+    "match": [
+      "\\blivramento condicional\\b"
+    ],
+    "claims": [
+      {
+        "text": "O juiz da execução pode conceder o livramento condicional quando presentes os requisitos do art. 83 do Código Penal, após ouvir o Ministério Público e o Conselho Penitenciário.",
+        "citations": [
+          "lep-131-0"
+        ]
+      },
+      {
+        "text": "Ao deferir o pedido, o juiz fixa as condições do livramento.",
+        "citations": [
+          "lep-132-0"
+        ]
+      }
+    ],
+    "missing": "Para analisar a elegibilidade, consulte os requisitos do art. 83 do Código Penal e os dados da execução."
+  },
+  {
+    "id": "preventiva",
+    "topic": "processo-penal",
+    "match": [
+      "\\b(?:prisao|pres[oa]) preventiv[oa]\\b"
+    ],
+    "claims": [
+      {
+        "text": "O art. 312 do CPP exige prova da existência do crime, indício suficiente de autoria e perigo decorrente da liberdade do imputado, ligado a uma finalidade prevista no dispositivo.",
+        "citations": [
+          "cpp-312-0"
+        ]
+      },
+      {
+        "text": "A decisão deve apontar concretamente fatos novos ou contemporâneos e ser motivada e fundamentada.",
+        "citations": [
+          "cpp-312-2",
+          "cpp-315-0"
+        ]
+      }
+    ],
+    "missing": "A análise de uma prisão concreta exige os fundamentos da decisão e os fatos que a instruem."
+  },
+  {
+    "id": "prova-ilicita",
+    "topic": "processo-penal",
+    "match": [
+      "\\bprovas? il[ií]citas?\\b|\\bprovas? ilegal\\b"
+    ],
+    "claims": [
+      {
+        "text": "Provas obtidas em violação a normas constitucionais ou legais são inadmissíveis e devem ser retiradas do processo.",
+        "citations": [
+          "cpp-157-0"
+        ]
+      },
+      {
+        "text": "A regra alcança as provas derivadas, com as exceções de ausência de nexo causal e possibilidade de obtenção por fonte independente.",
+        "citations": [
+          "cpp-157-1"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "obrigacao-tributaria",
+    "topic": "direito-tributario",
+    "match": [
+      "\\bobrigac(?:ao|oes) (?:tributaria|principal|acessoria)\\b",
+      "\\b(?:impostos?|fisco|tributos?)\\b(?=.*\\b(?:declara\\w*|prestac\\w*)\\b)(?=.*\\b(?:obrigac\\w*|dever\\w*)\\b)(?=.*\\bpag\\w*\\b)"
+    ],
+    "claims": [
+      {
+        "text": "A obrigação principal tem por objeto o pagamento de tributo ou penalidade pecuniária.",
+        "citations": [
+          "ctn-113-1"
+        ]
+      },
+      {
+        "text": "A obrigação acessória corresponde a prestações positivas ou negativas previstas em lei para arrecadação ou fiscalização. A inobservância gera obrigação principal em relação à penalidade pecuniária.",
+        "citations": [
+          "ctn-113-2",
+          "ctn-113-3"
+        ]
+      }
+    ],
+    "missing": ""
+  },
+  {
+    "id": "lancamento",
+    "topic": "direito-tributario",
+    "match": [
+      "\\blancamento tributario\\b|\\bconstitui\\w*\\s+(?:o\\s+)?credito tributario\\b"
+    ],
+    "claims": [
+      {
+        "text": "A autoridade administrativa constitui o crédito tributário por lançamento, que verifica o fato gerador, determina a matéria tributável, calcula o tributo e identifica o sujeito passivo.",
+        "citations": [
+          "ctn-142-0"
+        ]
+      }
+    ],
+    "missing": "O trecho descreve o lançamento tributário. Para avaliar efeitos penais, faltam os atos e as fontes pertinentes ao crime investigado."
+  }
+]

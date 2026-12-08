@@ -1,0 +1,175 @@
+{
+  "model": "qwen2.5-coder:14b",
+  "status": {
+    "unavailable": 3,
+    "insufficient": 3,
+    "partial": 1
+  },
+  "status_matches": 3,
+  "claims_with_snapshot_citation": 3,
+  "rejected_claims": 0,
+  "latency_median_ms": 28125.3953,
+  "cases": [
+    {
+      "id": "r01",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "answered",
+      "status": "unavailable",
+      "claims": [],
+      "sources": [
+        "t585-integral",
+        "resp1947-ementa",
+        "t585-parcial",
+        "resp2198-voto",
+        "resp2198-ementa",
+        "cp61",
+        "aresp2975",
+        "cp68",
+        "cp67"
+      ],
+      "missing": "Ollama indisponível ou resposta inválida para qwen2.5-coder:14b. Verifique o serviço local.",
+      "retrieval_ms": 0.09424999007023871,
+      "elapsed_ms": 63646.28383399395,
+      "mode": "ollama",
+      "rejected": 0,
+      "error_type": "JSONDecodeError"
+    },
+    {
+      "id": "r02",
+      "question": "A reincidência específica permite aumento acima de 1/6?",
+      "expected": "answered",
+      "status": "unavailable",
+      "claims": [],
+      "sources": [
+        "t1172",
+        "resp1947-ementa",
+        "s241",
+        "t585-integral",
+        "cp61",
+        "cp68",
+        "cp63",
+        "cp67",
+        "resp2198-ementa"
+      ],
+      "missing": "Ollama indisponível ou resposta inválida para qwen2.5-coder:14b. Verifique o serviço local.",
+      "retrieval_ms": 0.40466700738761574,
+      "elapsed_ms": 58518.60579200729,
+      "mode": "ollama",
+      "rejected": 0,
+      "error_type": "JSONDecodeError"
+    },
+    {
+      "id": "r03",
+      "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+      "expected": "answered",
+      "status": "insufficient",
+      "claims": [],
+      "sources": [
+        "cp59",
+        "s241",
+        "cp61",
+        "cp63",
+        "cp64",
+        "resp1947-ementa",
+        "t1172",
+        "cp67",
+        "t585-integral"
+      ],
+      "missing": "Não há informações específicas sobre a possibilidade de uma mesma condenação contar como maus antecedentes e reincidência simultaneamente.",
+      "mode": "ollama",
+      "rejected": 0,
+      "retrieval_ms": 0.40712500049266964,
+      "elapsed_ms": 14384.834833006607
+    },
+    {
+      "id": "r07",
+      "question": "art. 64",
+      "expected": "answered",
+      "status": "unavailable",
+      "claims": [],
+      "sources": [
+        "cp64",
+        "cp68",
+        "cp65",
+        "cp61",
+        "cp63",
+        "cp67",
+        "cp59",
+        "t585-parcial"
+      ],
+      "missing": "Ollama indisponível ou resposta inválida para qwen2.5-coder:14b. Verifique o serviço local.",
+      "retrieval_ms": 0.447750004241243,
+      "elapsed_ms": 60244.429832993774,
+      "mode": "ollama",
+      "rejected": 0,
+      "error_type": "JSONDecodeError"
+    },
+    {
+      "id": "r09",
+      "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+      "expected": "partial",
+      "status": "partial",
+      "claims": [
+        {
+          "text": "É possível, na segunda fase da dosimetria da pena, a compensação integral da atenuante da confissão espontânea com a agravante da reincidência, seja ela específica ou não.",
+          "citations": [
+            "t585-integral"
+          ]
+        },
+        {
+          "text": "Nos casos de multirreincidência, deve ser reconhecida a preponderância da agravante prevista no art. 61, I, do Código Penal.",
+          "citations": [
+            "t585-parcial"
+          ]
+        },
+        {
+          "text": "É admissível a compensação proporcional da agravante da reincidência com a atenuante da confissão espontânea, em estrito atendimento aos princípios da individualização da pena e da proporcionalidade.",
+          "citations": [
+            "t585-parcial"
+          ]
+        }
+      ],
+      "sources": [
+        "t585-integral",
+        "t585-parcial"
+      ],
+      "missing": "Não há informações sobre a compensação da reincidência na dosimetria da pena em casos específicos de reincidência, apenas em casos de multirreincidência.",
+      "mode": "ollama",
+      "rejected": 0,
+      "retrieval_ms": 1.0572920000413433,
+      "elapsed_ms": 28125.39533400559
+    },
+    {
+      "id": "r12",
+      "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+      "expected": "insufficient",
+      "status": "insufficient",
+      "claims": [],
+      "sources": [
+        "cp64",
+        "aresp2975",
+        "t585-parcial"
+      ],
+      "missing": "O prazo para interpor recurso em sentido estrito não foi mencionado nos trechos fornecidos.",
+      "mode": "ollama",
+      "rejected": 0,
+      "retrieval_ms": 0.4449159896466881,
+      "elapsed_ms": 8014.982082997449
+    },
+    {
+      "id": "r15",
+      "question": "Saldo agravador após compensação proporcional com confissão",
+      "expected": "insufficient",
+      "status": "insufficient",
+      "claims": [],
+      "sources": [
+        "aresp3196"
+      ],
+      "missing": "Não há informações sobre o saldo agravador após compensação proporcional com confissão no trecho fornecido.",
+      "mode": "ollama",
+      "rejected": 0,
+      "retrieval_ms": 0.570999996853061,
+      "elapsed_ms": 5013.94537500164
+    }
+  ]
+}

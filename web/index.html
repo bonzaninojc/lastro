@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f5">
+  <meta name="description" content="Pesquisa jurídica brasileira com legislação, jurisprudência e citações conferíveis.">
+  <title>Lastro — Pesquisa jurídica</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-logo" viewBox="0 0 24 24"><path d="m4 9 8-4 8 4-8 4-8-4Zm0 4 8 4 8-4M4 17l8 4 8-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="17" r="2" fill="currentColor"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-8 8m6 0v6H5V7h6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 5h16v14H4zm10 0v14"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 13h5v5H5zm9 0h5v5h-5zM5 13c0-4 2-6 5-7m4 7c0-4 2-6 5-7"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 3v18M4 7h5m-5 5h5m-5 5h5m6-10h5m-5 5h5m-5 5h5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+  </svg>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Lastro, início"><span class="brand-icon"><svg><use href="#i-logo"/></svg></span>Lastro</a>
+      <span class="header-label">Pesquisa jurídica brasileira</span>
+      <nav aria-label="Navegação principal">
+        <a class="quiet module-link" id="open-documents" href="/documentos">Documentos</a>
+        <button id="open-about" class="quiet" aria-label="Sobre a base"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Sobre a base</span></button>
+        <button id="open-notebook" class="quiet" aria-label="Caderno de pesquisa"><svg><use href="#i-bookmark"/></svg><span>Caderno</span></button>
+        <button id="demo" class="demo" aria-label="Demonstração"><svg><use href="#i-play"/></svg><span>Demonstração</span></button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span> LEGISLAÇÃO <b> / </b> JURISPRUDÊNCIA</p>
+        <h1 id="title">Pesquisa jurídica <em>com lastro.</em></h1>
+        <p class="subhead">Pergunte em linguagem comum. Abra a lei ou o julgado citado e continue a conversa.</p>
+      </div>
+      <div class="demo-cover">
+        <div class="cover-main">
+          <p class="cover-label"><svg><use href="#i-play"/></svg> CASO GUIADO</p>
+          <h2>Confissão e<br> reincidência</h2>
+          <button type="button" id="start-guide" class="cover-action" aria-controls="guide">Explorar caso <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <div class="cover-art" aria-hidden="true">
+          <div class="cover-page page-back"><i></i><i></i><i></i></div>
+          <div class="cover-page page-front"><svg><use href="#i-doc"/></svg><i></i><i></i><i></i></div>
+          <div class="cover-citation"><svg><use href="#i-quote"/></svg></div>
+        </div>
+      </div>
+    </section>
+    <form id="search" aria-label="Pesquisar na base">
+      <fieldset class="search-intents">
+        <legend class="sr-only">Objetivo da pesquisa</legend>
+        <label><input type="radio" name="intent" value="analysis" checked><span>Analisar pergunta</span></label>
+        <label><input type="radio" name="intent" value="sources"><span>Buscar fontes</span></label>
+      </fieldset>
+      <div class="searchbox">
+        <label for="question" class="search-icon"><svg><use href="#i-search"/></svg><span class="sr-only">Pergunta ou artigo</span></label>
+        <input id="question" name="question" minlength="2" maxlength="1200" placeholder="Faça uma pergunta jurídica" enterkeyhint="search" required>
+        <button class="primary" type="submit"><span>Pesquisar</span> <svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="tools">
+        <button type="button" class="quiet filter-button" id="toggle-filters" aria-controls="filters" aria-expanded="false"><svg><use href="#i-filter"/></svg> Filtros <span id="filter-count" hidden></span></button>
+        <div class="samples" aria-label="Perguntas fictícias">
+          <button type="button" data-question="Qual o prazo depurador da reincidência?">Prazo depurador</button>
+          <button type="button" data-question="A reincidência específica permite aumento acima de 1/6?">Fração de 1/6</button>
+          <button type="button" data-question="A mesma condenação pode contar como maus antecedentes e reincidência?">Dupla valoração</button>
+          <button type="button" data-question="Se eu furtar uma ovelha, é crime?">Furto de animal</button>
+          <button type="button" data-question="Penas por fraude fiscal">Fraude fiscal</button>
+          <button type="button" data-question="Descobri que um veículo ficou fora do acordo de partilha no divórcio. O que pode ser revisto?">Partilha no divórcio</button>
+        </div>
+        <label class="engine"><span>Motor</span><select id="engine"><option value="auto">Automático</option><option value="extractive">Acervo local</option><option value="ollama">Ollama</option></select></label>
+      </div>
+      <div id="filters" class="filters" hidden>
+        <label>Tribunal ou esfera <select id="tribunal"><option value="">Todos</option><option>STJ</option><option>Federal</option></select></label>
+        <label>Tipo de documento <select id="kind"><option value="">Todos</option><option value="legislacao">Legislação</option><option value="tese">Tese repetitiva</option><option value="ementa">Ementa</option><option value="inteiro_teor">Inteiro teor</option><option value="sumula">Súmula</option></select></label>
+        <label>Data inicial <input type="date" id="from"></label>
+        <label>Data final <input type="date" id="to"></label>
+        <label>Data do fato <input type="date" id="fact_date"></label>
+        <label>Ranking <select id="ranking"><option value="reranked">Híbrido reordenado</option><option value="hybrid">Híbrido</option><option value="lexical">BM25</option><option value="semantic">Conceitos</option></select></label>
+        <button type="button" id="clear" class="quiet">Limpar</button>
+      </div>
+    </form>
+    <section aria-labelledby="result-title" class="results">
+      <div class="results-heading">
+        <div class="result-label"><h2 id="result-title">Análise da pesquisa</h2><span id="mode-label">Exemplo salvo</span></div>
+        <button id="open-sources" class="quiet mobile-sources" aria-haspopup="dialog"><svg><use href="#i-grid"/></svg> Fontes <span id="mobile-count"></span></button>
+        <span id="elapsed" class="elapsed"></span>
+      </div>
+      <section id="guide" class="guide" aria-labelledby="guide-title" hidden>
+        <div class="guide-header">
+          <h3 id="guide-title">Demonstração guiada</h3>
+          <button type="button" id="guide-dismiss" class="quiet icon-button" aria-label="Fechar demonstração"><svg><use href="#i-close"/></svg></button>
+        </div>
+        <div class="scenario-bar" role="group" aria-label="Cenários da demonstração">
+          <button type="button" data-scenario="furto">Furto de ovelha</button>
+          <button type="button" data-scenario="comparacao" aria-pressed="true">Comparar julgados</button>
+          <button type="button" data-scenario="fiscal">Fraude fiscal</button>
+          <button type="button" data-scenario="execucao">Progressão de regime</button>
+          <button type="button" data-scenario="lacuna">Base insuficiente</button>
+        </div>
+        <p id="scenario-note" class="scenario-note" hidden></p>
+        <div class="guide-layout">
+          <ol id="guide-steps" class="guide-steps" aria-label="Etapas da demonstração">
+            <li><button type="button" data-step="0"><span>1</span> Ler a tese</button></li>
+            <li><button type="button" data-step="1"><span>2</span> Conferir a citação</button></li>
+            <li><button type="button" data-step="2"><span>3</span> Comparar julgados</button></li>
+          </ol>
+          <div class="guide-stage">
+            <div id="guide-scene">
+              <p id="guide-description"></p>
+              <div id="guide-sources" class="guide-sources"></div>
+            </div>
+            <div class="guide-actions">
+              <button type="button" id="guide-back" class="quiet">Voltar</button>
+              <button type="button" id="guide-next" class="guide-next"><span>Continuar</span> <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="workspace">
+        <article class="answer" aria-busy="true">
+          <details id="conversation" class="conversation" hidden><summary>Histórico da conversa</summary><div id="conversation-turns"></div></details>
+          <p class="section-label" id="answer-label">SÍNTESE COM CITAÇÕES</p>
+          <h3 id="result-question" tabindex="-1">Carregando exemplo…</h3>
+          <div id="answer-body"></div>
+          <div id="coverage" class="coverage" hidden></div>
+          <form id="clarify" class="clarification" hidden>
+            <label for="clarification-date">Qual foi a data do fato?</label>
+            <input type="date" id="clarification-date" required>
+            <button class="quiet filter-button" type="submit">Aplicar data</button>
+          </form>
+          <section id="research-next" class="next-steps" aria-labelledby="research-next-title" hidden>
+            <h4 id="research-next-title">Como avançar</h4>
+            <ul></ul>
+          </section>
+          <div class="result-actions">
+            <button type="button" class="quiet" id="save-research" disabled><svg><use href="#i-bookmark"/></svg> Salvar pesquisa</button>
+            <button type="button" class="quiet" id="open-comparison" hidden><svg><use href="#i-compare"/></svg> Comparar lado a lado</button>
+            <button type="button" class="quiet" id="open-ranking" hidden><svg><use href="#i-compare"/></svg> Comparar busca</button>
+            <button type="button" class="quiet" id="open-reader" hidden><svg><use href="#i-doc"/></svg> Ler acórdão</button>
+            <button type="button" class="quiet" id="open-versions" hidden>Histórico do art. 155</button>
+          </div>
+          <details id="trace" class="trace" hidden><summary>Bastidores da consulta</summary><div id="trace-content"></div></details>
+          <form id="followup" class="followup" aria-label="Continuar conversa" hidden>
+            <label class="sr-only" for="followup-question">Pergunta complementar</label>
+            <input id="followup-question" placeholder="Pergunte mais sobre o assunto" enterkeyhint="send" minlength="2" maxlength="1200" required>
+            <button type="submit" class="guide-next">Enviar <svg><use href="#i-arrow"/></svg></button>
+            <button type="button" id="new-conversation" class="quiet">Nova conversa</button>
+          </form>
+        </article>
+        <aside class="evidence" id="desktop-evidence" aria-label="Painel de fontes">
+          <div class="panel-head">
+            <div><svg><use href="#i-doc"/></svg><h3>Fontes da resposta</h3></div>
+            <span class="source-count"></span>
+          </div>
+          <div class="panel-body"></div>
+        </aside>
+      </div>
+      <p class="sr-only" role="status" id="announce"></p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Lastro</span><p>Ferramenta de pesquisa e revisão profissional</p></footer>
+  <dialog id="sheet" class="sheet" aria-labelledby="sheet-title">
+    <div class="panel-head">
+      <div><svg><use href="#i-doc"/></svg><h3 id="sheet-title">Fontes da resposta</h3><span class="source-count"></span></div>
+      <button class="quiet icon-button" type="button" data-close aria-label="Fechar fontes" autofocus><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="panel-body"></div>
+  </dialog>
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <div class="panel-head"><div><h3 id="about-title">Sobre a base</h3></div><button class="quiet icon-button" type="button" data-close aria-label="Fechar sobre a base" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div class="about-body">
+      <div id="catalog"></div>
+      <p>O acervo inclui o Código Penal consolidado da Câmara, trechos de execução penal, processo penal, legislação tributária, um recorte de partilha no divórcio e julgados selecionados do STJ. A busca combina texto, vocabulário jurídico e um buscador treinado com perguntas do Legal BR SFT.</p>
+      <p><strong>Automático</strong> usa o Ollama quando a consulta aberta tem fontes relevantes e exibe os trechos do acervo se a geração falhar. <strong>Acervo local</strong> funciona sem modelo de linguagem. A sustentação jurídica fica disponível para revisão por afirmação.</p>
+      <p>As datas indicam o julgamento ou a redação do trecho de lei. Abra a publicação oficial para consultar o documento completo.</p>
+    </div>
+  </dialog>
+  <dialog id="notebook" class="wide-dialog" aria-labelledby="notebook-title">
+    <div class="panel-head"><div><h3 id="notebook-title">Caderno de pesquisa</h3></div><button class="quiet icon-button" type="button" data-close aria-label="Fechar caderno" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div class="dialog-content">
+      <p class="document-meta">As fichas e anotações ficam neste navegador.</p>
+      <div id="notebook-entries"></div>
+      <button type="button" id="export-notebook" class="quiet filter-button">Exportar ficha em Markdown</button>
+    </div>
+  </dialog>
+  <dialog id="comparison" class="wide-dialog" aria-labelledby="comparison-title">
+    <div class="panel-head"><div><h3 id="comparison-title">Comparar julgados lado a lado</h3></div><button class="quiet icon-button" type="button" data-close aria-label="Fechar comparação" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div class="dialog-content">
+      <p>Os julgados aplicam a tese a fatos diferentes. Compare as condições que levaram a cada resultado.</p>
+      <div id="comparison-cards" class="two-cards"></div>
+    </div>
+  </dialog>
+  <dialog id="ranking-demo" class="wide-dialog" aria-labelledby="ranking-demo-title">
+    <div class="panel-head">
+      <div><h3 id="ranking-demo-title">Comparar busca</h3></div>
+      <button class="quiet icon-button" type="button" data-close aria-label="Fechar comparação da busca" autofocus><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="dialog-content">
+      <p>Resultados salvos de “penas por fraude fiscal”. Os dispositivos sobre as penas estão identificados com “Fonte esperada”.</p>
+      <div id="ranking-cards" class="two-cards" aria-live="polite"></div>
+    </div>
+  </dialog>
+  <dialog id="reader" class="wide-dialog" aria-labelledby="reader-title">
+    <div class="panel-head">
+      <div><h3 id="reader-title">Ler acórdão</h3></div>
+      <button class="quiet icon-button" type="button" data-close aria-label="Fechar leitor" autofocus><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="dialog-content">
+      <p id="reader-meta" class="document-meta"></p>
+      <div id="reader-sections" class="two-cards"></div>
+    </div>
+  </dialog>
+  <dialog id="versions" class="wide-dialog" aria-labelledby="versions-title">
+    <div class="panel-head"><div><h3 id="versions-title">Histórico do art. 155, § 6º</h3></div><button class="quiet icon-button" type="button" data-close aria-label="Fechar histórico" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div class="dialog-content">
+      <p>Compare as redações registradas e a data em que cada uma entrou em vigor.</p>
+      <div id="version-cards" class="two-cards"></div>
+    </div>
+  </dialog>
+  <template id="source-template">
+    <div class="source-tabs" role="group" aria-label="Selecionar trecho"></div>
+    <section class="source-detail" aria-label="Trecho selecionado">
+      <div class="source-meta"><span class="kind"></span><span class="date"></span></div>
+      <h4></h4>
+      <p class="document-meta"></p>
+      <div class="source-status" hidden></div>
+      <p class="locator"></p>
+      <div class="reading">
+        <blockquote></blockquote>
+        <details class="adjacent" hidden><summary>Contexto no recorte</summary><p></p></details>
+      </div>
+      <a class="official" target="_blank" rel="noopener noreferrer">Abrir fonte oficial <svg><use href="#i-ext"/></svg></a>
+      <button type="button" class="quiet save-source"><svg><use href="#i-bookmark"/></svg> Salvar trecho</button>
+    </section>
+  </template>
+</body>
+</html>

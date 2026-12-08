@@ -1,0 +1,250 @@
+[
+  {
+    "id": "r01",
+    "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+    "relevant": [
+      "t585-integral",
+      "t585-parcial",
+      "cp67",
+      "resp2198-voto",
+      "resp1947-ementa"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r02",
+    "question": "A reincidência específica permite aumento acima de 1/6?",
+    "relevant": [
+      "t1172"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r03",
+    "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+    "relevant": [
+      "s241"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r04",
+    "question": "Qual o prazo depurador da reincidência?",
+    "relevant": [
+      "cp64"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r05",
+    "question": "A condenação precisa ter transitado em julgado antes do novo crime para gerar reincidência?",
+    "relevant": [
+      "cp63"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r06",
+    "question": "Em qual fase da dosimetria se considera a reincidência?",
+    "relevant": [
+      "cp61",
+      "cp68"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r07",
+    "question": "art. 64",
+    "relevant": [
+      "cp64"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r08",
+    "question": "artigo 65",
+    "relevant": [
+      "cp65"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r09",
+    "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+    "filters": {
+      "tribunal": "STJ",
+      "kind": "tese",
+      "from": "2022-01-01",
+      "to": "2022-12-31"
+    },
+    "relevant": [
+      "t585-integral",
+      "t585-parcial"
+    ],
+    "expected": "partial"
+  },
+  {
+    "id": "r10",
+    "question": "Em qual fase da dosimetria se considera a reincidência?",
+    "filters": {
+      "kind": "ementa",
+      "from": "2025-01-01"
+    },
+    "relevant": [],
+    "expected": "insufficient"
+  },
+  {
+    "id": "r11",
+    "question": "art. 640",
+    "relevant": [],
+    "expected": "insufficient"
+  },
+  {
+    "id": "r12",
+    "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+    "relevant": [],
+    "expected": "insufficient"
+  },
+  {
+    "id": "r13",
+    "question": "Como pedir progressão de regime?",
+    "relevant": ["lep-112-0", "lep-112-17", "lep-66-5"],
+    "expected_citations": ["lep-112-0", "lep-112-17", "lep-66-5"],
+    "expected": "partial"
+  },
+  {
+    "id": "r14",
+    "question": "Quem admitiu o fato pode neutralizar a agravante da recidiva?",
+    "relevant": [
+      "t585-integral",
+      "t585-parcial"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r15",
+    "question": "Saldo agravador após compensação proporcional com confissão",
+    "filters": {
+      "tribunal": "STJ",
+      "from": "2026-01-01"
+    },
+    "relevant": [
+      "aresp3196"
+    ],
+    "expected": "answered"
+  },
+  {
+    "id": "r16",
+    "question": "se eu furtar uma ovelha, é crime ?",
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais"
+    ],
+    "expected": "answered",
+    "expected_citations": [
+      "cp155-caput",
+      "cp155-animais"
+    ]
+  },
+  {
+    "id": "r17",
+    "question": "Se eu furrtar uma oveha, é crime?",
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais"
+    ],
+    "expected": "answered",
+    "expected_citations": [
+      "cp155-caput",
+      "cp155-animais"
+    ]
+  },
+  {
+    "id": "r18",
+    "question": "Qual a pena por furtar uma ovelha?",
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais",
+      "cp155-pena"
+    ],
+    "expected": "partial",
+    "expected_citations": [
+      "cp155-caput"
+    ]
+  },
+  {
+    "id": "r19",
+    "question": "Furtei uma ovelha em 15/04/2025. Qual a pena?",
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais-2016"
+    ],
+    "expected": "answered",
+    "expected_citations": [
+      "cp155-caput",
+      "cp155-animais-2016"
+    ]
+  },
+  {
+    "id": "r20",
+    "question": "Qual a pena por furtar uma ovelha?",
+    "filters": {
+      "fact_date": "2026-05-04"
+    },
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais",
+      "cp155-pena"
+    ],
+    "expected": "answered",
+    "expected_citations": [
+      "cp155-caput",
+      "cp155-animais",
+      "cp155-pena"
+    ]
+  },
+  {
+    "id": "r21",
+    "question": "Se eu furtar uma ovelha, é crime?",
+    "filters": {
+      "tribunal": "STJ"
+    },
+    "relevant": [],
+    "expected": "insufficient",
+    "expected_citations": []
+  },
+  {
+    "id": "r22",
+    "question": "art. 155-A",
+    "relevant": [],
+    "expected": "insufficient",
+    "expected_citations": []
+  },
+  {
+    "id": "r23",
+    "question": "Qual a pena por furtar uma ovelha?",
+    "filters": {
+      "fact_date": "2026-05-03"
+    },
+    "relevant": [
+      "cp155-caput",
+      "cp155-animais-2016"
+    ],
+    "expected": "answered",
+    "expected_citations": [
+      "cp155-caput",
+      "cp155-animais-2016"
+    ]
+  },
+  {
+    "id": "r24",
+    "question": "Furtar ovelha em 2012-01-01",
+    "relevant": [
+      "cp155-caput"
+    ],
+    "expected": "partial",
+    "expected_citations": [
+      "cp155-caput"
+    ]
+  }
+]

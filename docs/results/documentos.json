@@ -1,0 +1,223 @@
+{
+  "fixtures": {
+    "contrato.pdf": {
+      "methods": [
+        "Docling",
+        "Docling / TableFormer"
+      ],
+      "extraction_s": 4.265,
+      "cases": [
+        {
+          "question": "Qual o aviso prévio para cancelar?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Essencial?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Profissional?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Qual o prazo de atendimento?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Cadê o Anexo II?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Premium?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "A cláusula é abusiva?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "Tem multa para cancelar?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        }
+      ],
+      "review_flags_annex": true
+    },
+    "contrato-digitalizado.pdf": {
+      "methods": [
+        "PaddleOCR PP-OCRv5"
+      ],
+      "extraction_s": 9.886,
+      "cases": [
+        {
+          "question": "Qual o aviso prévio para cancelar?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Essencial?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Profissional?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Qual o prazo de atendimento?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Cadê o Anexo II?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Premium?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "A cláusula é abusiva?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "Tem multa para cancelar?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        }
+      ],
+      "review_flags_annex": true
+    },
+    "contrato.docx": {
+      "methods": [
+        "DOCX"
+      ],
+      "extraction_s": 0.007,
+      "cases": [
+        {
+          "question": "Qual o aviso prévio para cancelar?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Essencial?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Profissional?",
+          "status": "answered",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Qual o prazo de atendimento?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Cadê o Anexo II?",
+          "status": "partial",
+          "citations": 1,
+          "passed": true
+        },
+        {
+          "question": "Quanto custa o plano Premium?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "A cláusula é abusiva?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        },
+        {
+          "question": "Tem multa para cancelar?",
+          "status": "insufficient",
+          "citations": 0,
+          "passed": true
+        }
+      ],
+      "review_flags_annex": true
+    },
+    "comparison": {
+      "changes": 3,
+      "matched_units": 10,
+      "checked": true
+    }
+  },
+  "annexes": {
+    "present_annex": true,
+    "empty_annex": true
+  },
+  "omnidocbench": {
+    "revision": "aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec",
+    "pages": [
+      {
+        "image": "page-a32698bb-e3ae-49bc-b3af-203fb77b2bdf.png",
+        "layout": "single_column",
+        "domain": "book",
+        "regions": 7,
+        "regions_with_prediction": 7,
+        "reference_chars": 233,
+        "edit_distance": 2,
+        "cer": 0.0086,
+        "ocr_seconds": 9.128
+      },
+      {
+        "image": "page-4431f432-9e71-46d3-a5ea-4d705ad163a8.png",
+        "layout": "double_column",
+        "domain": "book",
+        "regions": 4,
+        "regions_with_prediction": 4,
+        "reference_chars": 974,
+        "edit_distance": 12,
+        "cer": 0.0123,
+        "ocr_seconds": 9.761
+      },
+      {
+        "image": "page-f9583127-1277-4424-be9d-35430e0aedd6.png",
+        "layout": "single_column",
+        "domain": "academic_literature",
+        "regions": 3,
+        "regions_with_prediction": 3,
+        "reference_chars": 910,
+        "edit_distance": 3,
+        "cer": 0.0033,
+        "ocr_seconds": 16.294
+      }
+    ]
+  }
+}

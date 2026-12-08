@@ -1,0 +1,520 @@
+[
+  {
+    "doc_id": "cp-59",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Fixação da pena-base e antecedentes",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art59",
+    "articles": [
+      "59"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp59",
+        "locator": "Art. 59, caput",
+        "quote": "O juiz, atendendo à culpabilidade, aos antecedentes, à conduta social, à personalidade do agente, aos motivos, às circunstâncias e conseqüências do crime, bem como ao comportamento da vítima, estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime:",
+        "summary": "O art. 59 inclui os antecedentes entre os critérios para fixar a pena-base."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-61",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Circunstâncias agravantes",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art61",
+    "articles": [
+      "61"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp61",
+        "locator": "Art. 61, inciso I",
+        "quote": "São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime:\nI - a reincidência;",
+        "summary": "A reincidência é agravante quando não constitui ou qualifica o crime."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-63",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Trânsito em julgado e reincidência",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art63",
+    "articles": [
+      "63"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp63",
+        "locator": "Art. 63",
+        "quote": "Verifica-se a reincidência quando o agente comete novo crime, depois de transitar em julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.",
+        "summary": "Para configurar reincidência, o novo crime deve ocorrer depois do trânsito em julgado da condenação anterior."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-64",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Prazo depurador da reincidência",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art64",
+    "articles": [
+      "64"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp64",
+        "locator": "Art. 64, incisos I e II",
+        "quote": "Para efeito de reincidência:\nI - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a 5 (cinco) anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;\nII - não se consideram os crimes militares próprios e políticos.",
+        "summary": "A condenação anterior deixa de prevalecer para reincidência quando decorrerem mais de cinco anos entre o cumprimento ou a extinção da pena e a infração posterior, com a regra de cômputo prevista no inciso I. Crimes militares próprios e políticos também ficam excluídos."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-65",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Circunstâncias atenuantes",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art65",
+    "articles": [
+      "65"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp65",
+        "locator": "Art. 65, inciso III, alínea d",
+        "quote": "d) confessado espontaneamente, perante a autoridade, a autoria do crime;",
+        "summary": "O art. 65, III, d, prevê a atenuante pela confissão espontânea da autoria perante a autoridade."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-67",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Concurso de circunstâncias agravantes e atenuantes",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art67",
+    "articles": [
+      "67"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp67",
+        "locator": "Art. 67",
+        "quote": "No concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias preponderantes, entendendo-se como tais as que resultam dos motivos determinantes do crime, da personalidade do agente e da reincidência.",
+        "summary": "No concurso de agravantes e atenuantes, o Código Penal inclui a reincidência entre as circunstâncias preponderantes."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "cp-68",
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "subtitle": "Fases da dosimetria e cálculo da pena",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "date": "1984-07-11",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art68",
+    "articles": [
+      "68"
+    ],
+    "provenance": "planalto",
+    "segments": [
+      {
+        "id": "cp68",
+        "locator": "Art. 68, caput",
+        "quote": "A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento.",
+        "summary": "O cálculo começa pela pena-base, considera agravantes e atenuantes na segunda fase e aplica as causas de diminuição e aumento por último."
+      }
+    ],
+    "topic": "dosimetria"
+  },
+  {
+    "doc_id": "tema585",
+    "group": "resp1931145-sp",
+    "title": "Tema Repetitivo 585",
+    "subtitle": "Compensação da confissão",
+    "process": "REsp 1.931.145/SP",
+    "tribunal": "STJ",
+    "body": "Terceira Seção",
+    "kind": "tese",
+    "date": "2022-06-22",
+    "date_label": "Julgamento",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=585&cod_tema_inicial=585&novaConsulta=true&tipo_pesquisa=T",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "t585-integral",
+        "locator": "Tese firmada · primeira parte",
+        "quote": "É possível, na segunda fase da dosimetria da pena, a compensação integral da atenuante da confissão espontânea com a agravante da reincidência, seja ela específica ou não."
+      },
+      {
+        "id": "t585-parcial",
+        "locator": "Tese firmada · segunda parte",
+        "quote": "Todavia, nos casos de multirreincidência, deve ser reconhecida a preponderância da agravante prevista no art. 61, I, do Código Penal, sendo admissível a sua compensação proporcional com a atenuante da confissão espontânea, em estrito atendimento aos princípios da individualização da pena e da proporcionalidade."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Recurso repetitivo",
+      "status": "Trânsito em julgado",
+      "checked_on": "2026-11-28",
+      "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=585&cod_tema_inicial=585&novaConsulta=true&tipo_pesquisa=T",
+      "history": "Tese revista em 2022 para explicitar a hipótese de multirreincidência."
+    }
+  },
+  {
+    "doc_id": "tema1172",
+    "group": "resp2003716-rs",
+    "title": "Tema Repetitivo 1172",
+    "subtitle": "Fração de agravamento",
+    "process": "REsp 2.003.716/RS",
+    "tribunal": "STJ",
+    "body": "Terceira Seção",
+    "kind": "tese",
+    "date": "2023-10-25",
+    "date_label": "Julgamento",
+    "url": "https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=31%2F10%2F2023&num_registro=202201526193#page=1",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "t1172",
+        "locator": "Tese firmada",
+        "quote": "A reincidência específica como único fundamento só justifica o agravamento da pena em fração mais gravosa que 1/6 em casos excepcionais e mediante detalhada fundamentação baseada em dados concretos do caso."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Recurso repetitivo",
+      "status": "Trânsito em julgado",
+      "checked_on": "2026-11-28",
+      "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1172&cod_tema_inicial=1172&novaConsulta=true&tipo_pesquisa=T"
+    }
+  },
+  {
+    "doc_id": "sumula241",
+    "group": "sumula241",
+    "title": "Súmula 241",
+    "subtitle": "Vedação à dupla valoração",
+    "process": "Enunciado 241",
+    "tribunal": "STJ",
+    "body": "Terceira Seção",
+    "kind": "sumula",
+    "date": "2000-08-23",
+    "date_label": "Julgamento",
+    "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=%40num%3D241&operador=AND&ordenacao=-%40NUM&p=false",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "s241",
+        "locator": "Enunciado",
+        "quote": "A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Súmula do STJ",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=%40num%3D241&operador=AND&ordenacao=-%40NUM&p=false"
+    }
+  },
+  {
+    "doc_id": "resp2198961-ementa",
+    "group": "resp2198961-sp",
+    "title": "AgRg no REsp 2.198.961/SP",
+    "subtitle": "Aplicação do Tema 585",
+    "process": "2025/0057410-2",
+    "tribunal": "STJ",
+    "body": "Sexta Turma",
+    "kind": "ementa",
+    "date": "2025-05-06",
+    "date_label": "Julgamento",
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202500574102#page=1",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "resp2198-ementa",
+        "locator": "Ementa · cabeçalho",
+        "quote": "COMPENSAÇÃO PARCIAL ENTRE A ATENUANTE DE CONFISSÃO E A REINCIDÊNCIA. RÉU MULTIRREINCIDENTE. TEMA N. 585 DO STJ."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Julgado em caso concreto"
+    }
+  },
+  {
+    "doc_id": "resp2198961-voto",
+    "group": "resp2198961-sp",
+    "title": "AgRg no REsp 2.198.961/SP",
+    "subtitle": "Fundamento da Sexta Turma",
+    "process": "2025/0057410-2",
+    "tribunal": "STJ",
+    "body": "Sexta Turma",
+    "kind": "inteiro_teor",
+    "date": "2025-05-06",
+    "date_label": "Julgamento",
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202500574102#page=5",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "resp2198-voto",
+        "locator": "Voto · I. Dosimetria",
+        "quote": "Portanto, a atenuante de confissão deve ser parcialmente compensada com a multirreincidência do sentenciado."
+      }
+    ],
+    "topic": "dosimetria",
+    "comparison": {
+      "fact": "Multirreincidência reconhecida",
+      "reason": "A multirreincidência prepondera e admite compensação proporcional.",
+      "outcome": "Compensação parcial"
+    },
+    "precedent": {
+      "category": "Julgado em caso concreto"
+    }
+  },
+  {
+    "doc_id": "aresp3196201",
+    "group": "aresp3196201-ma",
+    "title": "AgRg no AREsp 3.196.201/MA",
+    "subtitle": "Saldo após compensação",
+    "process": "2026/0081967-0",
+    "tribunal": "STJ",
+    "body": "Sexta Turma",
+    "kind": "ementa",
+    "date": "2026-08-18",
+    "date_label": "Julgamento",
+    "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=26%2F08%2F2026&num_registro=202600819670#page=2",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "aresp3196",
+        "locator": "Ementa · item 6",
+        "quote": "O Tema nº 585 do STJ não estabelece fórmula aritmética rígida para a compensação proporcional, de modo que a subsistência de saldo agravador não significa, por si só, desconsideração da atenuante."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Julgado em caso concreto"
+    }
+  },
+  {
+    "doc_id": "aresp2975824",
+    "group": "aresp2975824-pr",
+    "title": "AgRg no AREsp 2.975.824/PR",
+    "subtitle": "Dosimetria e limites do recurso especial",
+    "process": "2025/0237285-0",
+    "tribunal": "STJ",
+    "body": "Sexta Turma",
+    "kind": "ementa",
+    "date": "2025-12-16",
+    "date_label": "Julgamento",
+    "provenance": "repojus",
+    "repojus_id": "stj:acordao:0387a1f57904422035c021c0e945a7b2978971012177df7797b7596537054e83",
+    "repojus_text_sha256": "dcf4a2ec65ea9c18a839f23a8e798d09eb6d2d8266473ff8060ad839b608717c",
+    "repojus_origin_process": "0000876-33.2022.8.16.0140",
+    "url": "https://processo.stj.jus.br/processo/julgamento/eletronico/documento/mediado/?documento_tipo=integra&documento_sequencial=352296062&registro_numero=202502372850&peticao_numero=202500683971&publicacao_data=20251223&formato=PDF",
+    "articles": [],
+    "segments": [
+      {
+        "id": "aresp2975",
+        "locator": "Ementa · item 3",
+        "quote": "A pretensão demandaria aprofundado reexame de fatos e provas, providência vedada em recurso especial por envolver a revisitação das premissas fático-processuais firmadas na origem, ante o óbice da Súmula n. 7 do STJ."
+      }
+    ],
+    "topic": "dosimetria",
+    "precedent": {
+      "category": "Julgado em caso concreto"
+    }
+  },
+  {
+    "doc_id": "resp1947845-ementa",
+    "group": "resp1947845-sp",
+    "title": "REsp 1.947.845/SP",
+    "subtitle": "Compensação integral no caso concreto",
+    "process": "2021/0209772-5",
+    "tribunal": "STJ",
+    "body": "Terceira Seção",
+    "kind": "ementa",
+    "date": "2022-06-22",
+    "date_label": "Julgamento",
+    "url": "https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=24%2F06%2F2022&num_registro=202102097725#page=1",
+    "articles": [],
+    "provenance": "stj",
+    "segments": [
+      {
+        "id": "resp1947-ementa",
+        "locator": "Ementa · item 2",
+        "quote": "Na hipótese dos autos, comprovada a reincidência específica da recorrente, deve a referida agravante ser compensada integralmente com a atenuante da confissão."
+      }
+    ],
+    "topic": "dosimetria",
+    "comparison": {
+      "fact": "Reincidência específica comprovada",
+      "reason": "A reincidência específica admite compensação integral com a confissão.",
+      "outcome": "Compensação integral"
+    },
+    "precedent": {
+      "category": "Recurso especial repetitivo · caso concreto"
+    }
+  },
+  {
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "articles": [
+      "155"
+    ],
+    "provenance": "planalto",
+    "doc_id": "cp-155-caput",
+    "subtitle": "Furto e subtração de bem alheio",
+    "date": "1940-12-07",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm#art155",
+    "segments": [
+      {
+        "id": "cp155-caput",
+        "locator": "Art. 155, caput",
+        "quote": "Subtrair, para si ou para outrem, coisa alheia móvel:",
+        "summary": "O caput define furto como subtrair bem móvel alheio para si ou para outra pessoa."
+      }
+    ],
+    "topic": "furto-animais"
+  },
+  {
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "articles": [
+      "155"
+    ],
+    "provenance": "planalto",
+    "doc_id": "cp-155-6-i",
+    "subtitle": "Furto de animais domésticos e de criação",
+    "date": "2026-04-30",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm#art2",
+    "segments": [
+      {
+        "id": "cp155-animais",
+        "locator": "Art. 155, § 6º, inciso I",
+        "quote": "de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração, ou de animal doméstico;",
+        "summary": "O art. 155, § 6º, I, prevê a forma qualificada de furto de animal doméstico ou de animal de criação destinado à produção."
+      }
+    ],
+    "topic": "furto-animais",
+    "version_key": "cp155-animal",
+    "valid_from": "2026-05-04",
+    "version_law": "Lei 15.397/2026"
+  },
+  {
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "articles": [
+      "155"
+    ],
+    "provenance": "planalto",
+    "doc_id": "cp-155-6-2016",
+    "subtitle": "Furto de animal de produção em redação anterior",
+    "date": "2016-08-02",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13330.htm",
+    "segments": [
+      {
+        "id": "cp155-animais-2016",
+        "locator": "Art. 155, § 6º · redação de 2016",
+        "quote": "A pena é de reclusão de 2 (dois) a 5 (cinco) anos se a subtração for de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração.",
+        "summary": "Na redação de 2016, o § 6º previa reclusão de dois a cinco anos para o furto de animal de produção."
+      }
+    ],
+    "topic": "furto-animais",
+    "version_key": "cp155-animal",
+    "valid_from": "2016-08-03",
+    "version_law": "Lei 13.330/2016",
+    "valid_until": "2026-05-04"
+  },
+  {
+    "group": "decreto-lei-2848",
+    "title": "Código Penal",
+    "tribunal": "Federal",
+    "body": "Presidência da República",
+    "kind": "legislacao",
+    "articles": [
+      "155"
+    ],
+    "provenance": "planalto",
+    "doc_id": "cp-155-6-pena",
+    "subtitle": "Pena do furto de animal de produção ou doméstico",
+    "date": "2026-04-30",
+    "date_label": "Redação do trecho",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm#art2",
+    "segments": [
+      {
+        "id": "cp155-pena",
+        "locator": "Art. 155, § 6º, caput",
+        "quote": "A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:",
+        "summary": "O § 6º prevê reclusão de quatro a dez anos e multa nas hipóteses de seus incisos."
+      }
+    ],
+    "topic": "furto-animais",
+    "valid_from": "2026-05-04",
+    "version_law": "Lei 15.397/2026"
+  }
+]

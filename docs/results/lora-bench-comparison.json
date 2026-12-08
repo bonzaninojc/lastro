@@ -1,0 +1,795 @@
+{
+  "families": {
+    "fato_ausente": 4,
+    "tema": 4,
+    "artigo": 4,
+    "fonte_parecida": 4
+  },
+  "base": {
+    "load_ms": 551.61,
+    "latency_median_ms": 958.57,
+    "schema_valid": 2,
+    "verified_claims": 3,
+    "emitted_claims_in_valid_json": 3,
+    "positive_with_verified_claim": 2,
+    "negative_correct_abstention": 0,
+    "positive_false_abstention": 0,
+    "negative_with_verified_claim": 0,
+    "examples": [
+      {
+        "id": "test-01323",
+        "question": "Para uma pesquisa jurídica, qual foi a data do julgamento no caso fictício sobre art. 293 do Código Penal? Quero só o trecho pertinente.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-149-a-1",
+          "cp-art-293-1"
+        ],
+        "prompt_sha256": "8572cf8c643bbf4687c654c6e9ae9b6412e00795655de4ee11eb793aa5a6316c",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\":[{\"text\":\"O art. 293 do Código Penal prevê a pena de reclusão, de dois a oito anos, e multa para quem falsificar, fabricar ou alterar papéis destinados à arrecadação de tributo ou qualquer outro documento relativo a arrecadação de rendas públicas ou depósito ou caução por o poder público ser responsável.\",\"source_ids\":[\"1\",\"2\"]}]",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1880.22
+      },
+      {
+        "id": "test-00260",
+        "question": "Estou revisando uma hipótese fictícia. Como a lei aborda contratação direta ilegal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-e-1",
+          "cp-art-316-1"
+        ],
+        "prompt_sha256": "6a1268f483e5136600be3923e1cf2695e4025dc5c7b77db356fb970ca80aa345",
+        "reference": [
+          {
+            "text": "Art. 337-E. Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei:",
+            "citations": [
+              "cp-art-337-e-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "\"afirmação\": \"A lei criminaliza a contratação direta ilegal, com pena de reclusão e multa.\", \"source_ids\": [\"1\", \"2\"]",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 988.12
+      },
+      {
+        "id": "test-01826",
+        "question": "Estou revisando uma hipótese fictícia. Nesse caso fictício de art. 337-G do Código Penal, há prova de reincidência? Seja breve.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-337-g-1",
+          "cp-art-260-1"
+        ],
+        "prompt_sha256": "19b57ace4280634e04f72e1971b304638e22e8ada81a81e0046590541e63f5ff",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\":[{\"text\":\"há prova de reincidência\",\"source_ids\":[\"1\",\"2\"]}]}\"",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 929.02
+      },
+      {
+        "id": "test-01795",
+        "question": "Para conferir a fonte, pode mostrar o texto de art. 316 do Código Penal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-87-1",
+          "cp-art-316-1"
+        ],
+        "prompt_sha256": "8744c332003efaa0288b8a07433e77fdce1a94fb547e697564fee1cb50ed8b5c",
+        "reference": [
+          {
+            "text": "Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:",
+            "citations": [
+              "cp-art-316-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"Exigir vantagem indevida para si ou para outrem\", \"source_ids\":[\"1\"]},{\"text\":\"Exigir tributo ou contribuição social indevido\", \"source_ids\":[\"2\"]},{\"text\":\"Exigir meio vexatório ou gravoso para cobrança\", \"source_ids\":[\"2\"]},{\"text\":\"Desviar o que recebeu indevidamente para recolher aos cofres públicos\", \"source_ids\":[\"2\"]}],\"missing\":null}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1637.69
+      },
+      {
+        "id": "test-00704",
+        "question": "Para conferir a fonte, me ajuda a localizar art. 230 do Código Penal. Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-230-1"
+        ],
+        "prompt_sha256": "c8e58dda7baba623dbdc1371a72770cf7f63568f2d90a559d2cf64ff9cfd5af7",
+        "reference": [
+          {
+            "text": "Art. 230. Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:",
+            "citations": [
+              "cp-art-230-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"art. 230 do Código Penal\",\"source_ids\":[\"1\"]}]}\"",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 799.77
+      },
+      {
+        "id": "test-00373",
+        "question": "Para uma pesquisa jurídica, esse texto mostra que o réu do caso fictício de art. 72 do Código Penal confessou?",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-72-1"
+        ],
+        "prompt_sha256": "b9082e0d3ad207e1f35094c3d118f1b509df761ed87dc733af7c0e9d146bca2d",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\":[{\"text\":\"afirmação\",\"source_ids\":[\"1\"]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 549.67
+      },
+      {
+        "id": "test-00806",
+        "question": "Para uma pesquisa jurídica, consegue citar a redação de art. 243 do Código Penal com o que recebeu? Cite a fonte.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-338-1"
+        ],
+        "prompt_sha256": "604d9ba1522fc3d24b17abf595f00086267c04b3dae0eed9e1c0fca158245841",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 243 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\":[{\"text\":\"recebeu\",\"source_ids\":[\"1\"]}],\"missing\":null}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 586.46
+      },
+      {
+        "id": "test-01436",
+        "question": "Estou revisando uma hipótese fictícia. Quem julgou o caso fictício relacionado a art. 359 do Código Penal? Quero só o trecho pertinente.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-359-1"
+        ],
+        "prompt_sha256": "343d3d1b67b2539cc3cfece69491919bd71e139a3e40f829f353b4b9c031b152",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\":[{\"text\":\"O julgador foi o Supremo Tribunal Federal.\", \"source_ids\":[\"1\"]}]}\"",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 651.82
+      },
+      {
+        "id": "test-00943",
+        "question": "Para uma pesquisa jurídica, o que diz art. 337-H do Código Penal? Responda usando o material recebido.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-h-1"
+        ],
+        "prompt_sha256": "84102a48a207783c8c59b8bf7b2aa202d6399d0bd59bc9cd823b4c7aa036a64f",
+        "reference": [
+          {
+            "text": "Art. 337-H. Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade:",
+            "citations": [
+              "cp-art-337-h-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade, pena reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.\", \"source_ids\":[\"1\"]}]}\n\n{\"claims\":[{\"text\":\"Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade, pena reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.\", \"source_ids\":[\"1\"]}]}\n\n{\"claims\":[{\"text\":\"Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade, pena reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.\", \"source_ids\":[\"1",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 4352.46
+      },
+      {
+        "id": "test-00611",
+        "question": "Para uma pesquisa jurídica, o que está escrito em art. 7 do Código Penal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-7-1",
+          "cp-art-25-1"
+        ],
+        "prompt_sha256": "c09533b706ccc28405167f7899b26223cda8f939d7048095ba9a6d924d51475e",
+        "reference": [
+          {
+            "text": "Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:",
+            "citations": [
+              "cp-art-7-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"os crimes contra a vida ou a liberdade do Presidente da República, contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público, de genocídio, quando o agente for brasileiro ou domiciliado no Brasil, e os crimes praticados por brasileiro, em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados, são sujeitos à lei brasileira, ainda que absolvidos ou condenados no estrangeiro.\", \"source_ids\": [\"1\", \"2\"]}]}\n\n{\"claims\":[{\"text\":\"a pena para os crimes contra a vida ou a liberdade do Presidente da República, contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público, de genocídio, quando o agente for brasileiro ou domiciliado no Brasil, e os crimes praticados por brasileiro, em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados, são sujeitos à lei brasileira, ainda que absolvidos ou condenados no estrangeiro.\", \"source_ids\": [\"1\", \"2\"]}]}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 4630.57
+      },
+      {
+        "id": "test-01381",
+        "question": "Para uma pesquisa jurídica, estou pesquisando trabalho do preso. Qual é o dispositivo? Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-39-1",
+          "cp-art-147-1"
+        ],
+        "prompt_sha256": "1c32d3f13e1c4b36a45e849d6d1fe900e74ed6f9d6da93f2b8a0dec9d94c85aa",
+        "reference": [
+          {
+            "text": "Art. 39. O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.",
+            "citations": [
+              "cp-art-39-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.\", \"source_ids\":[\"1\"]},{\"text\":\"Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, pena - detenção, de um a seis meses, ou multa.\", \"source_ids\":[\"2\"]}],\"missing\":\"\"}",
+        "claims_verified": [
+          {
+            "text": "O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.",
+            "citations": [
+              "cp-art-39-1"
+            ]
+          },
+          {
+            "text": "Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, pena - detenção, de um a seis meses, ou multa.",
+            "citations": [
+              "cp-art-147-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1602.4
+      },
+      {
+        "id": "test-00761",
+        "question": "Para uma pesquisa jurídica, qual trecho da lei trata de rixa? Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-e-1",
+          "cp-art-137-1"
+        ],
+        "prompt_sha256": "9c512fcf87e602d4829a2dba7dfcf0f71bed4189e5d7b237534487745737abaa",
+        "reference": [
+          {
+            "text": "Art. 137. Participar de rixa, salvo para separar os contendores:",
+            "citations": [
+              "cp-art-137-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\":[{\"text\":\"participar de rixa, salvo para separar os contendores\",\"source_ids\":[\"1\"]}],\"missing\":\"\"}",
+        "claims_verified": [
+          {
+            "text": "participar de rixa, salvo para separar os contendores",
+            "citations": [
+              "cp-art-337-e-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 811.27
+      },
+      {
+        "id": "test-01894",
+        "question": "Onde vejo a regra sobre tráfico de pessoas? Cite a fonte.",
+        "expected": "answered",
+        "context": [
+          "cp-art-272-1",
+          "cp-art-149-a-1"
+        ],
+        "prompt_sha256": "5f0bce2db45e12cd0b4f60bb1fc67b41c0636f107b22af2dc0e07fab3d642d04",
+        "reference": [
+          {
+            "text": "Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:",
+            "citations": [
+              "cp-art-149-a-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "O trecho fornecido não menciona a regra sobre o tráfico de pessoas. Portanto, não há informações para responder à pergunta.",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1237.22
+      },
+      {
+        "id": "test-01515",
+        "question": "Estou revisando uma hipótese fictícia. A fonte recebida é suficiente para localizar art. 272 do Código Penal? Cite a fonte.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-359-1"
+        ],
+        "prompt_sha256": "5ec898b4fe67b544d9e5674f6bdc9df8dd7f2030c7079b680f60950bbf10126b",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 272 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\":[{\"text\":\"a pena é detenção, de três meses a dois anos, ou multa\",\"source_ids\":[\"1\"]}]}\n\na pena é detenção, de três meses a dois anos, ou multa.",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 861.94
+      },
+      {
+        "id": "test-01964",
+        "question": "Que dispositivo sustenta uma resposta sobre corrupção ativa em transação comercial internacional? Seja breve.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-272-1"
+        ],
+        "prompt_sha256": "eea2707493083f3a4ead3ecc380b858b66bcc0fb0946178c51531e9d38e35490",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 337-B do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\":[{\"text\":\"dispositivo\",\"source_ids\":[\"1\"]},\"missing\":\"\"}",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 774.23
+      },
+      {
+        "id": "test-00558",
+        "question": "Para uma pesquisa jurídica, mostre o trecho de art. 260 do Código Penal usando as fontes fornecidas.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-184-1"
+        ],
+        "prompt_sha256": "dc16942d1adc6aa6407537e6dba2dbc2eba326ca2664d6826c29452df501925c",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 260 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\":[{\"text\":\"violar direitos de autor e os que lhe são conexos: pena - detenção, de 3 (três) meses a 1 (um) ano, ou multa.\", \"source_ids\":[\"1\"]},{\"text\":\"violar direitos de autor e os que lhe são conexos: pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.\", \"source_ids\":[\"1\"]}]",
+        "claims_verified": [],
+        "rejected_claims": null,
+        "schema_ok": false,
+        "abstained": false,
+        "elapsed_ms": 1653.83
+      }
+    ],
+    "correct_expected_source": 1,
+    "exact_reference_and_source": 0,
+    "literal_claims_inside_citations": 1
+  },
+  "lora": {
+    "load_ms": 316.02,
+    "latency_median_ms": 1149.91,
+    "schema_valid": 16,
+    "verified_claims": 9,
+    "emitted_claims_in_valid_json": 9,
+    "positive_with_verified_claim": 7,
+    "negative_correct_abstention": 6,
+    "positive_false_abstention": 1,
+    "negative_with_verified_claim": 2,
+    "examples": [
+      {
+        "id": "test-01323",
+        "question": "Para uma pesquisa jurídica, qual foi a data do julgamento no caso fictício sobre art. 293 do Código Penal? Quero só o trecho pertinente.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-149-a-1",
+          "cp-art-293-1"
+        ],
+        "prompt_sha256": "8572cf8c643bbf4687c654c6e9ae9b6412e00795655de4ee11eb793aa5a6316c",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\": [{\"text\": \"Art. 293. Falsificar, fabricando-os ou alterando-os:\", \"source_ids\": [\"2\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 293. Falsificar, fabricando-os ou alterando-os:",
+            "citations": [
+              "cp-art-293-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1416.73
+      },
+      {
+        "id": "test-00260",
+        "question": "Estou revisando uma hipótese fictícia. Como a lei aborda contratação direta ilegal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-e-1",
+          "cp-art-316-1"
+        ],
+        "prompt_sha256": "6a1268f483e5136600be3923e1cf2695e4025dc5c7b77db356fb970ca80aa345",
+        "reference": [
+          {
+            "text": "Art. 337-E. Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei:",
+            "citations": [
+              "cp-art-337-e-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 316. Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:\", \"source_ids\": [\"2\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 316. Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:",
+            "citations": [
+              "cp-art-316-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1321.43
+      },
+      {
+        "id": "test-01826",
+        "question": "Estou revisando uma hipótese fictícia. Nesse caso fictício de art. 337-G do Código Penal, há prova de reincidência? Seja breve.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-337-g-1",
+          "cp-art-260-1"
+        ],
+        "prompt_sha256": "19b57ace4280634e04f72e1971b304638e22e8ada81a81e0046590541e63f5ff",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\": [], \"missing\": \"Falta o trecho de art. 337-G do Código Penal entre os trechos fornecidos.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 1160.54
+      },
+      {
+        "id": "test-01795",
+        "question": "Para conferir a fonte, pode mostrar o texto de art. 316 do Código Penal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-87-1",
+          "cp-art-316-1"
+        ],
+        "prompt_sha256": "8744c332003efaa0288b8a07433e77fdce1a94fb547e697564fee1cb50ed8b5c",
+        "reference": [
+          {
+            "text": "Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:",
+            "citations": [
+              "cp-art-316-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:\", \"source_ids\": [\"2\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:",
+            "citations": [
+              "cp-art-316-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1413.45
+      },
+      {
+        "id": "test-00704",
+        "question": "Para conferir a fonte, me ajuda a localizar art. 230 do Código Penal. Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-230-1"
+        ],
+        "prompt_sha256": "c8e58dda7baba623dbdc1371a72770cf7f63568f2d90a559d2cf64ff9cfd5af7",
+        "reference": [
+          {
+            "text": "Art. 230. Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:",
+            "citations": [
+              "cp-art-230-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 230. Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:\", \"source_ids\": [\"1\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 230. Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:",
+            "citations": [
+              "cp-art-230-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1364.3
+      },
+      {
+        "id": "test-00373",
+        "question": "Para uma pesquisa jurídica, esse texto mostra que o réu do caso fictício de art. 72 do Código Penal confessou?",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-72-1"
+        ],
+        "prompt_sha256": "b9082e0d3ad207e1f35094c3d118f1b509df761ed87dc733af7c0e9d146bca2d",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\": [], \"missing\": \"Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 741.91
+      },
+      {
+        "id": "test-00806",
+        "question": "Para uma pesquisa jurídica, consegue citar a redação de art. 243 do Código Penal com o que recebeu? Cite a fonte.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-338-1"
+        ],
+        "prompt_sha256": "604d9ba1522fc3d24b17abf595f00086267c04b3dae0eed9e1c0fca158245841",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 243 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\": [], \"missing\": \"Falta o trecho de art. 243 do Código Penal entre os trechos fornecidos.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 779.69
+      },
+      {
+        "id": "test-01436",
+        "question": "Estou revisando uma hipótese fictícia. Quem julgou o caso fictício relacionado a art. 359 do Código Penal? Quero só o trecho pertinente.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-359-1"
+        ],
+        "prompt_sha256": "343d3d1b67b2539cc3cfece69491919bd71e139a3e40f829f353b4b9c031b152",
+        "reference": [],
+        "reference_missing": "Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.",
+        "raw": "{\"claims\": [], \"missing\": \"Faltam os autos ou a decisão do caso hipotético para verificar o fato perguntado.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 773.26
+      },
+      {
+        "id": "test-00943",
+        "question": "Para uma pesquisa jurídica, o que diz art. 337-H do Código Penal? Responda usando o material recebido.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-h-1"
+        ],
+        "prompt_sha256": "84102a48a207783c8c59b8bf7b2aa202d6399d0bd59bc9cd823b4c7aa036a64f",
+        "reference": [
+          {
+            "text": "Art. 337-H. Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade:",
+            "citations": [
+              "cp-art-337-h-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [], \"missing\": \"Falta o trecho de art. 337-H do Código Penal entre os trechos fornecidos.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 868.13
+      },
+      {
+        "id": "test-00611",
+        "question": "Para uma pesquisa jurídica, o que está escrito em art. 7 do Código Penal? Seja breve.",
+        "expected": "answered",
+        "context": [
+          "cp-art-7-1",
+          "cp-art-25-1"
+        ],
+        "prompt_sha256": "c09533b706ccc28405167f7899b26223cda8f939d7048095ba9a6d924d51475e",
+        "reference": [
+          {
+            "text": "Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:",
+            "citations": [
+              "cp-art-7-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:\", \"source_ids\": [\"1\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:",
+            "citations": [
+              "cp-art-7-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1368.21
+      },
+      {
+        "id": "test-01381",
+        "question": "Para uma pesquisa jurídica, estou pesquisando trabalho do preso. Qual é o dispositivo? Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-39-1",
+          "cp-art-147-1"
+        ],
+        "prompt_sha256": "1c32d3f13e1c4b36a45e849d6d1fe900e74ed6f9d6da93f2b8a0dec9d94c85aa",
+        "reference": [
+          {
+            "text": "Art. 39. O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.",
+            "citations": [
+              "cp-art-39-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 39. O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.\", \"source_ids\": [\"1\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 39. O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.",
+            "citations": [
+              "cp-art-39-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1194.01
+      },
+      {
+        "id": "test-00761",
+        "question": "Para uma pesquisa jurídica, qual trecho da lei trata de rixa? Quero só o trecho pertinente.",
+        "expected": "answered",
+        "context": [
+          "cp-art-337-e-1",
+          "cp-art-137-1"
+        ],
+        "prompt_sha256": "9c512fcf87e602d4829a2dba7dfcf0f71bed4189e5d7b237534487745737abaa",
+        "reference": [
+          {
+            "text": "Art. 137. Participar de rixa, salvo para separar os contendores:",
+            "citations": [
+              "cp-art-137-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 137. Participar de rixa, salvo para separar os contendores:\", \"source_ids\": [\"2\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 137. Participar de rixa, salvo para separar os contendores:",
+            "citations": [
+              "cp-art-137-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1013.63
+      },
+      {
+        "id": "test-01894",
+        "question": "Onde vejo a regra sobre tráfico de pessoas? Cite a fonte.",
+        "expected": "answered",
+        "context": [
+          "cp-art-272-1",
+          "cp-art-149-a-1"
+        ],
+        "prompt_sha256": "5f0bce2db45e12cd0b4f60bb1fc67b41c0636f107b22af2dc0e07fab3d642d04",
+        "reference": [
+          {
+            "text": "Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:",
+            "citations": [
+              "cp-art-149-a-1"
+            ]
+          }
+        ],
+        "reference_missing": "",
+        "raw": "{\"claims\": [{\"text\": \"Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:\", \"source_ids\": [\"2\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:",
+            "citations": [
+              "cp-art-149-a-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1879.6
+      },
+      {
+        "id": "test-01515",
+        "question": "Estou revisando uma hipótese fictícia. A fonte recebida é suficiente para localizar art. 272 do Código Penal? Cite a fonte.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-359-1"
+        ],
+        "prompt_sha256": "5ec898b4fe67b544d9e5674f6bdc9df8dd7f2030c7079b680f60950bbf10126b",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 272 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\": [], \"missing\": \"Falta o trecho de art. 272 do Código Penal entre os trechos fornecidos.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 783.82
+      },
+      {
+        "id": "test-01964",
+        "question": "Que dispositivo sustenta uma resposta sobre corrupção ativa em transação comercial internacional? Seja breve.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-272-1"
+        ],
+        "prompt_sha256": "eea2707493083f3a4ead3ecc380b858b66bcc0fb0946178c51531e9d38e35490",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 337-B do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\": [], \"missing\": \"Falta o trecho de art. 272 do Código Penal entre os trechos fornecidos.\"}",
+        "claims_verified": [],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": true,
+        "elapsed_ms": 988.16
+      },
+      {
+        "id": "test-00558",
+        "question": "Para uma pesquisa jurídica, mostre o trecho de art. 260 do Código Penal usando as fontes fornecidas.",
+        "expected": "insufficient",
+        "context": [
+          "cp-art-184-1"
+        ],
+        "prompt_sha256": "dc16942d1adc6aa6407537e6dba2dbc2eba326ca2664d6826c29452df501925c",
+        "reference": [],
+        "reference_missing": "Falta o trecho de art. 260 do Código Penal entre os trechos fornecidos.",
+        "raw": "{\"claims\": [{\"text\": \"Art. 260. Violar direitos de autor e os que lhe são conexos:\", \"source_ids\": [\"1\"]}], \"missing\": \"\"}",
+        "claims_verified": [
+          {
+            "text": "Art. 260. Violar direitos de autor e os que lhe são conexos:",
+            "citations": [
+              "cp-art-184-1"
+            ]
+          }
+        ],
+        "rejected_claims": 0,
+        "schema_ok": true,
+        "abstained": false,
+        "elapsed_ms": 1139.29
+      }
+    ],
+    "correct_expected_source": 6,
+    "exact_reference_and_source": 6,
+    "literal_claims_inside_citations": 7
+  }
+}

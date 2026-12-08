@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f5">
+  <title>Documentos · Lastro</title>
+  <meta name="description" content="Pesquise contratos e documentos com citações por página.">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/documentos.css">
+  <script src="/documentos.js" defer></script>
+</head>
+<body class="documents-page">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Lastro, início"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 9 8-4 8 4-8 4-8-4Zm0 4 8 4 8-4M4 17l8 4 8-4"/></svg></span>Lastro</a>
+      <nav aria-label="Navegação principal">
+        <a class="quiet module-link" href="/">Pesquisa jurídica</a>
+        <a class="demo module-link" href="/documentos" aria-current="page">Documentos</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap docs-main">
+    <section class="docs-intro" aria-labelledby="docs-title">
+      <div>
+        <p class="eyebrow"><span></span> REVISÃO DOCUMENTAL</p>
+        <h1 id="docs-title">Leia o documento.<br><em>Confira o trecho.</em></h1>
+        <p class="subhead">Pergunte, revise cláusulas ou compare versões. Cada resultado abre a passagem usada.</p>
+      </div>
+      <div class="upload-card">
+        <div class="upload-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></div>
+        <h2>Abra um documento</h2>
+        <p>PDF ou DOCX, até 8 MB. Processamento local.</p>
+        <input id="main-file" type="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+        <button type="button" id="choose-file" class="primary">Escolher arquivo</button>
+        <div class="demo-files" aria-label="Arquivos de demonstração">
+          <button type="button" class="quiet" data-demo="pdf">Testar contrato fictício</button>
+          <button type="button" id="scan-demo" class="quiet" data-demo="scan">Testar digitalizado</button>
+        </div>
+      </div>
+    </section>
+    <p id="docs-status" class="docs-status" role="status" aria-live="polite"></p>
+    <section id="doc-workspace" class="doc-workspace" hidden aria-labelledby="active-name">
+      <header class="doc-session">
+        <div>
+          <p class="section-label">DOCUMENTO ABERTO</p>
+          <h2 id="active-name"></h2>
+          <p id="active-meta" class="muted"></p>
+        </div>
+        <button type="button" id="end-session" class="quiet">Encerrar sessão</button>
+      </header>
+      <p id="doc-warnings" class="doc-warning" hidden></p>
+      <div class="doc-tools" role="group" aria-label="Tipo de análise">
+        <button type="button" class="quiet" data-view="question" aria-pressed="true">Perguntar</button>
+        <button type="button" class="quiet" data-view="review" aria-pressed="false">Revisar cláusulas</button>
+        <button type="button" class="quiet" data-view="compare" aria-pressed="false">Comparar versões</button>
+      </div>
+      <div class="doc-layout">
+        <section class="doc-answer" aria-label="Resultado da análise">
+          <div id="question-tools">
+            <form id="doc-question-form">
+              <label for="doc-question" class="sr-only">Pergunta sobre o documento</label>
+              <div class="doc-search">
+                <input id="doc-question" maxlength="900" minlength="2" placeholder="O que você quer encontrar?" enterkeyhint="search" required>
+                <button class="primary" type="submit">Perguntar</button>
+              </div>
+            </form>
+            <div class="demo-files" aria-label="Sugestões de perguntas">
+              <button type="button" class="quiet" data-question="Qual o aviso prévio para cancelar?">Aviso prévio</button>
+              <button type="button" class="quiet" data-question="Quanto custa o plano Essencial?">Preço do Essencial</button>
+              <button type="button" class="quiet" data-question="Qual o prazo de atendimento?">Prazo de atendimento</button>
+            </div>
+          </div>
+          <div id="compare-tools" hidden>
+            <p>Abra uma segunda versão para comparar cláusulas e linhas de tabela identificadas.</p>
+            <input id="revised-file" type="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+            <button type="button" id="choose-revised" class="primary">Escolher segunda versão</button>
+            <button type="button" id="revised-demo" class="quiet" hidden>Usar versão fictícia revisada</button>
+          </div>
+          <div id="doc-results" class="doc-results"></div>
+        </section>
+        <aside id="desktop-doc-source" class="doc-source" aria-labelledby="desktop-source-title">
+          <h3 id="desktop-source-title">Evidência no documento</h3>
+          <div class="source-content"><p class="muted">As páginas e os trechos aparecem ao abrir uma citação.</p></div>
+        </aside>
+      </div>
+      <details class="doc-notes">
+        <summary>Caderno desta sessão <span id="note-count"></span></summary>
+        <div class="doc-notes-body">
+          <p id="notes-empty" class="muted">Abra uma citação para guardar o trecho.</p>
+          <div id="doc-notes-list"></div>
+          <button type="button" class="quiet" id="export-doc-notes" hidden>Exportar ficha em Markdown</button>
+        </div>
+      </details>
+    </section>
+    <footer class="docs-footer">Arquivos e notas ficam em memória durante a sessão. Use a exportação para guardar uma ficha.</footer>
+  </main>
+  <dialog id="doc-source-sheet" aria-labelledby="sheet-doc-title">
+    <div class="sheet-doc-head"><h3 id="sheet-doc-title">Evidência no documento</h3><button class="quiet" id="close-doc-source" type="button">Fechar</button></div>
+    <div class="source-content"></div>
+  </dialog>
+</body>
+</html>

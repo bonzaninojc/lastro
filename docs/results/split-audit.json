@@ -1,0 +1,20 @@
+{
+  "groups": {
+    "train": [
+      "resp1931145-sp",
+      "resp1947845-sp",
+      "resp2003716-rs",
+      "resp2198961-sp"
+    ],
+    "valid": [
+      "aresp2975824-pr"
+    ],
+    "test": [
+      "aresp3196201-ma",
+      "decreto-lei-2848",
+      "sumula241"
+    ]
+  },
+  "cross_split_question_jaccard_ge_0_75": [],
+  "exact_cross_split_quotes": 0
+}

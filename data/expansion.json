@@ -1,0 +1,617 @@
+[
+  {
+    "doc_id": "ctn-113",
+    "group": "lei-5172-1966",
+    "law": "ctn",
+    "title": "Código Tributário Nacional",
+    "subtitle": "Obrigação tributária principal e acessória",
+    "topic": "direito-tributario",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html",
+    "articles": [
+      "113"
+    ],
+    "provenance": "camara-ctn",
+    "segments": [
+      {
+        "id": "ctn-113-0",
+        "quote": "Art. 113. A obrigação tributária é principal ou acessória.",
+        "locator": "Art. 113, caput"
+      },
+      {
+        "id": "ctn-113-1",
+        "quote": "§ 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.",
+        "locator": "Art. 113 · § 1º"
+      },
+      {
+        "id": "ctn-113-2",
+        "quote": "§ 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interesse da arrecadação ou da fiscalização dos tributos.",
+        "locator": "Art. 113 · § 2º"
+      },
+      {
+        "id": "ctn-113-3",
+        "quote": "§ 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente a penalidade pecuniária.",
+        "locator": "Art. 113 · § 3º"
+      }
+    ]
+  },
+  {
+    "doc_id": "ctn-142",
+    "group": "lei-5172-1966",
+    "law": "ctn",
+    "title": "Código Tributário Nacional",
+    "subtitle": "Lançamento tributário",
+    "topic": "direito-tributario",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html",
+    "articles": [
+      "142"
+    ],
+    "provenance": "camara-ctn",
+    "segments": [
+      {
+        "id": "ctn-142-0",
+        "quote": "Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.",
+        "locator": "Art. 142, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-66",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Competência do juízo da execução",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "66"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-66-0",
+        "quote": "Art. 66. Compete ao juiz da execução:",
+        "locator": "Art. 66, caput"
+      },
+      {
+        "id": "lep-66-1",
+        "quote": "I - aplicar aos casos julgados lei posterior que de qualquer modo favorecer o condenado;",
+        "locator": "Art. 66 · I"
+      },
+      {
+        "id": "lep-66-2",
+        "quote": "II - declarar extinta a punibilidade;",
+        "locator": "Art. 66 · II"
+      },
+      {
+        "id": "lep-66-3",
+        "quote": "III - decidir sobre:",
+        "locator": "Art. 66 · III"
+      },
+      {
+        "id": "lep-66-4",
+        "quote": "a) soma ou unificação de penas;",
+        "locator": "Art. 66 · a) soma ou unificação de penas;"
+      },
+      {
+        "id": "lep-66-5",
+        "quote": "b) progressão ou regressão nos regimes;",
+        "locator": "Art. 66 · b) progressão ou regressão nos regimes;"
+      },
+      {
+        "id": "lep-66-6",
+        "quote": "c) detração e remição da pena;",
+        "locator": "Art. 66 · c) detração e remição da pena;"
+      },
+      {
+        "id": "lep-66-7",
+        "quote": "d) suspensão condicional da pena;",
+        "locator": "Art. 66 · d) suspensão condicional da pena;"
+      },
+      {
+        "id": "lep-66-8",
+        "quote": "e) livramento condicional;",
+        "locator": "Art. 66 · e) livramento condicional;"
+      },
+      {
+        "id": "lep-66-9",
+        "quote": "f) incidentes da execução;",
+        "locator": "Art. 66 · f) incidentes da execução;"
+      },
+      {
+        "id": "lep-66-10",
+        "quote": "IV - autorizar saídas temporárias;",
+        "locator": "Art. 66 · IV"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-112",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Progressão de regime",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "112"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-112-0",
+        "quote": "Art. 112. A pena privativa de liberdade será executada de forma progressiva com a transferência para regime menos rigoroso, a ser determinada pelo juiz, quando o preso tiver cumprido ao menos 1/6 (um sexto) da pena no regime anterior e seu mérito indicar a progressão, observadas as seguintes exceções:",
+        "locator": "Art. 112, caput"
+      },
+      {
+        "id": "lep-112-16",
+        "quote": "§ 1º Em todos os casos, o apenado somente terá direito à progressão de regime se ostentar boa conduta carcerária, comprovada pelo diretor do estabelecimento, e pelos resultados do exame criminológico, respeitadas as normas que vedam a progressão.",
+        "locator": "Art. 112 · § 1º"
+      },
+      {
+        "id": "lep-112-17",
+        "quote": "§ 2º A decisão do juiz que determinar a progressão de regime será sempre motivada e precedida de manifestação do Ministério Público e do defensor, procedimento que também será adotado na concessão de livramento condicional, indulto e comutação de penas, respeitados os prazos previstos nas normas vigentes.",
+        "locator": "Art. 112 · § 2º"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-126",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Remição por estudo ou trabalho",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "126"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-126-0",
+        "quote": "Art. 126. O condenado que cumpre a pena em regime fechado ou semiaberto poderá remir, por trabalho ou por estudo, parte do tempo de execução da pena.",
+        "locator": "Art. 126, caput"
+      },
+      {
+        "id": "lep-126-1",
+        "quote": "§ 1º A contagem de tempo referida no caput será feita à razão de:",
+        "locator": "Art. 126 · § 1º"
+      },
+      {
+        "id": "lep-126-2",
+        "quote": "I - 1 (um) dia de pena a cada 12 (doze) horas de frequência escolar - atividade de ensino fundamental, médio, inclusive profissionalizante, ou superior, ou ainda de requalificação profissional - divididas, no mínimo, em 3 (três) dias;",
+        "locator": "Art. 126 · I"
+      },
+      {
+        "id": "lep-126-3",
+        "quote": "II - 1 (um) dia de pena a cada 3 (três) dias de trabalho.",
+        "locator": "Art. 126 · II"
+      },
+      {
+        "id": "lep-126-4",
+        "quote": "§ 2º As atividades de estudo a que se refere o § 1º deste artigo poderão ser desenvolvidas de forma presencial ou por metodologia de ensino a distância e deverão ser certificadas pelas autoridades educacionais competentes dos cursos frequentados.",
+        "locator": "Art. 126 · § 2º"
+      },
+      {
+        "id": "lep-126-5",
+        "quote": "§ 3º Para fins de cumulação dos casos de remição, as horas diárias de trabalho e de estudo serão definidas de forma a se compatibilizarem.",
+        "locator": "Art. 126 · § 3º"
+      },
+      {
+        "id": "lep-126-6",
+        "quote": "§ 4º O preso impossibilitado, por acidente, de prosseguir no trabalho ou nos estudos continuará a beneficiar-se com a remição.",
+        "locator": "Art. 126 · § 4º"
+      },
+      {
+        "id": "lep-126-7",
+        "quote": "§ 5º O tempo a remir em função das horas de estudo será acrescido de 1/3 (um terço) no caso de conclusão do ensino fundamental, médio ou superior durante o cumprimento da pena, desde que certificada pelo órgão competente do sistema de educação.",
+        "locator": "Art. 126 · § 5º"
+      },
+      {
+        "id": "lep-126-8",
+        "quote": "§ 6º O condenado que cumpre pena em regime aberto ou semiaberto e o que usufrui liberdade condicional poderão remir, pela frequência a curso de ensino regular ou de educação profissional, parte do tempo de execução da pena ou do período de prova, observado o disposto no inciso I do § 1º deste artigo.",
+        "locator": "Art. 126 · § 6º"
+      },
+      {
+        "id": "lep-126-9",
+        "quote": "§ 7º O disposto neste artigo aplica-se às hipóteses de prisão cautelar.",
+        "locator": "Art. 126 · § 7º"
+      },
+      {
+        "id": "lep-126-10",
+        "quote": "§ 8º A remição será declarada pelo juiz da execução, ouvidos o Ministério Público e a defesa.",
+        "locator": "Art. 126 · § 8º"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-127",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Falta grave e tempo remido",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "127"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-127-0",
+        "quote": "Art. 127. Em caso de falta grave, o juiz poderá revogar até 1/3 (um terço) do tempo remido, observado o disposto no art. 57, recomeçando a contagem a partir da data da infração disciplinar.",
+        "locator": "Art. 127, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-128",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Contagem do tempo remido",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "128"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-128-0",
+        "quote": "Art. 128. O tempo remido será computado como pena cumprida, para todos os efeitos.",
+        "locator": "Art. 128, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-131",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Livramento condicional",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "131"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-131-0",
+        "quote": "Art. 131. O livramento condicional poderá ser concedido pelo Juiz da execução, presentes os requisitos do art. 83, incisos e parágrafo único, do Código Penal, ouvidos o Ministério Público e o Conselho Penitenciário.",
+        "locator": "Art. 131, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-132",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Condições do livramento condicional",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "132"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-132-0",
+        "quote": "Art. 132. Deferido o pedido, o juiz especificará as condições a que fica subordinado o livramento.",
+        "locator": "Art. 132, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "lep-197",
+    "group": "lei-7210-1984",
+    "law": "lep",
+    "title": "Lei de Execução Penal",
+    "subtitle": "Agravo em execução",
+    "topic": "execucao-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "articles": [
+      "197"
+    ],
+    "provenance": "camara-lep",
+    "segments": [
+      {
+        "id": "lep-197-0",
+        "quote": "Art. 197. Das decisões proferidas pelo juiz caberá recurso de agravo, sem efeito suspensivo.",
+        "locator": "Art. 197, caput"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-155",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Prova produzida em contraditório",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "155"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-155-0",
+        "quote": "Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+        "locator": "Art. 155, caput"
+      },
+      {
+        "id": "cpp-155-1",
+        "quote": "Parágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil.",
+        "locator": "Art. 155 · Parágrafo único"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-157",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Provas ilícitas",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "157"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-157-0",
+        "quote": "Art. 157. São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais.",
+        "locator": "Art. 157, caput"
+      },
+      {
+        "id": "cpp-157-1",
+        "quote": "§ 1º São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente das primeiras.",
+        "locator": "Art. 157 · § 1º"
+      },
+      {
+        "id": "cpp-157-2",
+        "quote": "§ 2º Considera-se fonte independente aquela que por si só, seguindo os trâmites típicos e de praxe, próprios da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova.",
+        "locator": "Art. 157 · § 2º"
+      },
+      {
+        "id": "cpp-157-3",
+        "quote": "§ 3º Preclusa a decisão de desentranhamento da prova declarada inadmissível, esta será inutilizada por decisão judicial, facultado às partes acompanhar o incidente.",
+        "locator": "Art. 157 · § 3º"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-282",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Medidas cautelares",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "282"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-282-0",
+        "quote": "Art. 282. As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a:",
+        "locator": "Art. 282, caput"
+      },
+      {
+        "id": "cpp-282-1",
+        "quote": "I - necessidade para aplicação da lei penal, para a investigação ou a instrução criminal e, nos casos expressamente previstos, para evitar a prática de infrações penais;",
+        "locator": "Art. 282 · I"
+      },
+      {
+        "id": "cpp-282-2",
+        "quote": "II - adequação da medida à gravidade do crime, circunstâncias do fato e condições pessoais do indiciado ou acusado.",
+        "locator": "Art. 282 · II"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-312",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Prisão preventiva",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "312"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-312-0",
+        "quote": "Art. 312. A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal, quando houver prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado.",
+        "locator": "Art. 312, caput"
+      },
+      {
+        "id": "cpp-312-1",
+        "quote": "§ 1º A prisão preventiva também poderá ser decretada em caso de descumprimento de qualquer das obrigações impostas por força de outras medidas cautelares (art. 282, § 4º).",
+        "locator": "Art. 312 · § 1º"
+      },
+      {
+        "id": "cpp-312-2",
+        "quote": "§ 2º A decisão que decretar a prisão preventiva deve ser motivada e fundamentada em receio de perigo e existência concreta de fatos novos ou contemporâneos que justifiquem a aplicação da medida adotada.",
+        "locator": "Art. 312 · § 2º"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-315",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Fundamentação da prisão preventiva",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "315"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-315-0",
+        "quote": "Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada e fundamentada.",
+        "locator": "Art. 315, caput"
+      },
+      {
+        "id": "cpp-315-1",
+        "quote": "§ 1º Na motivação da decretação da prisão preventiva ou de qualquer outra cautelar, o juiz deverá indicar concretamente a existência de fatos novos ou contemporâneos que justifiquem a aplicação da medida adotada.",
+        "locator": "Art. 315 · § 1º"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-316",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Revogação e revisão da prisão preventiva",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "316"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-316-0",
+        "quote": "Art. 316. O juiz poderá, de ofício ou a pedido das partes, revogar a prisão preventiva se, no correr da investigação ou do processo, verificar a falta de motivo para que ela subsista, bem como novamente decretá-la, se sobrevierem razões que a justifiquem.",
+        "locator": "Art. 316, caput"
+      },
+      {
+        "id": "cpp-316-1",
+        "quote": "Parágrafo único. Decretada a prisão preventiva, deverá o órgão emissor da decisão revisar a necessidade de sua manutenção a cada 90 (noventa) dias, mediante decisão fundamentada, de ofício, sob pena de tornar a prisão ilegal.",
+        "locator": "Art. 316 · Parágrafo único"
+      }
+    ]
+  },
+  {
+    "doc_id": "cpp-593",
+    "group": "decreto-lei-3689",
+    "law": "cpp",
+    "title": "Código de Processo Penal",
+    "subtitle": "Apelação criminal",
+    "topic": "processo-penal",
+    "tribunal": "Federal",
+    "body": "Câmara dos Deputados",
+    "kind": "legislacao",
+    "date": "2026-11-29",
+    "date_label": "Consulta à fonte",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "articles": [
+      "593"
+    ],
+    "provenance": "camara-cpp",
+    "segments": [
+      {
+        "id": "cpp-593-0",
+        "quote": "Art. 593. Caberá apelação no prazo de cinco dias:",
+        "locator": "Art. 593, caput"
+      },
+      {
+        "id": "cpp-593-1",
+        "quote": "I - das sentenças definitivas de condenação ou absolvição proferidas por Juiz singular;",
+        "locator": "Art. 593 · I"
+      },
+      {
+        "id": "cpp-593-2",
+        "quote": "II - das decisões definitivas, ou com força de definitivas, proferidas por Juiz singular, nos casos não previstos no capítulo anterior;",
+        "locator": "Art. 593 · II"
+      },
+      {
+        "id": "cpp-593-3",
+        "quote": "III - das decisões do Tribunal do Júri, quando:",
+        "locator": "Art. 593 · III"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "scored": {
+    "202": {"sources":["cp63","cp64"],"reason":"A alternativa b é a melhor entre as disponíveis. O art. 64, I, também prevê o cumprimento como marco e especifica o cômputo do período de prova."},
+    "212": {"sources":["cp61"],"reason":"A reincidência é agravante conforme o art. 61, I."}
+  },
+  "reserved_unscored": {
+    "203":"Substituição da pena. O recorte não contém o art. 44 completo.",
+    "504":"Classificação temática de um acórdão sobre dupla valoração. Tarefa distinta da resposta com citação.",
+    "538":"Classificação temática de um acórdão sobre compensação parcial. Tarefa distinta da resposta com citação.",
+    "541":"Classificação ligada a regime inicial, fora do tema de dosimetria em segunda fase.",
+    "724":"O gabarito rejeita a reincidência ao fim de exatamente cinco anos. O art. 64, I, exige período superior a cinco anos e o enunciado também não esclarece as datas com precisão suficiente.",
+    "897":"Identificação do art. 120, sobre perdão judicial, fora do recorte." 
+  }
+}

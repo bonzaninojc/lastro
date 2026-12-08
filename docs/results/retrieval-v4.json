@@ -1,0 +1,3375 @@
+{
+  "environment": {
+    "python": "3.14.8",
+    "architecture": "arm64"
+  },
+  "indexed_passages": 504,
+  "queries": 24,
+  "positive_retrieval_queries": 19,
+  "retrieval": {
+    "lexical": {
+      "mean_recall_at_5": 0.5947,
+      "mrr_at_5": 0.4956,
+      "latency_median_ms": 0.2994,
+      "latency_p95_of_case_medians_ms": 1.1694,
+      "cases": [
+        {
+          "id": "r01",
+          "expected": [
+            "cp67",
+            "resp1947-ementa",
+            "resp2198-voto",
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "t585-parcial",
+            "resp2198-voto",
+            "resp1947-ementa",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": 0.8,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.34825000329874456
+        },
+        {
+          "id": "r02",
+          "expected": [
+            "t1172"
+          ],
+          "ranked": [
+            "t1172",
+            "resp1947-ementa",
+            "t585-integral",
+            "cp63",
+            "s241"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.34849951043725014
+        },
+        {
+          "id": "r03",
+          "expected": [
+            "s241"
+          ],
+          "ranked": [
+            "cp64",
+            "cp59",
+            "cp63",
+            "s241",
+            "cp61"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "latency_median_ms": 0.32004149397835135
+        },
+        {
+          "id": "r04",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cp63",
+            "s241",
+            "cp61",
+            "cpp-593-0"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.27954200049862266
+        },
+        {
+          "id": "r05",
+          "expected": [
+            "cp63"
+          ],
+          "ranked": [
+            "cp63",
+            "cp64",
+            "cp61",
+            "cp67",
+            "s241"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3978750028181821
+        },
+        {
+          "id": "r06",
+          "expected": [
+            "cp61",
+            "cp68"
+          ],
+          "ranked": [
+            "t585-integral",
+            "resp2198-voto",
+            "cp68",
+            "cp63",
+            "aresp2975"
+          ],
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.30324999534059316
+        },
+        {
+          "id": "r07",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 1.1719999893102795
+        },
+        {
+          "id": "r08",
+          "expected": [
+            "cp65"
+          ],
+          "ranked": [
+            "cp65",
+            "cp-art-117-1",
+            "cp-art-92-3",
+            "cp-art-121-a-2",
+            "cp-art-337-m-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.9498124854872003
+        },
+        {
+          "id": "r09",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.20500000391621143
+        },
+        {
+          "id": "r10",
+          "expected": [],
+          "ranked": [
+            "aresp2975",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.17164599557872862
+        },
+        {
+          "id": "r11",
+          "expected": [],
+          "ranked": [
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1",
+            "cp-art-57-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.1614785034907982
+        },
+        {
+          "id": "r12",
+          "expected": [],
+          "ranked": [
+            "aresp2975",
+            "t585-parcial",
+            "lep-197-0",
+            "cp-art-23-1",
+            "cp-art-10-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.101229019695893
+        },
+        {
+          "id": "r13",
+          "expected": [
+            "lep-112-0",
+            "lep-112-17",
+            "lep-66-5"
+          ],
+          "ranked": [
+            "lep-112-16",
+            "lep-112-0",
+            "lep-112-17",
+            "cp-art-33-2",
+            "lep-66-5"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 1.0748330096248537
+        },
+        {
+          "id": "r14",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "s241",
+            "resp1947-ementa",
+            "t585-integral",
+            "t585-parcial",
+            "cpp-282-2"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.3147289826301858
+        },
+        {
+          "id": "r15",
+          "expected": [
+            "aresp3196"
+          ],
+          "ranked": [
+            "aresp3196"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19416649593040347
+        },
+        {
+          "id": "r16",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp63",
+            "cp59",
+            "cp65",
+            "cp61",
+            "cpp-282-2"
+          ],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.23949950991664082
+        },
+        {
+          "id": "r17",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp63",
+            "cp59",
+            "cp65",
+            "cp61",
+            "cpp-282-2"
+          ],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.29545798315666616
+        },
+        {
+          "id": "r18",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.20947899611201137
+        },
+        {
+          "id": "r19",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.16164551198016852
+        },
+        {
+          "id": "r20",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.16091650468297303
+        },
+        {
+          "id": "r21",
+          "expected": [],
+          "ranked": [
+            "fiscal-stj-omissao"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.12152049748692662
+        },
+        {
+          "id": "r22",
+          "expected": [],
+          "ranked": [
+            "cp155-caput",
+            "cp-art-170-1",
+            "cp155-pena",
+            "cp155-animais",
+            "cp-art-175-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.1501249973662198
+        },
+        {
+          "id": "r23",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.15810399781912565
+        },
+        {
+          "id": "r24",
+          "expected": [
+            "cp155-caput"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.15804151189513505
+        }
+      ]
+    },
+    "semantic": {
+      "mean_recall_at_5": 0.8842,
+      "mrr_at_5": 0.8333,
+      "latency_median_ms": 0.2949,
+      "latency_p95_of_case_medians_ms": 1.1549,
+      "cases": [
+        {
+          "id": "r01",
+          "expected": [
+            "cp67",
+            "resp1947-ementa",
+            "resp2198-voto",
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "resp1947-ementa",
+            "resp2198-ementa",
+            "resp2198-voto",
+            "t585-parcial"
+          ],
+          "recall_at_5": 0.8,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3343959979247302
+        },
+        {
+          "id": "r02",
+          "expected": [
+            "t1172"
+          ],
+          "ranked": [
+            "t1172",
+            "lep-112-0",
+            "s241",
+            "cp61",
+            "resp1947-ementa"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.33735450415406376
+        },
+        {
+          "id": "r03",
+          "expected": [
+            "s241"
+          ],
+          "ranked": [
+            "s241",
+            "cp59",
+            "cp61",
+            "t1172",
+            "resp1947-ementa"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3155624872306362
+        },
+        {
+          "id": "r04",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cpp-593-0",
+            "fiscal-1-pena",
+            "fiscal-2-pena",
+            "lep-126-7"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.2802500093821436
+        },
+        {
+          "id": "r05",
+          "expected": [
+            "cp63"
+          ],
+          "ranked": [
+            "cp63",
+            "s241",
+            "cp61",
+            "t1172",
+            "resp1947-ementa"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3981664922321215
+        },
+        {
+          "id": "r06",
+          "expected": [
+            "cp61",
+            "cp68"
+          ],
+          "ranked": [
+            "cp67",
+            "cp61",
+            "aresp2975",
+            "t585-integral",
+            "cp68"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 0.29931247991044074
+        },
+        {
+          "id": "r07",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.9906255145324394
+        },
+        {
+          "id": "r08",
+          "expected": [
+            "cp65"
+          ],
+          "ranked": [
+            "cp65"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.9276665077777579
+        },
+        {
+          "id": "r09",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.20343749201856554
+        },
+        {
+          "id": "r10",
+          "expected": [],
+          "ranked": [
+            "aresp2975",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.1727705093799159
+        },
+        {
+          "id": "r11",
+          "expected": [],
+          "ranked": [],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.9889579960145056
+        },
+        {
+          "id": "r12",
+          "expected": [],
+          "ranked": [
+            "cp-art-10-1",
+            "cp-art-100-1",
+            "cp-art-103-1",
+            "cp-art-107-1",
+            "cp-art-114-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.1860834929393604
+        },
+        {
+          "id": "r13",
+          "expected": [
+            "lep-112-0",
+            "lep-112-17",
+            "lep-66-5"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 1.0614789789542556
+        },
+        {
+          "id": "r14",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "resp1947-ementa",
+            "resp2198-ementa",
+            "t585-parcial",
+            "t585-integral",
+            "s241"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.3158750041620806
+        },
+        {
+          "id": "r15",
+          "expected": [
+            "aresp3196"
+          ],
+          "ranked": [
+            "aresp3196"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19418798910919577
+        },
+        {
+          "id": "r16",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.24002099235076457
+        },
+        {
+          "id": "r17",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.290457988739945
+        },
+        {
+          "id": "r18",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.21368751185946167
+        },
+        {
+          "id": "r19",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.1676250103628263
+        },
+        {
+          "id": "r20",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.16437449085060507
+        },
+        {
+          "id": "r21",
+          "expected": [],
+          "ranked": [],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.12560399773065
+        },
+        {
+          "id": "r22",
+          "expected": [],
+          "ranked": [],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.9997289889724925
+        },
+        {
+          "id": "r23",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.1630209881113842
+        },
+        {
+          "id": "r24",
+          "expected": [
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.16137449711095542
+        }
+      ]
+    },
+    "hybrid": {
+      "mean_recall_at_5": 0.9368,
+      "mrr_at_5": 0.8246,
+      "latency_median_ms": 0.2968,
+      "latency_p95_of_case_medians_ms": 1.4982,
+      "cases": [
+        {
+          "id": "r01",
+          "expected": [
+            "cp67",
+            "resp1947-ementa",
+            "resp2198-voto",
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "resp1947-ementa",
+            "t585-parcial",
+            "resp2198-voto",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": 0.8,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3429380158195272
+        },
+        {
+          "id": "r02",
+          "expected": [
+            "t1172"
+          ],
+          "ranked": [
+            "t1172",
+            "resp1947-ementa",
+            "s241",
+            "t585-integral",
+            "lep-112-0"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3513749979902059
+        },
+        {
+          "id": "r03",
+          "expected": [
+            "s241"
+          ],
+          "ranked": [
+            "cp59",
+            "s241",
+            "cp61",
+            "cp64",
+            "cp63"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 0.323416999890469
+        },
+        {
+          "id": "r04",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cpp-593-0",
+            "s241",
+            "cp61",
+            "cp63"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.28814550023525953
+        },
+        {
+          "id": "r05",
+          "expected": [
+            "cp63"
+          ],
+          "ranked": [
+            "cp63",
+            "cp61",
+            "s241",
+            "cp64",
+            "cp67"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.4087710112798959
+        },
+        {
+          "id": "r06",
+          "expected": [
+            "cp61",
+            "cp68"
+          ],
+          "ranked": [
+            "t585-integral",
+            "aresp2975",
+            "cp68",
+            "cp61",
+            "cp67"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.3053545078728348
+        },
+        {
+          "id": "r07",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 1.161687498097308
+        },
+        {
+          "id": "r08",
+          "expected": [
+            "cp65"
+          ],
+          "ranked": [
+            "cp65",
+            "cp-art-117-1",
+            "cp-art-92-3",
+            "cp-art-121-a-2",
+            "cp-art-337-m-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.9575419971952215
+        },
+        {
+          "id": "r09",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.20706250506918877
+        },
+        {
+          "id": "r10",
+          "expected": [],
+          "ranked": [
+            "aresp2975",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.171208506799303
+        },
+        {
+          "id": "r11",
+          "expected": [],
+          "ranked": [
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1",
+            "cp-art-57-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.6029999969759956
+        },
+        {
+          "id": "r12",
+          "expected": [],
+          "ranked": [
+            "cp-art-10-1",
+            "cp-art-103-1",
+            "cp-art-100-1",
+            "cp-art-114-1",
+            "aresp2975"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.1837295023724437
+        },
+        {
+          "id": "r13",
+          "expected": [
+            "lep-112-0",
+            "lep-112-17",
+            "lep-66-5"
+          ],
+          "ranked": [
+            "lep-112-16",
+            "lep-112-0",
+            "lep-112-17",
+            "cp-art-33-2",
+            "lep-66-5"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 1.0655210062395781
+        },
+        {
+          "id": "r14",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "resp1947-ementa",
+            "s241",
+            "t585-integral",
+            "t585-parcial",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.32139549148269
+        },
+        {
+          "id": "r15",
+          "expected": [
+            "aresp3196"
+          ],
+          "ranked": [
+            "aresp3196"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19133349996991456
+        },
+        {
+          "id": "r16",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp63",
+            "cp155-pena",
+            "cp59",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.23829148267395794
+        },
+        {
+          "id": "r17",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp63",
+            "cp59",
+            "cp65",
+            "cp61",
+            "cpp-282-2"
+          ],
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "latency_median_ms": 0.28783350717276335
+        },
+        {
+          "id": "r18",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.21397900127340108
+        },
+        {
+          "id": "r19",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.16408352530561388
+        },
+        {
+          "id": "r20",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.15939600416459143
+        },
+        {
+          "id": "r21",
+          "expected": [],
+          "ranked": [
+            "fiscal-stj-omissao"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.12410401541274041
+        },
+        {
+          "id": "r22",
+          "expected": [],
+          "ranked": [
+            "cp155-caput",
+            "cp-art-170-1",
+            "cp155-pena",
+            "cp155-animais",
+            "cp-art-175-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 1.17095849418547
+        },
+        {
+          "id": "r23",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.1625829900149256
+        },
+        {
+          "id": "r24",
+          "expected": [
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.16064550436567515
+        }
+      ]
+    },
+    "reranked": {
+      "mean_recall_at_5": 0.9895,
+      "mrr_at_5": 0.9123,
+      "latency_median_ms": 0.3382,
+      "latency_p95_of_case_medians_ms": 5.0572,
+      "cases": [
+        {
+          "id": "r01",
+          "expected": [
+            "cp67",
+            "resp1947-ementa",
+            "resp2198-voto",
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-integral",
+            "t585-parcial",
+            "resp1947-ementa",
+            "resp2198-voto",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": 0.8,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3784580039791763
+        },
+        {
+          "id": "r02",
+          "expected": [
+            "t1172"
+          ],
+          "ranked": [
+            "t1172",
+            "resp1947-ementa",
+            "s241",
+            "t585-integral",
+            "lep-112-0"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3841665020445362
+        },
+        {
+          "id": "r03",
+          "expected": [
+            "s241"
+          ],
+          "ranked": [
+            "cp59",
+            "s241",
+            "cp61",
+            "cp64",
+            "cp63"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 0.3588544932426885
+        },
+        {
+          "id": "r04",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cpp-593-0",
+            "s241",
+            "cp61",
+            "cp63"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.313083510263823
+        },
+        {
+          "id": "r05",
+          "expected": [
+            "cp63"
+          ],
+          "ranked": [
+            "cp63",
+            "cp61",
+            "s241",
+            "cp64",
+            "cp67"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.440500007243827
+        },
+        {
+          "id": "r06",
+          "expected": [
+            "cp61",
+            "cp68"
+          ],
+          "ranked": [
+            "t585-integral",
+            "aresp2975",
+            "cp68",
+            "cp61",
+            "cp67"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_median_ms": 0.3492705145617947
+        },
+        {
+          "id": "r07",
+          "expected": [
+            "cp64"
+          ],
+          "ranked": [
+            "cp64",
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 3.8412919966503978
+        },
+        {
+          "id": "r08",
+          "expected": [
+            "cp65"
+          ],
+          "ranked": [
+            "cp65",
+            "cp-art-117-1",
+            "cp-art-92-3",
+            "cp-art-121-a-2",
+            "cp-art-337-m-1"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 3.2388125109719113
+        },
+        {
+          "id": "r09",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "t585-parcial",
+            "t585-integral"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.2132499939762056
+        },
+        {
+          "id": "r10",
+          "expected": [],
+          "ranked": [
+            "aresp2975",
+            "resp2198-ementa"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.1878955081338063
+        },
+        {
+          "id": "r11",
+          "expected": [],
+          "ranked": [
+            "cp-art-167-1",
+            "cp-art-285-1",
+            "cp-art-55-1",
+            "cp-art-58-1",
+            "cp-art-57-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 3.336959009175189
+        },
+        {
+          "id": "r12",
+          "expected": [],
+          "ranked": [
+            "cp-art-10-1",
+            "cp-art-103-1",
+            "cp-art-100-1",
+            "cp-art-114-1",
+            "aresp2975"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 4.37343749217689
+        },
+        {
+          "id": "r13",
+          "expected": [
+            "lep-112-0",
+            "lep-112-17",
+            "lep-66-5"
+          ],
+          "ranked": [
+            "lep-66-5",
+            "lep-112-0",
+            "lep-112-17",
+            "lep-112-16",
+            "lep-126-0"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 5.2851460059173405
+        },
+        {
+          "id": "r14",
+          "expected": [
+            "t585-integral",
+            "t585-parcial"
+          ],
+          "ranked": [
+            "resp1947-ementa",
+            "t585-parcial",
+            "t585-integral",
+            "resp2198-ementa",
+            "cp67"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_median_ms": 0.3498750156722963
+        },
+        {
+          "id": "r15",
+          "expected": [
+            "aresp3196"
+          ],
+          "ranked": [
+            "aresp3196"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19885448273271322
+        },
+        {
+          "id": "r16",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput",
+            "cp63",
+            "cp59"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.2719584881560877
+        },
+        {
+          "id": "r17",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput",
+            "cp63",
+            "cp59"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.3270835004514083
+        },
+        {
+          "id": "r18",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.24243701773229986
+        },
+        {
+          "id": "r19",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19327100017108023
+        },
+        {
+          "id": "r20",
+          "expected": [
+            "cp155-animais",
+            "cp155-caput",
+            "cp155-pena"
+          ],
+          "ranked": [
+            "cp155-animais",
+            "cp155-pena",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19122900266665965
+        },
+        {
+          "id": "r21",
+          "expected": [],
+          "ranked": [
+            "fiscal-stj-omissao"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 0.13177050277590752
+        },
+        {
+          "id": "r22",
+          "expected": [],
+          "ranked": [
+            "cp155-caput",
+            "cp-art-170-1",
+            "cp155-pena",
+            "cp155-animais",
+            "cp-art-175-1"
+          ],
+          "recall_at_5": null,
+          "reciprocal_rank": null,
+          "latency_median_ms": 3.4042500046780333
+        },
+        {
+          "id": "r23",
+          "expected": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-animais-2016",
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.19360399164725095
+        },
+        {
+          "id": "r24",
+          "expected": [
+            "cp155-caput"
+          ],
+          "ranked": [
+            "cp155-caput"
+          ],
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_median_ms": 0.18956248823087662
+        }
+      ]
+    }
+  },
+  "recorte": {
+    "status": {
+      "answered": 15,
+      "partial": 4,
+      "insufficient": 5
+    },
+    "status_matches": 24,
+    "false_abstentions": 0,
+    "citation_set_matches": 10,
+    "citation_set_labeled": 10,
+    "claims_with_snapshot_citation": 33,
+    "rejected_claims": 0,
+    "latency_median_ms": 0.4159,
+    "cases": [
+      {
+        "id": "r01",
+        "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+            "citations": [
+              "t585-integral"
+            ]
+          },
+          {
+            "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+            "citations": [
+              "t585-parcial"
+            ]
+          },
+          {
+            "text": "O art. 67 do Código Penal inclui a reincidência entre as circunstâncias preponderantes.",
+            "citations": [
+              "cp67"
+            ]
+          },
+          {
+            "text": "No REsp 2.198.961/SP, a multirreincidência levou à compensação parcial. No REsp 1.947.845/SP, a Terceira Seção restabeleceu a compensação integral diante da reincidência específica.",
+            "citations": [
+              "resp2198-voto",
+              "resp1947-ementa"
+            ]
+          }
+        ],
+        "sources": [
+          "t585-integral",
+          "t585-parcial",
+          "resp1947-ementa",
+          "resp2198-voto",
+          "resp2198-ementa",
+          "cp67",
+          "cp68",
+          "cp61",
+          "t1172"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "compensação da confissão",
+            "Tema Repetitivo 585",
+            "concurso de agravantes e atenuantes, art. 67"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 1
+            },
+            {
+              "id": "t585-parcial",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · segunda parte",
+              "rank": 2
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 3
+            },
+            {
+              "id": "resp2198-voto",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Voto · I. Dosimetria",
+              "rank": 4
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 5
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 6
+            },
+            {
+              "id": "cp68",
+              "title": "Código Penal",
+              "locator": "Art. 68, caput",
+              "rank": 7
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 8
+            },
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 9
+            }
+          ]
+        },
+        "retrieval_ms": 0.43570800335146487,
+        "generation_ms": 0.01287501072511077,
+        "validation_ms": 0.007166992872953415,
+        "elapsed_ms": 0.586417008889839
+      },
+      {
+        "id": "r02",
+        "question": "A reincidência específica permite aumento acima de 1/6?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Quando a reincidência específica é o único fundamento, aumento superior a um sexto exige caso excepcional e fundamentação detalhada em dados concretos do caso.",
+            "citations": [
+              "t1172"
+            ]
+          }
+        ],
+        "sources": [
+          "t1172",
+          "resp1947-ementa",
+          "s241",
+          "t585-integral",
+          "lep-112-0",
+          "cp61",
+          "cp63",
+          "cp67",
+          "cp68"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "A reincidência específica permite aumento acima de 1/6?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 1
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 2
+            },
+            {
+              "id": "s241",
+              "title": "Súmula 241",
+              "locator": "Enunciado",
+              "rank": 3
+            },
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 4
+            },
+            {
+              "id": "lep-112-0",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 112, caput",
+              "rank": 5
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 6
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 7
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 8
+            },
+            {
+              "id": "cp68",
+              "title": "Código Penal",
+              "locator": "Art. 68, caput",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.43779201223514974,
+        "generation_ms": 0.006709014996886253,
+        "validation_ms": 0.003207998815923929,
+        "elapsed_ms": 0.49441700684837997
+      },
+      {
+        "id": "r03",
+        "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "A Súmula 241 veda considerar a mesma reincidência como agravante e como circunstância judicial simultaneamente.",
+            "citations": [
+              "s241"
+            ]
+          }
+        ],
+        "sources": [
+          "cp59",
+          "s241",
+          "cp61",
+          "cp64",
+          "cp63",
+          "resp1947-ementa",
+          "t1172",
+          "cp67",
+          "resp2198-ementa"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "A mesma condenação pode contar como maus antecedentes e reincidência?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp59",
+              "title": "Código Penal",
+              "locator": "Art. 59, caput",
+              "rank": 1
+            },
+            {
+              "id": "s241",
+              "title": "Súmula 241",
+              "locator": "Enunciado",
+              "rank": 2
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 3
+            },
+            {
+              "id": "cp64",
+              "title": "Código Penal",
+              "locator": "Art. 64, incisos I e II",
+              "rank": 4
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 5
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 6
+            },
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 7
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 8
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.39191701216623187,
+        "generation_ms": 0.008374976459890604,
+        "validation_ms": 0.0026249908842146397,
+        "elapsed_ms": 0.44791700202040374
+      },
+      {
+        "id": "r04",
+        "question": "Qual o prazo depurador da reincidência?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "O marco é o cumprimento ou a extinção da pena anterior. A condenação deixa de prevalecer para reincidência após mais de cinco anos até a infração posterior, computado o período de prova da suspensão ou do livramento condicional se não houver revogação.",
+            "citations": [
+              "cp64"
+            ]
+          }
+        ],
+        "sources": [
+          "cp64",
+          "cpp-593-0",
+          "s241",
+          "cp61",
+          "cp63",
+          "resp1947-ementa",
+          "t585-integral",
+          "t1172",
+          "resp2198-ementa"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Qual o prazo depurador da reincidência?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp64",
+              "title": "Código Penal",
+              "locator": "Art. 64, incisos I e II",
+              "rank": 1
+            },
+            {
+              "id": "cpp-593-0",
+              "title": "Código de Processo Penal",
+              "locator": "Art. 593, caput",
+              "rank": 2
+            },
+            {
+              "id": "s241",
+              "title": "Súmula 241",
+              "locator": "Enunciado",
+              "rank": 3
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 4
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 5
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 6
+            },
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 7
+            },
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 8
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.3564580110833049,
+        "generation_ms": 0.006291986210271716,
+        "validation_ms": 0.0022909953258931637,
+        "elapsed_ms": 0.4042500222567469
+      },
+      {
+        "id": "r05",
+        "question": "A condenação precisa ter transitado em julgado antes do novo crime para gerar reincidência?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "O novo crime deve ocorrer depois do trânsito em julgado da condenação por crime anterior para configurar reincidência.",
+            "citations": [
+              "cp63"
+            ]
+          }
+        ],
+        "sources": [
+          "cp63",
+          "cp61",
+          "s241",
+          "cp64",
+          "cp67",
+          "resp1947-ementa",
+          "t1172",
+          "t585-integral",
+          "resp2198-ementa"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "A condenação precisa ter transitado em julgado antes do novo crime para gerar reincidência?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 1
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 2
+            },
+            {
+              "id": "s241",
+              "title": "Súmula 241",
+              "locator": "Enunciado",
+              "rank": 3
+            },
+            {
+              "id": "cp64",
+              "title": "Código Penal",
+              "locator": "Art. 64, incisos I e II",
+              "rank": 4
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 5
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 6
+            },
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 7
+            },
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 8
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.48675001016817987,
+        "generation_ms": 0.007916998583823442,
+        "validation_ms": 0.0022920139599591494,
+        "elapsed_ms": 0.5557909898925573
+      },
+      {
+        "id": "r06",
+        "question": "Em qual fase da dosimetria se considera a reincidência?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "A reincidência é agravante e integra a segunda fase da dosimetria.",
+            "citations": [
+              "cp61",
+              "cp68"
+            ]
+          }
+        ],
+        "sources": [
+          "t585-integral",
+          "aresp2975",
+          "cp68",
+          "cp61",
+          "cp67",
+          "resp2198-voto",
+          "s241",
+          "cp63",
+          "resp1947-ementa"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Em qual fase da dosimetria se considera a reincidência?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 1
+            },
+            {
+              "id": "aresp2975",
+              "title": "AgRg no AREsp 2.975.824/PR",
+              "locator": "Ementa · item 3",
+              "rank": 2
+            },
+            {
+              "id": "cp68",
+              "title": "Código Penal",
+              "locator": "Art. 68, caput",
+              "rank": 3
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 4
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 5
+            },
+            {
+              "id": "resp2198-voto",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Voto · I. Dosimetria",
+              "rank": 6
+            },
+            {
+              "id": "s241",
+              "title": "Súmula 241",
+              "locator": "Enunciado",
+              "rank": 7
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 8
+            },
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.3743330016732216,
+        "generation_ms": 0.00866700429469347,
+        "validation_ms": 0.00304199056699872,
+        "elapsed_ms": 0.4201669944450259
+      },
+      {
+        "id": "r07",
+        "question": "art. 64",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "A condenação anterior deixa de prevalecer para reincidência quando decorrerem mais de cinco anos entre o cumprimento ou a extinção da pena e a infração posterior, com a regra de cômputo prevista no inciso I. Crimes militares próprios e políticos também ficam excluídos.",
+            "citations": [
+              "cp64"
+            ]
+          }
+        ],
+        "sources": [
+          "cp64"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "art. 64",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp64",
+              "title": "Código Penal",
+              "locator": "Art. 64, incisos I e II",
+              "rank": 1
+            }
+          ]
+        },
+        "retrieval_ms": 3.5070839803665876,
+        "generation_ms": 0.004875008016824722,
+        "validation_ms": 0.0023329921532422304,
+        "elapsed_ms": 3.5295419802423567
+      },
+      {
+        "id": "r08",
+        "question": "artigo 65",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "O art. 65, III, d, prevê a atenuante pela confissão espontânea da autoria perante a autoridade.",
+            "citations": [
+              "cp65"
+            ]
+          }
+        ],
+        "sources": [
+          "cp65"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "artigo 65",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp65",
+              "title": "Código Penal",
+              "locator": "Art. 65, inciso III, alínea d",
+              "rank": 1
+            }
+          ]
+        },
+        "retrieval_ms": 3.2542919798288494,
+        "generation_ms": 0.007791008101776242,
+        "validation_ms": 0.002415996277704835,
+        "elapsed_ms": 3.2780419860500842
+      },
+      {
+        "id": "r09",
+        "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+        "expected": "partial",
+        "citation_set_matches": null,
+        "status": "partial",
+        "claims": [
+          {
+            "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+            "citations": [
+              "t585-integral"
+            ]
+          },
+          {
+            "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+            "citations": [
+              "t585-parcial"
+            ]
+          }
+        ],
+        "sources": [
+          "t585-parcial",
+          "t585-integral"
+        ],
+        "missing": "O recorte ou os filtros excluíram trechos necessários para responder por completo.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "A confissão espontânea pode compensar a reincidência na dosimetria da pena?",
+          "contextual_query": null,
+          "filters": {
+            "tribunal": "STJ",
+            "kind": "tese",
+            "from": "2022-01-01",
+            "to": "2022-12-31"
+          },
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "compensação da confissão",
+            "Tema Repetitivo 585",
+            "concurso de agravantes e atenuantes, art. 67"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "t585-parcial",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · segunda parte",
+              "rank": 1
+            },
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 2
+            }
+          ]
+        },
+        "retrieval_ms": 0.24304201360791922,
+        "generation_ms": 0.00566698145121336,
+        "validation_ms": 0.0029579969123005867,
+        "elapsed_ms": 0.2873340272344649
+      },
+      {
+        "id": "r10",
+        "question": "Em qual fase da dosimetria se considera a reincidência?",
+        "expected": "insufficient",
+        "citation_set_matches": null,
+        "status": "insufficient",
+        "claims": [],
+        "sources": [
+          "aresp2975",
+          "resp2198-ementa"
+        ],
+        "missing": "O recorte ou os filtros excluíram trechos necessários para responder por completo.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Em qual fase da dosimetria se considera a reincidência?",
+          "contextual_query": null,
+          "filters": {
+            "kind": "ementa",
+            "from": "2025-01-01"
+          },
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "aresp2975",
+              "title": "AgRg no AREsp 2.975.824/PR",
+              "locator": "Ementa · item 3",
+              "rank": 1
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 2
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 0.2050829934887588,
+        "generation_ms": 0.005542009603232145,
+        "validation_ms": 0.0012080126907676458,
+        "elapsed_ms": 0.24545800988562405
+      },
+      {
+        "id": "r11",
+        "question": "art. 640",
+        "expected": "insufficient",
+        "citation_set_matches": null,
+        "status": "insufficient",
+        "claims": [],
+        "sources": [],
+        "missing": "O artigo solicitado ficou fora do recorte ou dos filtros ativos.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "art. 640",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": []
+        },
+        "retrieval_ms": 3.35466701653786,
+        "generation_ms": 0.0014170072972774506,
+        "validation_ms": 0.0011249794624745846,
+        "elapsed_ms": 3.370667021954432
+      },
+      {
+        "id": "r12",
+        "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+        "expected": "insufficient",
+        "citation_set_matches": null,
+        "status": "insufficient",
+        "claims": [],
+        "sources": [
+          "cp-art-10-1",
+          "cp-art-103-1",
+          "cp-art-100-1",
+          "cp-art-114-1",
+          "aresp2975",
+          "cp-art-23-1",
+          "t585-parcial",
+          "lep-197-0",
+          "cp-art-107-1"
+        ],
+        "missing": "Esta pergunta precisa de evidência adicional sobre processo penal e prazos recursais, matéria fora deste acervo.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Qual é o prazo para interpor recurso em sentido estrito?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp-art-10-1",
+              "title": "Código Penal",
+              "locator": "Art. 10",
+              "rank": 1
+            },
+            {
+              "id": "cp-art-103-1",
+              "title": "Código Penal",
+              "locator": "Art. 103",
+              "rank": 2
+            },
+            {
+              "id": "cp-art-100-1",
+              "title": "Código Penal",
+              "locator": "Art. 100",
+              "rank": 3
+            },
+            {
+              "id": "cp-art-114-1",
+              "title": "Código Penal",
+              "locator": "Art. 114",
+              "rank": 4
+            },
+            {
+              "id": "aresp2975",
+              "title": "AgRg no AREsp 2.975.824/PR",
+              "locator": "Ementa · item 3",
+              "rank": 5
+            },
+            {
+              "id": "cp-art-23-1",
+              "title": "Código Penal",
+              "locator": "Art. 23",
+              "rank": 6
+            },
+            {
+              "id": "t585-parcial",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · segunda parte",
+              "rank": 7
+            },
+            {
+              "id": "lep-197-0",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 197, caput",
+              "rank": 8
+            },
+            {
+              "id": "cp-art-107-1",
+              "title": "Código Penal",
+              "locator": "Art. 107",
+              "rank": 9
+            }
+          ],
+          "learned_articles": []
+        },
+        "retrieval_ms": 4.393957991851494,
+        "generation_ms": 0.00666698906570673,
+        "validation_ms": 0.0017080164980143309,
+        "elapsed_ms": 4.511167004238814
+      },
+      {
+        "id": "r13",
+        "question": "Como pedir progressão de regime?",
+        "expected": "partial",
+        "citation_set_matches": true,
+        "status": "partial",
+        "claims": [
+          {
+            "text": "O juízo da execução decide sobre a passagem para um regime menos rigoroso.",
+            "citations": [
+              "lep-66-5",
+              "lep-112-0"
+            ]
+          },
+          {
+            "text": "A decisão de progressão deve ser motivada e precedida de manifestação do Ministério Público e da defesa.",
+            "citations": [
+              "lep-112-17"
+            ]
+          }
+        ],
+        "sources": [
+          "lep-66-5",
+          "lep-112-0",
+          "lep-112-17",
+          "lep-112-16",
+          "lep-126-0",
+          "lep-126-8",
+          "lep-66-0",
+          "lep-66-1",
+          "lep-66-10"
+        ],
+        "missing": "Para avaliar os requisitos e o lapso aplicáveis, faltam a data do fato, a natureza da condenação, a situação de reincidência e o cálculo da execução.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Como pedir progressão de regime?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "Competência do juízo da execução Progressão de regime Progressão de regime"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "lep-66-5",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 66 · b) progressão ou regressão nos regimes;",
+              "rank": 1
+            },
+            {
+              "id": "lep-112-0",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 112, caput",
+              "rank": 2
+            },
+            {
+              "id": "lep-112-17",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 112 · § 2º",
+              "rank": 3
+            },
+            {
+              "id": "lep-112-16",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 112 · § 1º",
+              "rank": 4
+            },
+            {
+              "id": "lep-126-0",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 126, caput",
+              "rank": 5
+            },
+            {
+              "id": "lep-126-8",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 126 · § 6º",
+              "rank": 6
+            },
+            {
+              "id": "lep-66-0",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 66, caput",
+              "rank": 7
+            },
+            {
+              "id": "lep-66-1",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 66 · I",
+              "rank": 8
+            },
+            {
+              "id": "lep-66-10",
+              "title": "Lei de Execução Penal",
+              "locator": "Art. 66 · IV",
+              "rank": 9
+            }
+          ]
+        },
+        "retrieval_ms": 5.395084008341655,
+        "generation_ms": 0.07820798782631755,
+        "validation_ms": 0.00866700429469347,
+        "elapsed_ms": 5.5198750051204115
+      },
+      {
+        "id": "r14",
+        "question": "Quem admitiu o fato pode neutralizar a agravante da recidiva?",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Na segunda fase da dosimetria, a confissão espontânea pode compensar integralmente a reincidência, seja ela genérica ou específica.",
+            "citations": [
+              "t585-integral"
+            ]
+          },
+          {
+            "text": "Em caso de multirreincidência, a agravante prepondera. O STJ admite a compensação proporcional com a confissão espontânea.",
+            "citations": [
+              "t585-parcial"
+            ]
+          },
+          {
+            "text": "O art. 67 do Código Penal inclui a reincidência entre as circunstâncias preponderantes.",
+            "citations": [
+              "cp67"
+            ]
+          },
+          {
+            "text": "No REsp 2.198.961/SP, a multirreincidência levou à compensação parcial. No REsp 1.947.845/SP, a Terceira Seção restabeleceu a compensação integral diante da reincidência específica.",
+            "citations": [
+              "resp2198-voto",
+              "resp1947-ementa"
+            ]
+          }
+        ],
+        "sources": [
+          "resp1947-ementa",
+          "t585-parcial",
+          "t585-integral",
+          "resp2198-ementa",
+          "cp67",
+          "resp2198-voto",
+          "aresp3196",
+          "cp61",
+          "t1172"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Quem admitiu o fato pode neutralizar a agravante da recidiva?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "compensação da confissão",
+            "Tema Repetitivo 585",
+            "concurso de agravantes e atenuantes, art. 67"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "resp1947-ementa",
+              "title": "REsp 1.947.845/SP",
+              "locator": "Ementa · item 2",
+              "rank": 1
+            },
+            {
+              "id": "t585-parcial",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · segunda parte",
+              "rank": 2
+            },
+            {
+              "id": "t585-integral",
+              "title": "Tema Repetitivo 585",
+              "locator": "Tese firmada · primeira parte",
+              "rank": 3
+            },
+            {
+              "id": "resp2198-ementa",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Ementa · cabeçalho",
+              "rank": 4
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 5
+            },
+            {
+              "id": "resp2198-voto",
+              "title": "AgRg no REsp 2.198.961/SP",
+              "locator": "Voto · I. Dosimetria",
+              "rank": 6
+            },
+            {
+              "id": "aresp3196",
+              "title": "AgRg no AREsp 3.196.201/MA",
+              "locator": "Ementa · item 6",
+              "rank": 7
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 8
+            },
+            {
+              "id": "t1172",
+              "title": "Tema Repetitivo 1172",
+              "locator": "Tese firmada",
+              "rank": 9
+            }
+          ]
+        },
+        "retrieval_ms": 0.4303749883547425,
+        "generation_ms": 0.007041991921141744,
+        "validation_ms": 0.005499983672052622,
+        "elapsed_ms": 0.5050420004408807
+      },
+      {
+        "id": "r15",
+        "question": "Saldo agravador após compensação proporcional com confissão",
+        "expected": "answered",
+        "citation_set_matches": null,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Segundo o julgado, a permanência de um saldo agravador, por si só, não indica que o julgador desconsiderou a confissão. O Tema 585 não impõe fórmula aritmética rígida para a compensação proporcional.",
+            "citations": [
+              "aresp3196"
+            ]
+          }
+        ],
+        "sources": [
+          "aresp3196"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Saldo agravador após compensação proporcional com confissão",
+          "contextual_query": null,
+          "filters": {
+            "tribunal": "STJ",
+            "from": "2026-01-01"
+          },
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "compensação da confissão",
+            "Tema Repetitivo 585",
+            "concurso de agravantes e atenuantes, art. 67"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "aresp3196",
+              "title": "AgRg no AREsp 3.196.201/MA",
+              "locator": "Ementa · item 6",
+              "rank": 1
+            }
+          ]
+        },
+        "retrieval_ms": 0.2410000015515834,
+        "generation_ms": 0.008083006832748652,
+        "validation_ms": 0.0019169820006936789,
+        "elapsed_ms": 0.2867500006686896
+      },
+      {
+        "id": "r16",
+        "question": "se eu furtar uma ovelha, é crime ?",
+        "expected": "answered",
+        "citation_set_matches": true,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          },
+          {
+            "text": "Na redação vigente, o art. 155, § 6º, I, prevê a forma qualificada para o furto de animal doméstico ou de criação destinado à produção, como uma ovelha de rebanho.",
+            "citations": [
+              "cp155-animais"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp155-caput",
+          "cp63",
+          "cp59",
+          "cp65",
+          "cp61",
+          "cpp-282-2",
+          "cp67"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "se eu furtar uma ovelha, é crime ?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-animais",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, inciso I",
+              "rank": 1
+            },
+            {
+              "id": "cp155-pena",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, caput",
+              "rank": 2
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 3
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 4
+            },
+            {
+              "id": "cp59",
+              "title": "Código Penal",
+              "locator": "Art. 59, caput",
+              "rank": 5
+            },
+            {
+              "id": "cp65",
+              "title": "Código Penal",
+              "locator": "Art. 65, inciso III, alínea d",
+              "rank": 6
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 7
+            },
+            {
+              "id": "cpp-282-2",
+              "title": "Código de Processo Penal",
+              "locator": "Art. 282 · II",
+              "rank": 8
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 9
+            }
+          ]
+        },
+        "retrieval_ms": 0.3070840029977262,
+        "generation_ms": 0.069500005338341,
+        "validation_ms": 0.0030410010367631912,
+        "elapsed_ms": 0.4115839838050306
+      },
+      {
+        "id": "r17",
+        "question": "Se eu furrtar uma oveha, é crime?",
+        "expected": "answered",
+        "citation_set_matches": true,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          },
+          {
+            "text": "Na redação vigente, o art. 155, § 6º, I, prevê a forma qualificada para o furto de animal doméstico ou de criação destinado à produção, como uma ovelha de rebanho.",
+            "citations": [
+              "cp155-animais"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp155-caput",
+          "cp63",
+          "cp59",
+          "cp65",
+          "cp61",
+          "cpp-282-2",
+          "cp67"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Se eu furrtar uma oveha, é crime?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {
+            "furrtar": "furtar",
+            "oveha": "ovelha"
+          },
+          "ranked": [
+            {
+              "id": "cp155-animais",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, inciso I",
+              "rank": 1
+            },
+            {
+              "id": "cp155-pena",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, caput",
+              "rank": 2
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 3
+            },
+            {
+              "id": "cp63",
+              "title": "Código Penal",
+              "locator": "Art. 63",
+              "rank": 4
+            },
+            {
+              "id": "cp59",
+              "title": "Código Penal",
+              "locator": "Art. 59, caput",
+              "rank": 5
+            },
+            {
+              "id": "cp65",
+              "title": "Código Penal",
+              "locator": "Art. 65, inciso III, alínea d",
+              "rank": 6
+            },
+            {
+              "id": "cp61",
+              "title": "Código Penal",
+              "locator": "Art. 61, inciso I",
+              "rank": 7
+            },
+            {
+              "id": "cpp-282-2",
+              "title": "Código de Processo Penal",
+              "locator": "Art. 282 · II",
+              "rank": 8
+            },
+            {
+              "id": "cp67",
+              "title": "Código Penal",
+              "locator": "Art. 67",
+              "rank": 9
+            }
+          ]
+        },
+        "retrieval_ms": 0.35654098610393703,
+        "generation_ms": 0.006999995093792677,
+        "validation_ms": 0.00270901364274323,
+        "elapsed_ms": 0.39658299647271633
+      },
+      {
+        "id": "r18",
+        "question": "Qual a pena por furtar uma ovelha?",
+        "expected": "partial",
+        "citation_set_matches": true,
+        "status": "partial",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp155-caput"
+        ],
+        "missing": "A definição geral vale para a pergunta. Para identificar a redação da qualificadora, informe a data do fato.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": {
+          "field": "fact_date",
+          "label": "Qual foi a data do fato?"
+        },
+        "trace": {
+          "question": "Qual a pena por furtar uma ovelha?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-animais",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, inciso I",
+              "rank": 1
+            },
+            {
+              "id": "cp155-pena",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, caput",
+              "rank": 2
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 3
+            }
+          ]
+        },
+        "retrieval_ms": 0.26000000070780516,
+        "generation_ms": 0.004208006430417299,
+        "validation_ms": 0.0017500133253633976,
+        "elapsed_ms": 0.28554099844768643
+      },
+      {
+        "id": "r19",
+        "question": "Furtei uma ovelha em 15/04/2025. Qual a pena?",
+        "expected": "answered",
+        "citation_set_matches": true,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          },
+          {
+            "text": "Na redação de 2016, o § 6º previa reclusão de dois a cinco anos para o furto de animal de produção.",
+            "citations": [
+              "cp155-animais-2016"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais-2016",
+          "cp155-caput"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Furtei uma ovelha em 15/04/2025. Qual a pena?",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": "2025-04-15",
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-animais-2016",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º · redação de 2016",
+              "rank": 1
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 2
+            }
+          ]
+        },
+        "retrieval_ms": 0.2061669947579503,
+        "generation_ms": 0.004999979864805937,
+        "validation_ms": 0.0026250199880450964,
+        "elapsed_ms": 0.23804200463928282
+      },
+      {
+        "id": "r20",
+        "question": "Qual a pena por furtar uma ovelha?",
+        "expected": "answered",
+        "citation_set_matches": true,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          },
+          {
+            "text": "Na redação em vigor na data informada, o art. 155, § 6º, I, prevê a forma qualificada de furto de animal doméstico ou de produção.",
+            "citations": [
+              "cp155-animais"
+            ]
+          },
+          {
+            "text": "O § 6º prevê reclusão de quatro a dez anos e multa nas hipóteses de seus incisos.",
+            "citations": [
+              "cp155-pena",
+              "cp155-animais"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais",
+          "cp155-pena",
+          "cp155-caput"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Qual a pena por furtar uma ovelha?",
+          "contextual_query": null,
+          "filters": {
+            "fact_date": "2026-05-04"
+          },
+          "method": "reranked",
+          "fact_date": "2026-05-04",
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-animais",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, inciso I",
+              "rank": 1
+            },
+            {
+              "id": "cp155-pena",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º, caput",
+              "rank": 2
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 3
+            }
+          ]
+        },
+        "retrieval_ms": 0.1978339860215783,
+        "generation_ms": 0.005415990017354488,
+        "validation_ms": 0.002874992787837982,
+        "elapsed_ms": 0.2246249932795763
+      },
+      {
+        "id": "r21",
+        "question": "Se eu furtar uma ovelha, é crime?",
+        "expected": "insufficient",
+        "citation_set_matches": true,
+        "status": "insufficient",
+        "claims": [],
+        "sources": [
+          "fiscal-stj-omissao"
+        ],
+        "missing": "A redação específica do art. 155 para a data consultada ficou fora do acervo ou dos filtros.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Se eu furtar uma ovelha, é crime?",
+          "contextual_query": null,
+          "filters": {
+            "tribunal": "STJ"
+          },
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "fiscal-stj-omissao",
+              "title": "REsp 1.637.117/SP",
+              "locator": "Voto · art. 1º, I",
+              "rank": 1
+            }
+          ]
+        },
+        "retrieval_ms": 0.14529100735671818,
+        "generation_ms": 0.004292000085115433,
+        "validation_ms": 0.0010840012691915035,
+        "elapsed_ms": 0.1725830079521984
+      },
+      {
+        "id": "r22",
+        "question": "art. 155-A",
+        "expected": "insufficient",
+        "citation_set_matches": true,
+        "status": "insufficient",
+        "claims": [],
+        "sources": [],
+        "missing": "O artigo solicitado ficou fora do recorte ou dos filtros ativos.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "art. 155-A",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": null,
+          "alternatives": [],
+          "corrections": {},
+          "ranked": []
+        },
+        "retrieval_ms": 3.3822499972302467,
+        "generation_ms": 0.0017079873941838741,
+        "validation_ms": 0.0010840012691915035,
+        "elapsed_ms": 3.399375011213124
+      },
+      {
+        "id": "r23",
+        "question": "Qual a pena por furtar uma ovelha?",
+        "expected": "answered",
+        "citation_set_matches": true,
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          },
+          {
+            "text": "Na redação de 2016, o § 6º previa reclusão de dois a cinco anos para o furto de animal de produção.",
+            "citations": [
+              "cp155-animais-2016"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-animais-2016",
+          "cp155-caput"
+        ],
+        "missing": "",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Qual a pena por furtar uma ovelha?",
+          "contextual_query": null,
+          "filters": {
+            "fact_date": "2026-05-03"
+          },
+          "method": "reranked",
+          "fact_date": "2026-05-03",
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-animais-2016",
+              "title": "Código Penal",
+              "locator": "Art. 155, § 6º · redação de 2016",
+              "rank": 1
+            },
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 2
+            }
+          ]
+        },
+        "retrieval_ms": 0.2018329978454858,
+        "generation_ms": 0.004583998816087842,
+        "validation_ms": 0.0024580222088843584,
+        "elapsed_ms": 0.2317500184290111
+      },
+      {
+        "id": "r24",
+        "question": "Furtar ovelha em 2012-01-01",
+        "expected": "partial",
+        "citation_set_matches": true,
+        "status": "partial",
+        "claims": [
+          {
+            "text": "Sim. Em regra, subtrair um animal que pertence a outra pessoa para ficar com ele ou destiná-lo a alguém configura furto.",
+            "citations": [
+              "cp155-caput"
+            ]
+          }
+        ],
+        "sources": [
+          "cp155-caput"
+        ],
+        "missing": "A redação específica do art. 155 para a data consultada ficou fora do acervo ou dos filtros.",
+        "mode": "extractive",
+        "generation": "extractive",
+        "fallback": false,
+        "rejected": 0,
+        "requested_engine": "extractive",
+        "error_type": null,
+        "clarification": null,
+        "trace": {
+          "question": "Furtar ovelha em 2012-01-01",
+          "contextual_query": null,
+          "filters": {},
+          "method": "reranked",
+          "fact_date": "2012-01-01",
+          "alternatives": [
+            "furto de animais",
+            "semovente domesticável de produção",
+            "art. 155"
+          ],
+          "corrections": {},
+          "ranked": [
+            {
+              "id": "cp155-caput",
+              "title": "Código Penal",
+              "locator": "Art. 155, caput",
+              "rank": 1
+            }
+          ]
+        },
+        "retrieval_ms": 0.2018340164795518,
+        "generation_ms": 0.00304199056699872,
+        "validation_ms": 0.001500011421740055,
+        "elapsed_ms": 0.22300001000985503
+      }
+    ]
+  }
+}
